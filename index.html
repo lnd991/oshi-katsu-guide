@@ -4,7 +4,7 @@ layout: default
 <h2 class="washi-h2">はじめに</h2>
 <p>このサイトは、これから推し活を始める人・続けていく人向けに、<strong>段取り</strong>をチェックリストでまとめるサイトです（準備中）。チケットの申し込み、現場の持ち物、グッズの保管、記録のしかた、予算管理まで順番に整えていきます。</p>
 
-{% for c in site.categories %}
+{% for c in site.topics %}
 <h2 class="washi-h2" id="{{ c.key }}">{{ c.label }}</h2>
 <p style="color:#7a6c58;font-size:.9rem;margin-top:-8px">{{ c.description }}</p>
 {% assign posts = site.posts | where_exp: "post", "post.category == c.key" %}

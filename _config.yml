@@ -15,7 +15,7 @@ defaults:
     values:
       layout: post
 
-categories:
+topics:
   - key: ticket
     label: チケット・申込
     description: 申込手順と当落後の段取り

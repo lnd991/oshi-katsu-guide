@@ -13,7 +13,7 @@
       <p style="margin:0"><a href="{{ '/' | relative_url }}" style="text-decoration:none;color:inherit"><span class="site-title">推し活手帳</span></a></p>
       <p class="site-desc">{{ site.description }}</p>
       <nav class="cats">
-        {% for c in site.categories %}
+        {% for c in site.topics %}
         <a href="{{ '/#' | append: c.key | relative_url }}">{{ c.label }}</a>
         {% endfor %}
       </nav>
