@@ -53,5 +53,6 @@
 - カテゴリ: ticket / live / goods / record / budget（_config.yml の `topics`。`categories` はJekyll内蔵と衝突するため使わない）
 - ローカル: `C:\Users\chi\Downloads\oshi-katsu-guide`
 - 初回記事2本（持ち物・チケット申込）をテンプレートとして公開済み。
-- 未実施: LoopBlog側からの案内リンク、記事量産、サムネSVG生成、広告案件の棚卸し。
+- 記事数: 70本（ticket15 / live15 / goods15 / record12 / budget13）。重複なし・フロントマター検査PASS（`scripts/check-posts.cjs`）。
+- 未実施: LoopBlog側からの案内リンク、サムネSVG生成、広告案件の棚卸し、SNSへの初回投稿。
 
