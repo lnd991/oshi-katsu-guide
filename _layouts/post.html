@@ -1,21 +1,43 @@
 ---
 layout: default
 ---
+{%- assign topic = site.topics | where: 'key', page.category | first -%}
 <article class="post">
+  <nav class="breadcrumb" aria-label="パンくずリスト">
+    <a href="{{ '/' | relative_url }}">手帳の目次</a>
+    {% if topic %}<span aria-hidden="true">›</span> <a href="{{ topic.key | prepend: '/' | append: '/' | relative_url }}">{{ topic.label }}</a>{% endif %}
+    <span aria-hidden="true">›</span> <span>{{ page.title }}</span>
+  </nav>
   <h1>{{ page.title }}</h1>
-  <p style="color:#7a6c58;font-size:.9rem">
+  <p class="post-meta">
     <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
-    {% if page.category %} | {{ page.category }}{% endif %}
+    {% if topic %} | <a href="{{ topic.key | prepend: '/' | append: '/' | relative_url }}">{{ topic.label }}</a>{% endif %}
   </p>
   {% if page.affiliate %}
-  <p class="ad-disclosure" style="font-size:.85rem;color:#7a6c58">この記事にはアフィリエイト広告を含みます。</p>
+  <p class="ad-disclosure">この記事にはアフィリエイト広告を含みます。</p>
   {% endif %}
   {{ content }}
   {% if page.affiliate_link %}
-  <aside class="cta" style="border:1px dashed #c9b79a;border-radius:8px;padding:1rem;margin:1.5rem 0;background:#fffdf7">
-    <p style="margin:0 0 .5rem;font-size:.8rem;color:#7a6c58">広告 (PR) | {{ page.affiliate_advertiser }}</p>
-    <a href="{{ page.affiliate_link }}" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" style="font-weight:bold">関連グッズをチェックする →</a>
+  <aside class="cta">
+    <p class="cta-label">広告 (PR) | {{ page.affiliate_advertiser }}</p>
+    <a href="{{ page.affiliate_link }}" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1">関連グッズをチェックする →</a>
   </aside>
+  {% endif %}
+  {% assign related = site.posts | where: 'category', page.category %}
+  {% if related.size > 1 %}
+  <section class="related" aria-labelledby="related-heading">
+    <h2 id="related-heading">同じカテゴリの手帳ページ</h2>
+    <ul>
+      {% assign shown = 0 %}
+      {% for p in related %}
+      {% if p.url != page.url and shown < 6 %}
+      <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+      {% assign shown = shown | plus: 1 %}
+      {% endif %}
+      {% endfor %}
+    </ul>
+    {% if topic %}<p class="related-more"><a href="{{ topic.key | prepend: '/' | append: '/' | relative_url }}">{{ topic.label }}の一覧を見る →</a></p>{% endif %}
+  </section>
   {% endif %}
   <a class="back" href="{{ '/' | relative_url }}">← 手帳の目次へ戻る</a>
 </article>

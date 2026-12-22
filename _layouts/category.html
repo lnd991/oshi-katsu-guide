@@ -1,0 +1,25 @@
+---
+layout: default
+---
+{%- assign topic = site.topics | where: 'key', page.category | first -%}
+<article class="post">
+  <nav class="breadcrumb" aria-label="パンくずリスト">
+    <a href="{{ '/' | relative_url }}">手帳の目次</a>
+    <span aria-hidden="true">›</span> <span>{{ page.title }}</span>
+  </nav>
+  <h1>{{ page.title }}</h1>
+  <p>{{ page.description | default: topic.description }}</p>
+  {{ content }}
+  {% assign posts = site.posts | where: 'category', page.category %}
+  <h2 class="washi-h2">記事一覧（{{ posts.size }}件）</h2>
+  <div class="cards">
+    {% for post in posts %}
+    <div class="card">
+      <span class="tape"></span>
+      <h3><a href="{{ post.url | relative_url }}"><span class="check">✓</span>{{ post.title }}</a></h3>
+      <p>{{ post.description | default: post.excerpt | strip_html | truncate: 60 }}</p>
+    </div>
+    {% endfor %}
+  </div>
+  <a class="back" href="{{ '/' | relative_url }}">← 手帳の目次へ戻る</a>
+</article>

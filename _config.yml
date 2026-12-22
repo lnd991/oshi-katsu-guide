@@ -3,6 +3,7 @@ description: "推し活を無理なく続けるための段取りガイド。チ
 url: "https://lnd991.github.io"
 baseurl: "/oshi-katsu-guide"
 lang: ja
+timezone: Asia/Tokyo
 
 collections:
   posts:
@@ -32,4 +33,16 @@ topics:
     label: 予算・安全
     description: 無理のない予算管理と詐欺対策
 
-exclude: [README.md]
+# サイトとして公開しないファイル・フォルダ（SEO上も不要なものを配信しない）
+exclude:
+  - README.md
+  - ADS.md
+  - research
+  - scripts
+  - design
+  - videos
+  - cache
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor

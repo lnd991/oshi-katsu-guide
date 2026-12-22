@@ -5,16 +5,17 @@ permalink: /feed.xml
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>{{ site.title }}</title>
-  <subtitle>{{ site.description }}</subtitle>
-  <link href="{{ site.url }}{{ site.baseurl }}/"/>
-  <link rel="self" href="{{ site.url }}{{ site.baseurl }}/feed.xml"/>
-  <updated>{{ site.time | date_to_xmlschema }}</updated>
-  <id>{{ site.url }}{{ site.baseurl }}/</id>
+  <subtitle>{{ site.description | xml_escape }}</subtitle>
+  <link href="{{ '/' | absolute_url }}"/>
+  <link rel="self" href="{{ '/feed.xml' | absolute_url }}"/>
+  <updated>{% if site.posts.first %}{{ site.posts.first.date | date_to_xmlschema }}{% else %}{{ site.time | date_to_xmlschema }}{% endif %}</updated>
+  <id>{{ '/' | absolute_url }}</id>
+  <author><name>{{ site.title | xml_escape }}</name></author>
   {% for post in site.posts limit:20 %}
   <entry>
     <title>{{ post.title | xml_escape }}</title>
-    <link href="{{ site.url }}{{ post.url }}"/>
-    <id>{{ site.url }}{{ post.url }}</id>
+    <link href="{{ post.url | absolute_url }}"/>
+    <id>{{ post.url | absolute_url }}</id>
     <updated>{{ post.date | date_to_xmlschema }}</updated>
     <summary>{{ post.description | xml_escape }}</summary>
   </entry>

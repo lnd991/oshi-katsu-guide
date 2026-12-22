@@ -6,13 +6,22 @@ permalink: /sitemap.xml
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>{{ site.url }}{{ site.baseurl }}/</loc>
-    <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
-    <changefreq>daily</changefreq>
+    {% if site.posts.first %}<lastmod>{{ site.posts.first.date | date_to_xmlschema }}</lastmod>{% endif %}
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+  {% assign category_pages = site.pages | where: 'layout', 'category' %}
+  {% for p in category_pages %}
+  <url>
+    <loc>{{ site.url }}{{ p.url | relative_url }}</loc>
+    {% if site.posts.first %}<lastmod>{{ site.posts.first.date | date_to_xmlschema }}</lastmod>{% endif %}
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  {% endfor %}
   {% for post in site.posts %}
   <url>
-    <loc>{{ site.url }}{{ post.url }}</loc>
+    <loc>{{ site.url }}{{ post.url | relative_url }}</loc>
     {% if post.date %}<lastmod>{{ post.date | date_to_xmlschema }}</lastmod>{% endif %}
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
