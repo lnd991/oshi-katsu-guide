@@ -3,7 +3,8 @@ description: "推し活を無理なく続けるための段取りガイド。チ
 url: "https://lnd991.github.io"
 baseurl: "/oshi-katsu-guide"
 lang: ja
-timezone: Asia/Tokyo
+# 記事URLの日付がビルド環境によって変わらないよう固定（GitHub Pages は UTC でビルド）
+timezone: UTC
 
 collections:
   posts:
