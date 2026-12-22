@@ -1,0 +1,27 @@
+---
+layout: default
+---
+<h2 class="washi-h2">はじめに</h2>
+<p>このサイトは、これから推し活を始める人・続けていく人向けに、<strong>段取り</strong>をチェックリストでまとめるサイトです（準備中）。チケットの申し込み、現場の持ち物、グッズの保管、記録のしかた、予算管理まで順番に整えていきます。</p>
+
+{% for c in site.categories %}
+<h2 class="washi-h2" id="{{ c.key }}">{{ c.label }}</h2>
+<p style="color:#7a6c58;font-size:.9rem;margin-top:-8px">{{ c.description }}</p>
+{% assign posts = site.posts | where_exp: "post", "post.category == c.key" %}
+<div class="cards">
+  {% for post in posts %}
+  <div class="card">
+    <span class="tape"></span>
+    <span class="cat-badge">{{ c.label }}</span>
+    <h3><a href="{{ post.url | relative_url }}"><span class="check">✓</span>{{ post.title }}</a></h3>
+    <p>{{ post.description | default: post.excerpt | strip_html | truncate: 60 }}</p>
+  </div>
+  {% else %}
+  <div class="card">
+    <span class="tape"></span>
+    <h3>準備中です</h3>
+    <p>このカテゴリの記事は今後追加します。</p>
+  </div>
+  {% endfor %}
+</div>
+{% endfor %}

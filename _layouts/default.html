@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} - {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <p style="margin:0"><a href="{{ '/' | relative_url }}" style="text-decoration:none;color:inherit"><span class="site-title">推し活手帳</span></a></p>
+      <p class="site-desc">{{ site.description }}</p>
+      <nav class="cats">
+        {% for c in site.categories %}
+        <a href="{{ '/#' | append: c.key | relative_url }}">{{ c.label }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    {{ content }}
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p>推し活手帳 — 推し活を無理なく続けるための段取りガイド（準備中）</p>
+    </div>
+  </footer>
+</body>
+</html>

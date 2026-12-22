@@ -1,0 +1,141 @@
+/* 推し活手帳 - scrapbook design */
+:root {
+  --paper: #fdf6e9;
+  --paper-line: #e8dcc4;
+  --ink: #4a3f33;
+  --ink-soft: #7a6c58;
+  --pink: #f2b8c6;
+  --mint: #bfe3d0;
+  --lavender: #d8cdf0;
+  --yellow: #f5e3a8;
+  --red: #d95d67;
+  --card: #fffdf7;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  background-image: repeating-linear-gradient(transparent, transparent 31px, var(--paper-line) 32px);
+  color: var(--ink);
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+  line-height: 1.8;
+}
+a { color: #b0567a; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 24px 20px 64px; }
+
+/* header */
+header.site {
+  background: var(--card);
+  border-bottom: 3px dashed var(--pink);
+  padding: 28px 20px 18px;
+}
+header.site .wrap { padding-bottom: 0; }
+.site-title {
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin: 0;
+  display: inline-block;
+  background: linear-gradient(transparent 60%, var(--pink) 60%);
+}
+.site-desc { color: var(--ink-soft); margin: 8px 0 0; font-size: .95rem; }
+nav.cats { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+nav.cats a {
+  text-decoration: none;
+  font-size: .85rem;
+  padding: 3px 12px;
+  border-radius: 999px;
+  border: 1.5px solid var(--ink-soft);
+  color: var(--ink);
+  background: var(--card);
+}
+nav.cats a:nth-child(5n+1) { background: var(--pink); border-color: transparent; }
+nav.cats a:nth-child(5n+2) { background: var(--mint); border-color: transparent; }
+nav.cats a:nth-child(5n+3) { background: var(--lavender); border-color: transparent; }
+nav.cats a:nth-child(5n+4) { background: var(--yellow); border-color: transparent; }
+
+/* washi tape heading */
+.washi-h2 {
+  position: relative;
+  font-size: 1.25rem;
+  padding: 6px 0 6px 44px;
+  margin: 40px 0 16px;
+}
+.washi-h2::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 2px;
+  width: 34px; height: 16px;
+  background: var(--mint);
+  transform: rotate(-4deg);
+  opacity: .8;
+}
+
+/* check circle */
+.check { color: var(--red); margin-right: 6px; }
+
+/* article cards - polaroid style */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--paper-line);
+  box-shadow: 2px 3px 8px rgba(74, 63, 51, .12);
+  padding: 16px 16px 14px;
+  position: relative;
+}
+.card:nth-child(odd) { transform: rotate(-.6deg); }
+.card:nth-child(even) { transform: rotate(.5deg); }
+.card .tape {
+  position: absolute;
+  top: -9px; left: 50%;
+  width: 70px; height: 18px;
+  transform: translateX(-50%) rotate(-3deg);
+  opacity: .85;
+}
+.card:nth-child(odd) .tape { background: var(--pink); }
+.card:nth-child(even) .tape { background: var(--lavender); }
+.card h3 { margin: 8px 0 6px; font-size: 1.02rem; }
+.card h3 a { text-decoration: none; color: var(--ink); }
+.card p { margin: 0; font-size: .85rem; color: var(--ink-soft); }
+.card .cat-badge {
+  display: inline-block;
+  font-size: .72rem;
+  padding: 1px 10px;
+  border-radius: 999px;
+  background: var(--yellow);
+  margin-bottom: 4px;
+}
+
+/* official badge (from plan C) */
+.badge-official {
+  display: inline-block;
+  font-size: .72rem;
+  color: #fff;
+  background: var(--red);
+  border-radius: 3px;
+  padding: 1px 8px;
+  vertical-align: middle;
+  margin-left: 6px;
+}
+
+/* article body */
+article.post {
+  background: var(--card);
+  border: 1px solid var(--paper-line);
+  box-shadow: 2px 3px 8px rgba(74, 63, 51, .1);
+  padding: 28px 30px;
+  margin-top: 24px;
+}
+article.post h1 { font-size: 1.5rem; border-bottom: 3px dashed var(--pink); padding-bottom: 10px; }
+article.post h2 { font-size: 1.15rem; margin-top: 32px; }
+article.post ul li { margin: 4px 0; }
+.back {
+  display: inline-block;
+  margin-top: 28px;
+  font-size: .9rem;
+  text-decoration: none;
+}
+footer.site { border-top: 3px dashed var(--mint); margin-top: 48px; padding: 18px 20px; color: var(--ink-soft); font-size: .85rem; }
+@media (max-width: 560px) {
+  .cards { grid-template-columns: 1fr; }
+  .card:nth-child(odd), .card:nth-child(even) { transform: none; }
+}
