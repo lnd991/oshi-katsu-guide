@@ -135,6 +135,19 @@ article.post ul li { margin: 4px 0; }
   text-decoration: none;
 }
 footer.site { border-top: 3px dashed var(--mint); margin-top: 48px; padding: 18px 20px; color: var(--ink-soft); font-size: .85rem; }
+.more-wrap { margin: 16px 0 8px; }
+.more-btn {
+  font-family: inherit;
+  font-size: .9rem;
+  padding: 6px 22px;
+  border-radius: 999px;
+  border: 1.5px dashed var(--ink-soft);
+  background: var(--card);
+  color: var(--ink);
+  cursor: pointer;
+}
+.more-btn:hover { background: var(--yellow); border-color: transparent; }
+.more-count { font-size: .85rem; color: var(--ink-soft); margin-left: 10px; }
 @media (max-width: 560px) {
   .cards { grid-template-columns: 1fr; }
   .card:nth-child(odd), .card:nth-child(even) { transform: none; }

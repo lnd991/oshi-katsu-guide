@@ -37,5 +37,18 @@
 ## 注意
 
 - フィルタスクリプトは UTF-8（BOMなし）で書く。BOM があると ffmpeg が解析エラーになる。
-- フィルタ内のテキストは `'` `\` `%` `[` `]` を全角に置換してから埋め込む（`sanitize()`）。
+- フィルタ内のテキストは `'` `\` `%` `[` `]` `:` `,` `;` を全角に置換してから埋め込む（`sanitize()`）。半角の `:` はフィルタ解析エラーの原因になる。
 - OpenCode API の画像・動画生成は残高不足で使用不可（2026-12-22 確認）。ローカル ffmpeg で生成している。
+
+## サムネイル
+
+`make_thumbnails.py` … 既存の動画（`oshi-shorts\*.mp4`）に対応するサムネイル（1080x1920 PNG）を `thumbs\` に生成する。
+
+```powershell
+& "C:\Users\chi\Downloads\OpenMontage\.venv\Scripts\python.exe" "_tools\make_thumbnails.py"
+```
+
+- 背景テーマ6種 × レイアウト6種（中央テープ / 大きなNo. / 上部バンド / サイドバー / 下部ブロック / テープ重ね）を組み合わせ、30枚すべて見た目が変わる
+- ファイル名は動画と同じ（例: `01-after-show-departure-checklist.png`）
+- `make_short_videos.py` を import して記事パース・テーマ・drawtext を共通利用する
+

@@ -8,7 +8,7 @@ layout: default
 <h2 class="washi-h2" id="{{ c.key }}">{{ c.label }}</h2>
 <p style="color:#7a6c58;font-size:.9rem;margin-top:-8px">{{ c.description }}</p>
 {% assign posts = site.posts | where_exp: "post", "post.category == c.key" %}
-<div class="cards">
+<div class="cards" data-page-size="9" data-key="{{ c.key }}">
   {% for post in posts %}
   <div class="card">
     <span class="tape"></span>
@@ -24,4 +24,10 @@ layout: default
   </div>
   {% endfor %}
 </div>
+<div class="more-wrap" data-more-for="{{ c.key }}" hidden>
+  <button type="button" class="more-btn" data-more="{{ c.key }}">もっと見る</button>
+  <span class="more-count"></span>
+</div>
 {% endfor %}
+
+<script src="{{ '/assets/js/pagination.js' | relative_url }}" defer></script>
