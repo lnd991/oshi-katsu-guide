@@ -4,7 +4,7 @@ description: "ライブやイベントの記録を、当日中・週末・月1�
 category: record
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E8%A8%98%E9%8C%B2%20%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E8%A8%98%E9%8C%B2%20%E3%83%8E%E3%83%BC%E3%83%88&tag=oshikatsu-guide-22"
 affiliate_advertiser: "Amazon"
 ---
 

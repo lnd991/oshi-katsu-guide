@@ -4,7 +4,7 @@ description: "ライブやイベントで買ったグッズを、破損や紛失
 category: goods
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%A3%E3%83%AA%E3%83%BC%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%A3%E3%83%AA%E3%83%BC%E3%82%B1%E3%83%BC%E3%82%B9&tag=oshikatsu-guide-22"
 affiliate_advertiser: "Amazon"
 ---
 

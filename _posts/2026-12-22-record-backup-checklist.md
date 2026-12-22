@@ -4,7 +4,7 @@ description: "推し活の記録ノートやデータを失わないために、
 category: record
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91HDD&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91HDD&tag=oshikatsu-guide-22"
 affiliate_advertiser: "Amazon"
 ---
 

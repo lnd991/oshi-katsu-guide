@@ -4,7 +4,7 @@ description: "スマホやカメラにたまった現場の写真・動画を、
 category: record
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%86%99%E7%9C%9F%20%E6%95%B4%E7%90%86%20%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%86%99%E7%9C%9F%20%E6%95%B4%E7%90%86%20%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0&tag=oshikatsu-guide-22"
 affiliate_advertiser: "Amazon"
 ---
 

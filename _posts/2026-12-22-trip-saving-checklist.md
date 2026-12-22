@@ -4,7 +4,7 @@ description: "遠征費の節約案が本当に効果があるか、無理がな
 category: budget
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E8%B2%AF%E9%87%91%E7%AE%B1&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E8%B2%AF%E9%87%91%E7%AE%B1&tag=oshikatsu-guide-22"
 affiliate_advertiser: "Amazon"
 ---
 

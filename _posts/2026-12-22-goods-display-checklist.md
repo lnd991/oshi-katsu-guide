@@ -4,7 +4,7 @@ description: "推しグッズをきれいに長持ちさせて飾るために、
 category: goods
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%20%E3%83%87%E3%82%A3%E3%82%B9%E3%83%97%E3%83%AC%E3%82%A4&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%20%E3%83%87%E3%82%A3%E3%82%B9%E3%83%97%E3%83%AC%E3%82%A4&tag=oshikatsu-guide-22"
 affiliate_advertiser: "Amazon"
 ---
 

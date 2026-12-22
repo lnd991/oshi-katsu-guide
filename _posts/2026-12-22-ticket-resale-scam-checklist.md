@@ -4,7 +4,7 @@ description: "SNSや個人売買でのチケット取引のリスクと、安全
 category: budget
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%20%E8%BB%A2%E5%A3%B2&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%20%E8%BB%A2%E5%A3%B2&tag=oshikatsu-guide-22"
 affiliate_advertiser: "Amazon"
 ---
 

@@ -4,7 +4,7 @@ description: "コンビニや店頭でチケットを発券するときの、事
 category: ticket
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E9%9B%BB%E5%AD%90%E3%83%81%E3%82%B1%E3%83%83%E3%83%88&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E9%9B%BB%E5%AD%90%E3%83%81%E3%82%B1%E3%83%83%E3%83%88&tag=oshikatsu-guide-22"
 affiliate_advertiser: "Amazon"
 ---
 

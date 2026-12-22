@@ -4,7 +4,7 @@ description: "ぬいぐるみやマスコットを長くきれいに楽しむた
 category: goods
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%AC%E3%81%84%E3%81%90%E3%82%8B%E3%81%BF%20%E5%8F%8E%E7%B4%8D&tag=loopbg-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%AC%E3%81%84%E3%81%90%E3%82%8B%E3%81%BF%20%E5%8F%8E%E7%B4%8D&tag=oshikatsu-guide-22"
 affiliate_advertiser: "Amazon"
 ---
 
