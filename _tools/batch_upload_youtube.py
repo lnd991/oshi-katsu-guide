@@ -17,7 +17,7 @@ from googleapiclient import errors
 from googleapiclient.http import MediaFileUpload
 
 CHANNEL_ID = "UC3YP1oS_ab3CuvGdO7x6Vlg"
-BASE = r"C:\Users\chi\Downloads\blog-videos\oshi-shorts"
+BASE = r"C:\Users\chi\Downloads\oshi-katsu-guide\videos"
 META = os.path.join(BASE, "metadata.json")
 RESULTS = os.path.join(BASE, "youtube_upload_results.json")
 CATEGORY = "22"  # People & Blogs
@@ -68,6 +68,9 @@ def main():
             video_id = up.resumable_upload(insert_request)
         except errors.HttpError as err:
             content = (err.content or b"").decode("utf-8", "replace")
+            if "uploadLimitExceeded" in content or "exceeded the number of videos" in content:
+                print("UPLOAD LIMIT EXCEEDED - stopping (resets later)", flush=True)
+                break
             if err.resp.status == 403 and ("quota" in content.lower() or "exceeded" in content.lower()):
                 print("QUOTA EXCEEDED - stopping", flush=True)
                 break

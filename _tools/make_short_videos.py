@@ -21,8 +21,8 @@ from scipy.signal import lfilter
 
 ROOT = r"C:\Users\chi\Downloads\oshi-katsu-guide"
 POSTS = os.path.join(ROOT, "_posts")
-WORK = r"R:\Temp\opencode\oshi_batch"
-OUT = r"C:\Users\chi\Downloads\blog-videos\oshi-shorts"
+WORK = r"C:\Users\chi\Downloads\oshi-katsu-guide\cache\oshi_batch"
+OUT = r"C:\Users\chi\Downloads\oshi-katsu-guide\videos"
 EDGE = r"C:\Users\chi\.local\bin\edge-tts.exe"
 
 FONT_B = r"C\:/Windows/Fonts/YuGothB.ttc"
@@ -255,13 +255,13 @@ def drawtext(text, x, y, fs, color, font=FONT_M, start=None, end=None,
 
 
 # ---------------------------------------------------------------- build one video
-def build_video(idx, post, total):
-    theme = THEMES[idx % len(THEMES)]
+def build_video(no, post):
+    theme = THEMES[(no - 1) % len(THEMES)]
     tcolor = theme["bg"] if theme["name"] == "night" else theme["ink"]
-    bgm_idx = (idx * 5 + 2) % len(BGM_VARIANTS)
-    voice, rate, pitch = VOICES[idx % len(VOICES)]
+    bgm_idx = ((no - 1) * 5 + 2) % len(BGM_VARIANTS)
+    voice, rate, pitch = VOICES[(no - 1) % len(VOICES)]
     slug = os.path.splitext(os.path.basename(post["path"]))[0].replace("2026-12-22-", "")
-    base = f"{idx + 1:02d}-{slug}"
+    base = f"{no:02d}-{slug}"
     vdir = os.path.join(WORK, base)
     os.makedirs(vdir, exist_ok=True)
 
@@ -351,7 +351,7 @@ def build_video(idx, post, total):
                                     st + 0.6, en, fade=True))
 
     filters.append(drawtext(SITE, "(w-text_w)/2", 1150, 22, theme["soft"], FONT_M))
-    filters.append(drawtext(f"No.{idx + 1:02d}", "600", 1212, 18, theme["soft"], FONT_M))
+    filters.append(drawtext(f"No.{no:02d}", "600", 1212, 18, theme["soft"], FONT_M))
     filters.append(f"fade=t=in:st=0:d=0.6:color={theme['bg']}")
     filters.append(f"fade=t=out:st={total_dur - 0.8:.2f}:d=0.8:color={theme['bg']}[v]")
     filter_path = os.path.join(vdir, "filter.txt")
@@ -373,24 +373,35 @@ def build_video(idx, post, total):
         f.write(filter_txt)
 
     out_path = os.path.join(OUT, base + ".mp4")
-    row = {"no": idx + 1, "video": base + ".mp4", "title": post["title"],
+    row = {"no": no, "video": base + ".mp4", "title": post["title"],
            "theme": theme["name"], "bgm": bgm_idx, "voice": voice,
            "rate": rate, "pitch": pitch, "seconds": round(total_dur, 1)}
     if os.path.exists(out_path) and os.path.getsize(out_path) > 100000:
         print("   skip (already exists)", flush=True)
         return row
-    cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
-           "-f", "lavfi", "-i", f"color=c={theme['bg']}:s={W}x{H}:d={total_dur:.2f}:r={FPS}"]
+    common = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
+              "-f", "lavfi", "-i", f"color=c={theme['bg']}:s={W}x{H}:d={total_dur:.2f}:r={FPS}"]
     for si in range(n):
-        cmd += ["-i", os.path.join(vdir, f"n{si}.mp3")]
-    cmd += ["-i", bgm_path,
-            "-/filter_complex", filter_path,
-            "-map", "[v]", "-map", "[aout]", "-t", f"{total_dur:.2f}",
-            "-c:v", "libx264", "-preset", "fast", "-crf", "20", "-pix_fmt", "yuv420p",
-            "-c:a", "aac", "-b:a", "160k", out_path]
-    subprocess.run(cmd, check=True)
+        common += ["-i", os.path.join(vdir, f"n{si}.mp3")]
+    common += ["-i", bgm_path,
+               "-/filter_complex", filter_path,
+               "-map", "[v]", "-map", "[aout]", "-t", f"{total_dur:.2f}"]
+    encoders = [
+        ["-c:v", "h264_nvenc", "-preset", "p5", "-rc", "vbr", "-cq", "22", "-b:v", "0",
+         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", out_path],
+        ["-c:v", "libx264", "-preset", "fast", "-crf", "20",
+         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", out_path],
+    ]
+    for ei, enc in enumerate(encoders):
+        try:
+            subprocess.run(common + enc, check=True)
+            break
+        except subprocess.CalledProcessError:
+            if ei == len(encoders) - 1:
+                raise
+            print("   nvenc failed, falling back to libx264", flush=True)
 
-    return {"no": idx + 1, "video": base + ".mp4", "title": post["title"],
+    return {"no": no, "video": base + ".mp4", "title": post["title"],
             "theme": theme["name"], "bgm": bgm_idx, "voice": voice,
             "rate": rate, "pitch": pitch, "seconds": round(total_dur, 1)}
 
@@ -416,10 +427,22 @@ def main():
     if args.limit:
         posts = posts[:args.limit]
 
+    existing = {}
+    for p in glob.glob(os.path.join(OUT, "*.mp4")):
+        nn, _, slug = os.path.splitext(os.path.basename(p))[0].partition("-")
+        if nn.isdigit():
+            existing[slug] = int(nn)
+    next_no = max(existing.values(), default=0) + 1
+
     rows = []
-    for i, post in enumerate(posts):
-        print(f"[{i + 1}/{len(posts)}] {post['title']}", flush=True)
-        row = build_video(i, post, len(posts))
+    for post in posts:
+        slug = os.path.splitext(os.path.basename(post["path"]))[0].replace("2026-12-22-", "")
+        no = existing.get(slug)
+        if no is None:
+            no = next_no
+            next_no += 1
+        print(f"[{no:02d}] {post['title']}", flush=True)
+        row = build_video(no, post)
         rows.append(row)
         print("   ->", row["video"], row["theme"], "bgm", row["bgm"], row["voice"],
               row["seconds"], "s", flush=True)

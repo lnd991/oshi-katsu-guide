@@ -15,8 +15,8 @@
 & "C:\Users\chi\Downloads\OpenMontage\.venv\Scripts\python.exe" "_tools\make_short_videos.py" --all       # 全記事
 ```
 
-- 出力先: `C:\Users\chi\Downloads\blog-videos\oshi-shorts\`（`manifest.csv` に動画と記事の対応を記録）
-- 作業用: `R:\Temp\opencode\oshi_batch\`（一時。消えても再生成可能）
+- 出力先: `C:\Users\chi\Downloads\oshi-katsu-guide\videos\`（`manifest.csv` に動画と記事の対応を記録）
+- 作業用: `C:\Users\chi\Downloads\oshi-katsu-guide\cache\oshi_batch\`（一時。消えても再生成可能）
 - 既存の mp3 / BGM wav は再利用される（再実行は速い）
 
 ## バリエーション
@@ -40,15 +40,21 @@
 - フィルタ内のテキストは `'` `\` `%` `[` `]` `:` `,` `;` を全角に置換してから埋め込む（`sanitize()`）。半角の `:` はフィルタ解析エラーの原因になる。
 - OpenCode API の画像・動画生成は残高不足で使用不可（2026-12-22 確認）。ローカル ffmpeg で生成している。
 
+## 記事フォーマット
+
+- 記事は6タイプをローテーションする: checklist / guide / compare / essay / glossary / template（`format:` frontmatter）。ルールは `C:\Users\chi\Downloads\loop-platform\ops\prompts\02-draft.md` に記載。
+- 動画テンプレは現在 checklist 前提（`## 見出し` + 箇条書き → 1シーン）。他タイプの記事が増えたら `make_short_videos.py` に format 別レイアウトを追加する（例: essay は1シーン1文、compare は左右の比較カード）。
+
+
 ## サムネイル
 
-`make_thumbnails.py` … 既存の動画（`oshi-shorts\*.mp4`）に対応するサムネイル（1080x1920 PNG）を `thumbs\` に生成する。
+`make_thumbnails.py` … 既存の動画（`videos\*.mp4`）に対応するサムネイル（1080x1920 PNG）を `thumbs\` に生成する。
 
 ```powershell
 & "C:\Users\chi\Downloads\OpenMontage\.venv\Scripts\python.exe" "_tools\make_thumbnails.py"
 ```
 
-- 背景テーマ6種 × レイアウト6種（中央テープ / 大きなNo. / 上部バンド / サイドバー / 下部ブロック / テープ重ね）を組み合わせ、30枚すべて見た目が変わる
+- 背景テーマ6種 × レイアウト6種（中央テープ / 大きなNo. / 上部バンド / サイドバー / 下部ブロック / テープ重ね）を組み合わせ、動画ごとに見た目が変わる
 - ファイル名は動画と同じ（例: `01-after-show-departure-checklist.png`）
 - `make_short_videos.py` を import して記事パース・テーマ・drawtext を共通利用する
 

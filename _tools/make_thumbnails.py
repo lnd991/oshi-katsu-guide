@@ -12,8 +12,8 @@ import subprocess
 import make_short_videos as m
 
 W, H = 1080, 1920
-OUT = r"C:\Users\chi\Downloads\blog-videos\oshi-shorts\thumbs"
-WORK = r"R:\Temp\opencode\oshi_thumbs"
+OUT = r"C:\Users\chi\Downloads\oshi-katsu-guide\videos\thumbs"
+WORK = r"C:\Users\chi\Downloads\oshi-katsu-guide\cache\oshi_thumbs"
 CATS = {"live": "ライブ", "goods": "グッズ", "ticket": "チケット",
         "record": "記録", "budget": "予算"}
 
