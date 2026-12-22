@@ -3,6 +3,9 @@ title: "体調を崩さないための準備チェックリスト"
 description: "遠征や長時間の公演で体調を崩さないよう、前日から当日にかけて整えるためのチェックリスト。"
 category: live
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A9%E3%82%A4%E3%83%96%20%E6%8C%81%E3%81%A1%E7%89%A9%20%E3%82%B0%E3%83%83%E3%82%BA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 お目当ての公演本番に体調が付いていけるかどうかは、前日までの過ごし方で大きく変わります。基本的な準備を確認しておきましょう。

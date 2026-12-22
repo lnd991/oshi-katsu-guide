@@ -3,6 +3,9 @@ title: "配信視聴の準備チェックリスト"
 description: "ライブ配信を見逃さず快適に視聴するため、視聴環境と当日の流れを事前に整えるチェックリスト。"
 category: live
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A9%E3%82%A4%E3%83%96%20%E6%8C%81%E3%81%A1%E7%89%A9%20%E3%82%B0%E3%83%83%E3%82%BA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 配信は視聴環境さえ整えておけば、自宅にいながら現場に近い体験ができます。配信開始前の準備を確認しましょう。

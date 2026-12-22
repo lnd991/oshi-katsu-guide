@@ -3,6 +3,9 @@ title: "高額商品を買う前の冷静判断チェックリスト"
 description: "高額なグッズやチケットの前の冷静判断の手順と確認項目。"
 category: budget
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E8%A8%88%E7%B0%BF%20%E3%82%A2%E3%83%97%E3%83%AA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 高額な商品ほど、感情が先行して判断しやすいものです。買う前の時間と質問が、後悔を減らします。

@@ -3,6 +3,9 @@ title: "SNS発信の段取りとルール決めチェックリスト"
 description: "推し活のSNS発信を、自分のルールを決めて安心して続けるためのチェックリスト。"
 category: record
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E8%A8%98%E9%8C%B2%20%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 SNS発信は推し活の楽しみの1つですが、決めておいたルールがあると慌てずに済みます。自分用のルールを作りましょう。

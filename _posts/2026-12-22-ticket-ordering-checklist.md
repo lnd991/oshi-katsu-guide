@@ -3,6 +3,9 @@ title: "チケット申込の前に確認することチェックリスト"
 description: "先行受付・一般受付の仕組みと、申し込み前の確認項目を整理します。"
 category: ticket
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 チケット受付は、先行・一般・当選後の支払いと、段階が分かれています。申し込む前に流れをつかんでおくと慌てません。

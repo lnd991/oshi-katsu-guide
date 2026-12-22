@@ -3,6 +3,9 @@ title: "タペストリー・ポスターの保管チェックリスト"
 description: "大きくて収納に困るタペストリーとポスターを、折りじわや色あせから守る保管チェックリスト。"
 category: goods
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%9A%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%20%E5%8F%8E%E7%B4%8D&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 タペストリーとポスターは大きいぶん、折りじわと色あせが出やすいグッズです。置き場所の工夫で長持ちさせられます。

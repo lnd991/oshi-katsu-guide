@@ -3,6 +3,9 @@ title: "現場限定グッズと常設グッズの見分け方チェックリス
 description: "会場限定・期間限定・常設販売のグッズを見分けて、買い逃しと誤解を防ぐチェックリスト。"
 category: goods
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%82%B0%E3%83%83%E3%82%BA%20%E5%8F%8E%E7%B4%8D&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 グッズには「この現場だけ」「期間限定」「いつでも買える」など複数の販売形態があります。違いを知っておくと買い逃しが減ります。

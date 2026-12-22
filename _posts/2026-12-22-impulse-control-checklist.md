@@ -3,6 +3,9 @@ title: "衝動買いを防ぐ仕組みづくりチェックリスト"
 description: "推し活の衝動買いを意志力ではなく仕組みで防ぐための確認項目。"
 category: budget
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E8%A8%88%E7%B0%BF%20%E3%82%A2%E3%83%97%E3%83%AA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 「気づいたら買っていた」をなくすには、意志力に頼らず仕組みで防ぐのが効果的です。事前のルール決めが鍵になります。

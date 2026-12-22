@@ -3,6 +3,9 @@ title: "ライブ当日の時間配分チェックリスト"
 description: "開場から終演までの動きを逆算して組み、当日慌てずに過ごすための時間配分チェックリスト。"
 category: live
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A9%E3%82%A4%E3%83%96%20%E6%8C%81%E3%81%A1%E7%89%A9%20%E3%82%B0%E3%83%83%E3%82%BA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ライブ当日は、やりたいことが重なって時間が足りなくなりがちです。開演時刻から逆算して大まかな予定を決めておくと、余裕をもって動けます。

@@ -3,6 +3,9 @@ title: "グッズを買う前に確認することチェックリスト"
 description: "グッズ売り場に並ぶ前に、種類・価格・持ち帰り方法を確認して後悔しない買い物をするためのチェックリスト。"
 category: goods
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%82%B0%E3%83%83%E3%82%BA%20%E5%8F%8E%E7%B4%8D&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 グッズは現場の熱気で衝動買いしやすいものです。並ぶ前に確認項目を決めておくと、後悔が減ります。

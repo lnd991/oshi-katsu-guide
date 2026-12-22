@@ -3,6 +3,9 @@ title: "遠征記録と費用の記録チェックリスト"
 description: "遠征の移動・宿泊・費用を記録して、次回の計画と予算づくりに活かすチェックリスト。"
 category: record
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E8%A8%98%E9%8C%B2%20%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 遠征は楽しい反面、費用と疲れがたまりやすいもの。記録を残すと次回の計画がぐっと楽になります。

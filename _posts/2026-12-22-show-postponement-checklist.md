@@ -3,6 +3,9 @@ title: "公演中止・延期時の対応チェックリスト"
 description: "公演の中止や延期が発表されたとき、落ち着いて対応するための確認項目を整理します。"
 category: ticket
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 公演の中止・延期が発表されると、焦って行動しがちです。まず公式発表を確認し、払い戻しや振替公演の案内を待つのが基本です。

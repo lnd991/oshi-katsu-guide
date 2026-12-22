@@ -3,6 +3,9 @@ title: "ファンクラブ会費と更新月の管理チェックリスト"
 description: "ファンクラブの更新月を忘れずに管理し、会費の出費を年度計画に組み込むためのチェックリスト。"
 category: budget
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E8%A8%88%E7%B0%BF%20%E3%82%A2%E3%83%97%E3%83%AA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ファンクラブの更新時期が重なると出費がかさみます。更新月を先に把握しておくと、予算が組みやすくなります。

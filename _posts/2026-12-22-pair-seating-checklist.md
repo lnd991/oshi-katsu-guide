@@ -3,6 +3,9 @@ title: "連番・ペア席の段取りチェックリスト"
 description: "友人や家族と並んで観るための、申込時と当日の確認項目を整理します。"
 category: ticket
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 友人や家族と並んで観たいときは、申込方法と同行者情報の登録がポイントになります。連番になるかどうかは公演や席種のルール次第なので、事前の確認が大切です。

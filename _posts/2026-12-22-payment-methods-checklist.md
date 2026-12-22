@@ -3,6 +3,9 @@ title: "支払い方法の整理と管理チェックリスト"
 description: "推し活で使う支払い方法を整理し、締め日と残高を見失わないための確認項目。"
 category: budget
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E8%A8%88%E7%B0%BF%20%E3%82%A2%E3%83%97%E3%83%AA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 推し活の支払いは現金・カード・電子マネーと分散しがちです。整理しておくと、後から来る請求に慌てません。

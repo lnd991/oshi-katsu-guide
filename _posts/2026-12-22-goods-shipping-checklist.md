@@ -3,6 +3,9 @@ title: "グッズの梱包と発送の準備チェックリスト"
 description: "グッズを同人誌即売会の搬入や友達への譲渡などで郵送する際の梱包・発送準備チェックリスト。"
 category: goods
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%82%B0%E3%83%83%E3%82%BA%20%E5%8F%8E%E7%B4%8D&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 グッズを郵送するとき、梱包の丁寧さが届き具合を左右します。緩衝材と材質ごとの工夫で破損をかなり防げます。

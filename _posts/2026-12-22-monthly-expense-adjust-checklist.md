@@ -3,6 +3,9 @@ title: "月ごとの費用まとめと翌月調整チェックリスト"
 description: "月の推し活費をまとめ、翌月の予算に反映して調整するための確認項目。"
 category: budget
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E8%A8%88%E7%B0%BF%20%E3%82%A2%E3%83%97%E3%83%AA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 月末にほんの数分の振り返りがあれば、翌月は慌てずに済みます。まとめと調整の手順を決めておきましょう。

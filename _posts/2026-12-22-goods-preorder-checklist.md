@@ -3,6 +3,9 @@ title: "先行予約でグッズを買う段取りチェックリスト"
 description: "先行予約の開始から入金・届くまでを逃さず進めるための段取りチェックリスト。"
 category: goods
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%82%B0%E3%83%83%E3%82%BA%20%E5%8F%8E%E7%B4%8D&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 先行予約は受付期間が短く、うっかり見逃すと一般販売まで待つことになります。段取りを先に決めておくと安心です。

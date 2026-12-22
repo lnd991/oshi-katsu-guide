@@ -3,6 +3,9 @@ title: "推し活の目標設定チェックリスト"
 description: "漠然と楽しむだけでなく、自分なりの目標を決めて推し活の満足度を上げるチェックリスト。"
 category: record
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E8%A8%98%E9%8C%B2%20%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 推し活に正解はありませんが、目標を決めておくと「何を優先するか」で迷わなくなります。

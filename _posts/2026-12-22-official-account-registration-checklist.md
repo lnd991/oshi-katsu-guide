@@ -3,6 +3,9 @@ title: "公式アカウントと会員登録の準備チェックリスト"
 description: "チケット受付に備えて公式会員登録とアカウント準備を整えるためのチェックリスト。"
 category: ticket
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 先行受付は会員登録が済んでいないとそもそも応募できません。ツアー発表の前に、準備を整えておくと安心です。

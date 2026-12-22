@@ -3,6 +3,9 @@ title: "推し活と生活のバランス見直しチェックリスト"
 description: "推し活の時間とお金が生活を圧迫していないか、定期的に見直すための確認項目。"
 category: budget
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E8%A8%88%E7%B0%BF%20%E3%82%A2%E3%83%97%E3%83%AA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 推し活は生活を支える元気の源でもありますが、占める割合が大きくなりすぎると続けにくくなります。定期的にバランスを見直しましょう。

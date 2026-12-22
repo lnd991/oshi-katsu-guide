@@ -3,6 +3,9 @@ title: "初ライブの持ち物チェックリスト"
 description: "初めてのライブ・イベントに持っていくものを、当日朝と会場到着後に分けて確認します。"
 category: live
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A9%E3%82%A4%E3%83%96%20%E6%8C%81%E3%81%A1%E7%89%A9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 初めての現場は、何を持っていけばいいか分からず不安になりがちです。前日と当日朝の2回に分けて確認しましょう。

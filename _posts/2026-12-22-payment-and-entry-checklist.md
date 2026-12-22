@@ -3,6 +3,9 @@ title: "当選後の支払いと入場準備チェックリスト"
 description: "チケットの抽選に当たった後、支払い期限から当日入場までの段取りを確認します。"
 category: ticket
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 抽選に当たったら、支払い期限までの段取りが勝負です。期限切れで失効すると非常にもったいないので、当日にやることを順番に確認します。

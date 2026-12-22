@@ -3,6 +3,9 @@ title: "帰り道の安全確保チェックリスト"
 description: "終演後の移動で疲れと人混みの中でも安全に帰宅するためのチェックリスト。"
 category: live
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A9%E3%82%A4%E3%83%96%20%E6%8C%81%E3%81%A1%E7%89%A9%20%E3%82%B0%E3%83%83%E3%82%BA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 終演後は興奮と疲労で判断力が落ちがちです。帰り道の安全は、終演前に決めておくのが一番確実です。

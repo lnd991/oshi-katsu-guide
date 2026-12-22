@@ -3,6 +3,9 @@ title: "初めての会場でのアクセス確認チェックリスト"
 description: "行き慣らない会場でも当日迷わないよう、移動経路と所要時間を事前に確認するチェックリスト。"
 category: live
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 初めての会場は、当日の移動だけで思わぬ時間を使いがちです。前日までに経路を確認しておけば、余裕をもって到着できます。

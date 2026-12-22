@@ -7,6 +7,15 @@ layout: default
     <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
     {% if page.category %} | {{ page.category }}{% endif %}
   </p>
+  {% if page.affiliate %}
+  <p class="ad-disclosure" style="font-size:.85rem;color:#7a6c58">この記事にはアフィリエイト広告を含みます。</p>
+  {% endif %}
   {{ content }}
+  {% if page.affiliate_link %}
+  <aside class="cta" style="border:1px dashed #c9b79a;border-radius:8px;padding:1rem;margin:1.5rem 0;background:#fffdf7">
+    <p style="margin:0 0 .5rem;font-size:.8rem;color:#7a6c58">広告 (PR) | {{ page.affiliate_advertiser }}</p>
+    <a href="{{ page.affiliate_link }}" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" style="font-weight:bold">関連グッズをチェックする →</a>
+  </aside>
+  {% endif %}
   <a class="back" href="{{ '/' | relative_url }}">← 手帳の目次へ戻る</a>
 </article>

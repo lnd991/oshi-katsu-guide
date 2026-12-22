@@ -3,6 +3,9 @@ title: "1年の推し活を振り返る年末記録チェックリスト"
 description: "年末に1年の推し活を振り返り、よかったことを記録して来年の楽しみにつなげるためのチェックリスト。"
 category: record
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E8%A8%98%E9%8C%B2%20%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 年末は、1年の推し活を振り返るのにぴったりの季節です。思い出を記録しておくと、来年の楽しみの計画にも役立ちます。

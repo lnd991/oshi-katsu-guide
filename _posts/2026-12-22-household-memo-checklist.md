@@ -3,6 +3,9 @@ title: "推し活費の家計メモのつけ方チェックリスト"
 description: "面倒にならない家計メモの形式と続け方を決めるための確認項目。"
 category: budget
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E8%A8%88%E7%B0%BF%20%E3%82%A2%E3%83%97%E3%83%AA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 家計メモは詳しければいいものではありません。続けやすい形に落とし込むことが大切です。

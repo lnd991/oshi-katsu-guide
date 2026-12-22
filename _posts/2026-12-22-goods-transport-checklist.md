@@ -3,6 +3,9 @@ title: "現場からグッズを安全に持ち帰るチェックリスト"
 description: "ライブやイベントで買ったグッズを、破損や紛失なく自宅まで持ち帰るためのチェックリスト。"
 category: goods
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%A3%E3%83%AA%E3%83%BC%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 現場で買ったグッズは、帰り道の移動や人混みで傷みやすいものです。帰る前のひと手間で状態が変わります。

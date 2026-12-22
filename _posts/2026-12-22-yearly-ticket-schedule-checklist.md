@@ -3,6 +3,9 @@ title: "年間の受付スケジュール管理チェックリスト"
 description: "先行受付・一般受付・支払い期限を1年単位で整理し、抜けや失効を防ぐチェックリスト。"
 category: ticket
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 チケット受付は、発表から受付・当落・支払いまで複数の期限が連続します。年間の予定を先に整理しておくと、締切の見逃しや支払いの失効を防げます。

@@ -3,6 +3,9 @@ title: "交通手段と宿の比較手順チェックリスト"
 description: "遠征の交通と宿を、迷いが出ない手順で比較して決めるための確認項目。"
 category: budget
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E8%A8%88%E7%B0%BF%20%E3%82%A2%E3%83%97%E3%83%AA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 交通と宿は組み合わせで総額が大きく変わります。比較の順番を決めておくと、後悔の少ない選択ができます。

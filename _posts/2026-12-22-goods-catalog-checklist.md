@@ -3,6 +3,9 @@ title: "コレクションの写真台帳づくりチェックリスト"
 description: "手持ちのグッズを写真と記録で一覧化し、いつ・どこで買ったか分かる台帳を作るチェックリスト。"
 category: goods
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%82%B0%E3%83%83%E3%82%BA%20%E5%8F%8E%E7%B4%8D&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 グッズが増えると「あのバッジ、いつ買ったっけ？」が増えます。写真台帳があれば、所有物の全体像がひと目でわかります。

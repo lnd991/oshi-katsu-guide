@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lnd991.github.io/oshi-katsu-guide/sitemap.xml

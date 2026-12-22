@@ -3,6 +3,9 @@ title: "当選メールとフィッシングの見分けチェックリスト"
 description: "当選通知を装った詐欺メールに騙されないための、確認ポイントと対処を整理します。"
 category: ticket
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 抽選結果の発表時期には、当選や当たり前席を装った不審なメール・DMが紛れ込むことがあります。落ち着いて確認すれば、見分けはつけられます。

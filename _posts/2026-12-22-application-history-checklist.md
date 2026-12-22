@@ -3,6 +3,9 @@ title: "申込履歴の記録チェックリスト"
 description: "チケットやイベントの申し込みを、締切や当落の見逃しがないように記録するチェックリスト。"
 category: record
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E8%A8%98%E9%8C%B2%20%E3%83%8E%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 先行受付や抽選の申込は種類が多く、記録しておかないと締切や入金を忘れがちです。申込ごとに残しておきましょう。

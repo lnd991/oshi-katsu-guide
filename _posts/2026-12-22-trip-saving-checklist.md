@@ -3,6 +3,9 @@ title: "遠征費の節約アイデアを評価するチェックリスト"
 description: "遠征費の節約案が本当に効果があるか、無理がないかを見極める確認項目。"
 category: budget
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E8%B2%AF%E9%87%91%E7%AE%B1&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 遠征費は節約の余地が大きい反面、方法を間違えると現場の楽しさを損ないます。アイデアを「採用するか」で判断するチェックリストです。

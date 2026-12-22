@@ -3,6 +3,9 @@ title: "座席が見えるか事前確認するチェックリスト"
 description: "申し込み前に座席の見え方を調べ、後悔しない席選びをするためのチェックリスト。"
 category: ticket
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 同じ会場でも、席の場所で見え方は大きく変わります。申し込みの前に会場の情報を調べておくと、席種選びの後悔を減らせます。

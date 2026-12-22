@@ -3,6 +3,9 @@ title: "現場での人間関係とマナーの準備チェックリスト"
 description: "現場で周囲と気持ちよく過ごし、トラブルを避けるための振る舞いを事前に整理するチェックリスト。"
 category: live
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A9%E3%82%A4%E3%83%96%20%E6%8C%81%E3%81%A1%E7%89%A9%20%E3%82%B0%E3%83%83%E3%82%BA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 現場は初対面の人と一日を共有する場所です。マナーの基準を先に持っておくと、自分も周囲も気持ちよく過ごせます。

@@ -3,6 +3,9 @@ title: "雨の日の現場対策チェックリスト"
 description: "雨の日のライブ・イベントで、荷物と自分を守りながら快適に過ごすためのチェックリスト。"
 category: live
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%AC%E3%82%A4%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%88&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 雨の日は移動も整列も時間がかかり、いつもより余裕が必要です。前日と当日朝に分けて準備しておくと安心です。

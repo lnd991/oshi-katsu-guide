@@ -3,6 +3,9 @@ title: "ファンクラブ入会の段取りチェックリスト"
 description: "ファンクラブに入会する前に確認したい費用・特典・手続きの流れを整理します。"
 category: ticket
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ファンクラブは、チケットの先行受付に参加したいときの入り口になります。入会前に全体の流れをつかんでおくと、急なツアー発表でも慌てません。

@@ -3,6 +3,9 @@ title: "夏の暑い日の現場対策チェックリスト"
 description: "猛暑日の屋外・屋内イベントで体調を守り、公演に集中するためのチェックリスト。"
 category: live
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%86%B7%E5%8D%B4%E3%82%B0%E3%83%83%E3%82%BA&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 夏の現場は、暑さ対策が公演を楽しむための前提になります。屋外・屋内どちらでも準備の考え方は同じです。

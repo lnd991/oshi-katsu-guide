@@ -3,6 +3,9 @@ title: "グッズを長持ちさせる保管チェックリスト"
 description: "グッズを購入後もきれいに保つための保管場所・保管方法・定期確認のチェックリスト。"
 category: goods
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8F%8E%E7%B4%8D%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9&tag=loopbg-22"
+affiliate_advertiser: "Amazon"
 ---
 
 グッズは保管のしかたで寿命が大きく変わります。直射日光・湿気・圧迫の3つが大敵です。
