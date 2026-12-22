@@ -21,7 +21,7 @@
       if (count) count.textContent = '（残り ' + rest + ' 件）';
     }
     btn.addEventListener('click', function () {
-      shown += PAGE_SIZE;
+      shown = Math.min(shown + PAGE_SIZE, cards.length);
       apply();
     });
     apply();
