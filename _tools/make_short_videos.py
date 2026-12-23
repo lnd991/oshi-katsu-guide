@@ -192,7 +192,7 @@ def parse_post(path):
     for raw in body.splitlines():
         line = raw.strip()
         if line.startswith("## "):
-            cur = {"title": clean_md(line[3:]), "items": []}
+            cur = {"title": clean_md(line[3:]), "items": [], "paras": []}
             sections.append(cur)
         elif line.startswith("# "):
             continue
@@ -200,9 +200,11 @@ def parse_post(path):
             it = clean_md(line[2:])
             if it:
                 cur["items"].append(it)
+        elif line and cur is not None:
+            cur["paras"].append(clean_md(line))
         elif line and cur is None and not line.startswith("出典"):
             intro.append(clean_md(line))
-    sections = [s for s in sections if s["items"]]
+    sections = [s for s in sections if s["items"] or s["paras"]]
     return {"path": path, "title": meta.get("title", ""), "desc": meta.get("description", ""),
             "category": meta.get("category", ""), "date": meta.get("date", ""),
             "intro": intro, "sections": sections}
@@ -260,26 +262,38 @@ def build_video(no, post):
     tcolor = theme["bg"] if theme["name"] == "night" else theme["ink"]
     bgm_idx = ((no - 1) * 5 + 2) % len(BGM_VARIANTS)
     voice, rate, pitch = VOICES[(no - 1) % len(VOICES)]
-    slug = os.path.splitext(os.path.basename(post["path"]))[0].replace("2026-12-22-", "")
+    slug = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", os.path.splitext(os.path.basename(post["path"]))[0])
     base = f"{no:02d}-{slug}"
     vdir = os.path.join(WORK, base)
     os.makedirs(vdir, exist_ok=True)
 
-    sections = post["sections"]
+    contents = []
+    for sec in post["sections"]:
+        items = sec["items"][:3]
+        if not items and sec.get("paras"):
+            text = "".join(sec["paras"])
+            sents = [x.strip() for x in re.split(r"(?<=。)", text) if x.strip()]
+            items = ["".join(sents[i:i + 2]) for i in range(0, len(sents), 2)][:3]
+        if items:
+            contents.append({"title": sec["title"], "items": items})
+    if not contents and post["intro"]:
+        text = "".join(post["intro"])
+        sents = [x.strip() for x in re.split(r"(?<=。)", text) if x.strip()]
+        items = ["".join(sents[i:i + 2]) for i in range(0, len(sents), 2)][:3]
+        contents.append({"title": post["title"], "items": items})
+
     # 尺が長くなりすぎないように、推定文字数からセクション数を調整
     est_chars = len(post["title"]) + 8
-    for sec in sections[:3]:
+    for sec in contents[:3]:
         est_chars += len(sec["title"]) + sum(min(len(i), 30) + 2 for i in sec["items"][:3])
     max_sections = 3 if est_chars <= 150 else 2
-    sections = sections[:max_sections]
+    contents = contents[:max_sections]
 
     scenes = []
     # scene 0: title
     scenes.append({"kind": "title", "title": post["title"], "desc": truncate(post["desc"], 40)})
-    for sec in sections:
-        items = sec["items"][:3]
-        scenes.append({"kind": "section", "header": sec["title"], "items": items,
-                       "disp": [truncate(i, 19) for i in items]})
+    for sec in contents:
+        scenes.append({"kind": "section", "header": sec["title"], "items": sec["items"]})
     scenes.append({"kind": "end"})
 
     # narration per scene
@@ -287,7 +301,9 @@ def build_video(no, post):
         if sc["kind"] == "title":
             text = sc["title"] + "。"
         elif sc["kind"] == "section":
-            text = sc["header"] + "。" + "、".join(sc["items"]) + "。"
+            joined = "".join(it if it.endswith(("。", "！", "？")) else it + "、"
+                             for it in sc["items"]).rstrip("、")
+            text = sc["header"] + "。" + joined + "。"
         else:
             text = f"{SITE}でした。"
         txt_path = os.path.join(vdir, f"n{si}.txt")
@@ -339,11 +355,13 @@ def build_video(no, post):
             htxt = theme["bg"] if theme["name"] == "night" else theme["ink"]
             filters.append(drawtext(truncate(sc["header"], 15), "60", 150, 34, htxt, FONT_B, st, en,
                                     fade=True, box=accent, border=14))
-            for k, item in enumerate(sc["disp"]):
-                y = 300 + k * 88
-                ts = st + 0.6 + k * 0.8
+            for k, item in enumerate(sc["items"]):
+                y = 300 + k * 120
+                ts = st + 0.6 + k * 0.9
                 filters.append(drawtext("●", "60", y + 9, 18, theme["bullet"], FONT_M, ts, en, fade=True))
-                filters.append(drawtext(item, "96", y, 28, theme["ink"], FONT_M, ts, en, fade=True))
+                for li, line in enumerate(wrap_chars(item, 19)[:2]):
+                    filters.append(drawtext(line, "96", y + li * 36, 28, theme["ink"],
+                                            FONT_M, ts + li * 0.1, en, fade=True))
         else:
             filters.append(drawtext(SITE, "(w-text_w)/2", 520, 54, tcolor, FONT_B,
                                     st + 0.2, en, fade=True, box=theme["accents"][1], border=18))
@@ -351,7 +369,6 @@ def build_video(no, post):
                                     st + 0.6, en, fade=True))
 
     filters.append(drawtext(SITE, "(w-text_w)/2", 1150, 22, theme["soft"], FONT_M))
-    filters.append(drawtext(f"No.{no:02d}", "600", 1212, 18, theme["soft"], FONT_M))
     filters.append(f"fade=t=in:st=0:d=0.6:color={theme['bg']}")
     filters.append(f"fade=t=out:st={total_dur - 0.8:.2f}:d=0.8:color={theme['bg']}[v]")
     filter_path = os.path.join(vdir, "filter.txt")
@@ -436,7 +453,7 @@ def main():
 
     rows = []
     for post in posts:
-        slug = os.path.splitext(os.path.basename(post["path"]))[0].replace("2026-12-22-", "")
+        slug = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", os.path.splitext(os.path.basename(post["path"]))[0])
         no = existing.get(slug)
         if no is None:
             no = next_no

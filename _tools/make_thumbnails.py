@@ -7,6 +7,7 @@
 """
 import glob
 import os
+import re
 import subprocess
 
 import make_short_videos as m
@@ -125,7 +126,7 @@ def main():
     os.makedirs(WORK, exist_ok=True)
     posts = [m.parse_post(p) for p in sorted(glob.glob(os.path.join(m.POSTS, "*.md")))]
     posts = [p for p in posts if p]
-    by_slug = {os.path.splitext(os.path.basename(p["path"]))[0].replace("2026-12-22-", ""): p
+    by_slug = {re.sub(r"^\d{4}-\d{2}-\d{2}-", "", os.path.splitext(os.path.basename(p["path"]))[0]): p
                for p in posts}
     videos = sorted(glob.glob(os.path.join(m.OUT, "*.mp4")))
     for vpath in videos:

@@ -36,21 +36,23 @@ def save_results(done):
 
 
 def main():
-    limit = int(sys.argv[1]) if len(sys.argv) > 1 else 0
+    max_new = int(sys.argv[1]) if len(sys.argv) > 1 else 0
     with open(META, encoding="utf-8") as f:
         rows = json.load(f)
-    if limit:
-        rows = rows[:limit]
     done = load_results()
 
     youtube = up.get_authenticated_service(up.find_client_secrets())
     channel = up.verify_channel(youtube, CHANNEL_ID)
     print("channel ok:", channel, flush=True)
 
+    uploaded_now = 0
     for row in rows:
         if row["video"] in done:
             print("skip", row["video"], flush=True)
             continue
+        if max_new and uploaded_now >= max_new:
+            print("MAX NEW REACHED - stopping", flush=True)
+            break
         body = {
             "snippet": {
                 "title": row["yt_title"],
@@ -87,6 +89,7 @@ def main():
                 print("thumbnail failed", (err.content or b"")[:200], flush=True)
         done[row["video"]] = {"video": row["video"], "video_id": video_id,
                               "url": "https://youtu.be/" + video_id, "title": row["yt_title"]}
+        uploaded_now += 1
         save_results(done)
         print("UPLOADED", row["video"], video_id, flush=True)
 
