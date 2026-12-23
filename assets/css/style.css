@@ -169,6 +169,9 @@ footer.site { border-top: 3px dashed var(--mint); margin-top: 48px; padding: 18p
 }
 .more-btn:hover { background: var(--yellow); border-color: transparent; }
 .more-count { font-size: .85rem; color: var(--ink-soft); margin-left: 10px; }
+.sns-links { display: flex; gap: 14px; flex-wrap: wrap; }
+.sns-links a { color: var(--ink-soft); text-decoration: none; border-bottom: 1.5px dashed var(--pink); }
+.sns-links a:hover { color: var(--ink); }
 @media (max-width: 560px) {
   .cards { grid-template-columns: 1fr; }
   .card:nth-child(odd), .card:nth-child(even) { transform: none; }
