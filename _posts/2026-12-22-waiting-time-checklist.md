@@ -4,7 +4,7 @@ description: "開場・開演までの待ち時間を、体力と気持ちを整
 category: live
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A9%E3%82%A4%E3%83%96%20%E6%8C%81%E3%81%A1%E7%89%A9%20%E3%82%B0%E3%83%83%E3%82%BA&tag=oshikatsu-guide-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%81%BF%E6%A4%85%E5%AD%90&tag=oshikatsu-guide-22"
 affiliate_advertiser: "Amazon"
 ---
 

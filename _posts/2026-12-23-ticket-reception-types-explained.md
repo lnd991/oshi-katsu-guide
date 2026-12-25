@@ -3,6 +3,9 @@ title: "先行・一般・抽選、チケット受付のしくみをやさしく
 description: "チケット受付の種類ごとの違いと、申し込む前に押さえておきたいポイントを整理します。"
 category: ticket
 date: 2026-12-23 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B9&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 チケットの受付は名前が多くて戸惑いますが、「先行」「一般」と、選び方の「抽選」「先着」に整理できます。名前が違っても、しくみは似ていることが多いです。

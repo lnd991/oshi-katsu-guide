@@ -3,6 +3,9 @@ title: 推し活の「記録」をポートフォリオのようにまとめる�
 description: 参戦記録を単なるリストではなく、ポートフォリオのように見返しやすくまとめる方法を解説します。コレクションの振り返りと、次の計画に活かすヒントです。
 category: record
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 参戦記録を「ただのリスト」ではなく、ポートフォリオのように見返しやすくまとめると、推し活の歩みがより鮮明になります。記録をポートフォリオ化する方法と、見返しやすくするコツを解説します。

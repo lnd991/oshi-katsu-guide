@@ -3,6 +3,9 @@ title: 電子チケットと紙チケットの違い
 description: 電子チケットと紙チケットの受け取り方法、入場手順、紛失リスク、譲渡の可否などを比較します。自分に合ったチケットの選び方と注意点を解説します。
 category: ticket
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%83%9B%E3%83%AB%E3%83%80%E3%83%BC&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 チケットには「電子チケット」と「紙チケット（発券チケット）」の2種類があります。それぞれ特徴が違うため、自分のスタイルや会場に合わせて選ぶことが大切です。

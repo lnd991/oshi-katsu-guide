@@ -3,6 +3,9 @@ title: "参戦記録を書く意味と続けるコツ"
 description: "参戦記録を残すと何が変わるのか、記録する意味と、無理なく続けるための工夫を考えます。"
 category: record
 date: 2026-12-23 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ライブの翌日、余韻に浸りながら「何か残しておきたい」と思ったことはありませんか。参戦記録は単なる日記ではなく、後から読み返したときにその日の自分に戻れる、小さなタイムカプセルのようなものです。

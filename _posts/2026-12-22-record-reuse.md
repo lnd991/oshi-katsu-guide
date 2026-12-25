@@ -3,6 +3,9 @@ title: 参戦記録を「振り返る」ことのメリットと次のチケッ�
 description: 参戦記録を振り返るメリットと、次のチケット申込や予算管理にどう活かせるかを解説します。記録を単なる記録で終わらせないためのヒントです。
 category: record
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%8E%E3%83%BC%E3%83%88&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 参戦記録をつけることは、ライブやイベントに行ったことを書き留めるだけではありません。記録を振り返ることで、次の推し活をより充実させるヒントが得られます。振り返りのメリットと、活用方法を解説します。

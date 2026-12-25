@@ -8,13 +8,28 @@
 
 | 広告主 | プログラム | トラッキングID | 形式 | 備考 |
 | --- | --- | --- | --- | --- |
-| Amazon | Amazonアソシエイト | `oshikatsu-guide-22` | 商品検索結果ページへのリンク | 特定商品の推奨はしない。2026-12-22 にサイト登録と専用トラッキングIDの発行を確認済み |
+| Amazon | Amazonアソシエイト | `oshikatsu-guide-22` | 商品検索結果ページへのリンク | 特定商品の推奨はしない。2026-12-22 にサイト登録と専用トラッキングIDの発行を確認済み。キーワードは記事ごとに最適化（対応表は `scripts/optimize-ads.cjs` が正） |
+| サプライズボックス | A8.net `s00000022246002`（新規定期購入 税抜10%） | テキスト素材001 | テキストリンク | 提携完了（2026-12-22）。配置先: `goods-buying-checklist` |
+| Cherish Palette | A8.net `s00000013963005`（購入800円） | テキスト素材001 | テキストリンク | 提携完了（2026-12-22）。配置先: `badge-acrylic-organize-checklist`。しまうまプラス承認後は差し替えを検討 |
+| オリジナルファクトリー | A8.net `s00000025971001`（購入11%） | テキスト素材001 | テキストリンク | 提携完了（2026-12-22）。配置先: `goods-online-ordering-checklist` |
 
-- リンク属性: `rel="sponsored nofollow noopener"`, `target="_blank"`, `data-affiliate="1"`（`_layouts/post.html`）
+- リンク属性: `rel="sponsored nofollow noopener"`, `target="_blank"`, `data-affiliate="1"`、`data-ad-name`（広告主）、`data-ad-position`（`top`/`bottom`）、`data-ad-category`（`_layouts/post.html`）
 - 表示ラベル: `広告 (PR)`、広告主名
-- 記事冒頭に「この記事にはアフィリエイト広告を含みます。」を表示（`_layouts/post.html`、`page.affiliate` 時）
+- 記事冒頭に「この記事にはアフィリエイト広告を含みます。」とテキストCTAストリップ（top）、末尾にCTAカード（bottom）を表示（1記事2接点。`_layouts/post.html`、`page.affiliate` 時）
+- CTA文言: カテゴリ別既定（ticket/live/goods/record/budget）。A8記事は `affiliate_cta` で個別指定
+- 計測: GA4イベント `affiliate_click`（`ad_name` / `ad_position` / `ad_category` / `page_path`、`_layouts/default.html`）。クリックは成果ではない
 
-## 記録済みリンク（カテゴリ既定）
+## 記録済みリンク（A8.net・逐語記録）
+
+`scripts/check-posts.cjs` は A8 リンクがこの節に逐語で記録されていることを必須とする。
+
+- サプライズボックス（`goods-buying-checklist`）: https://px.a8.net/svt/ejp?a8mat=4BIWSN+84BVKQ+4RNG+BWVTE
+- Cherish Palette（`badge-acrylic-organize-checklist`）: https://px.a8.net/svt/ejp?a8mat=4BIWSN+8CNY1M+2ZQM+TRVYQ
+- オリジナルファクトリー（`goods-online-ordering-checklist`）: https://px.a8.net/svt/ejp?a8mat=4BIWSN+84XB6I+5KE6+5YJRM
+
+## 記録済みリンク（カテゴリ既定・旧例）
+
+Amazon リンクは記事ごとにキーワードを最適化しているため、以下はカテゴリ既定の旧例。現行の全リンクは各記事の front matter と `scripts/optimize-ads.cjs` の対応表が正本で、検査は検索URL形式＋タグ一致で検証する。
 
 - ticket: https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B9&tag=oshikatsu-guide-22
 - live: https://www.amazon.co.jp/s?k=%E3%83%A9%E3%82%A4%E3%83%96%20%E6%8C%81%E3%81%A1%E7%89%A9%20%E3%82%B0%E3%83%83%E3%82%BA&tag=oshikatsu-guide-22
@@ -44,7 +59,7 @@
 
 - Amazon アソシエイト: 2026-12-22 に https://lnd991.github.io/oshi-katsu-guide をウェブサイトリストへ追加登録済み（管理画面「ウェブサイトとモバイルアプリの一覧を更新しました」を確認）。同日、専用トラッキングID `oshikatsu-guide-22` を発行し、全70記事のリンクを差し替えた（Loop Blog は `loopbg-22` のまま）。2026-12-23、SNS（Instagram / YouTube / TikTok の @oshikatsu_techo）もウェブサイトリストへ追加し、更新を確定した。
 - A8.net: 2026-12-22 に「推し活手帳」を副サイトとして登録済み（メディアID a26120191304、カテゴリ: エンターテイメント、集客方法: SEO）。登録完了画面を確認。
-- A8.net 提携状況（2026-12-22）: 提携完了（即時提携）= スペースマーケット、サプライズボックス、オリジナルファクトリー、Cherish Palette。提携申請中（審査待ち）= しまうまプラス、バンドルカード、JUSTY、チケットサークル、Qubii、NOL World。提携完了後も、記事へリンクを置いた時点で広告掲載URLの提出が必要。提携中プログラムも、記事テーマと合うものを選んでから追加する（現時点の記事広告は Amazon のみ）。
+- A8.net 提携状況（2026-12-25 再確認）: 提携完了（即時提携）= スペースマーケット、サプライズボックス、オリジナルファクトリー、Cherish Palette。提携申請中（審査待ち、2026-12-25 時点でも申請中のまま）= しまうまプラス、バンドルカード、JUSTY、チケットサークル、Qubii、NOL World。2026-12-25、提携完了3プログラム（サプライズボックス／Cherish Palette／オリジナルファクトリー）のテキストリンクを適合記事3本へ配置した。スペースマーケットは記事テーマ（ライブ会場とは別物）と合う記事がないため未配置。A8 配置記事は公開後に広告掲載URLを A8 管理画面へ提出する。審査待ちプログラムは承認後に適合記事へ配置する（候補: しまうまプラス→缶バッジ・アクリル記事、JUSTY→グッズ手放し記事、バンドルカード→支払い方法記事、Qubii→記録バックアップ記事）。
 
 ## 注意
 

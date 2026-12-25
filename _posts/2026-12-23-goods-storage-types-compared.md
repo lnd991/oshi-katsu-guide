@@ -3,6 +3,9 @@ title: "グッズ収納アイテムのタイプ別の使い分け"
 description: "棚・ボックス・ケース・ファイルの4タイプを、グッズの用途別に比較して選び方を整理します。"
 category: goods
 date: 2026-12-23 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8F%8E%E7%B4%8D%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 グッズが増えてくると、「どこにしまうか」が悩みになります。収納アイテムは大きく分けると棚・ボックス・ケース・ファイルの4タイプ。それぞれ得意なことが違うので、見た目からではなく用途から逆算して選ぶのがおすすめです。

@@ -4,7 +4,7 @@ description: "遠征の交通と宿を、迷いが出ない手順で比較して
 category: budget
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E8%A8%88%E7%B0%BF%20%E3%82%A2%E3%83%97%E3%83%AA&tag=oshikatsu-guide-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%97%85%E8%A1%8C%20%E3%81%8B%E3%81%B0%E3%82%93&tag=oshikatsu-guide-22"
 affiliate_advertiser: "Amazon"
 ---
 

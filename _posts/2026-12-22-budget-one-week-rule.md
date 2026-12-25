@@ -3,6 +3,9 @@ title: 高額グッズ・チケット購入前の「1週間ルール」と冷静
 description: 高額なグッズやチケットを購入する前に、1週間待つことで衝動買いを防ぐ「1週間ルール」と、冷静に判断するための考え方を解説します。
 category: budget
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E8%B2%AF%E9%87%91%E7%AE%B1&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 推し活をしていると、限定グッズや人気チケットなど「今すぐ買わないと逃す」と感じる場面がよくあります。しかし、衝動的に購入して後悔することも少なくありません。高額な買い物をする前に、「1週間ルール」を設けることで冷静な判断ができるようになります。

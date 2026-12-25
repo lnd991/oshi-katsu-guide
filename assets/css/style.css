@@ -139,6 +139,9 @@ article.post ul li { margin: 4px 0; }
 .cta { border: 1px dashed #c9b79a; border-radius: 8px; padding: 1rem; margin: 1.5rem 0; background: #fffdf7; }
 .cta-label { margin: 0 0 .5rem; font-size: .8rem; color: var(--ink-soft); }
 .cta a { font-weight: bold; }
+.cta-strip { border: 1px dashed #c9b79a; border-radius: 8px; padding: .6rem 1rem; margin: 0 0 1.25rem; background: #fffdf7; font-size: .9rem; }
+.cta-label-inline { font-size: .8rem; color: var(--ink-soft); margin-right: .5rem; }
+.cta-strip a { font-weight: bold; }
 
 /* breadcrumb */
 .breadcrumb { font-size: .8rem; color: var(--ink-soft); margin-bottom: 10px; line-height: 1.6; }

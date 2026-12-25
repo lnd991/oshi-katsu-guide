@@ -128,5 +128,19 @@
       </p>
     </div>
   </footer>
+  {% if site.ga4_id %}
+  <script>
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[data-affiliate]') : null;
+      if (!a || !window.gtag) return;
+      gtag('event', 'affiliate_click', {
+        ad_name: a.getAttribute('data-ad-name') || '',
+        ad_position: a.getAttribute('data-ad-position') || '',
+        ad_category: a.getAttribute('data-ad-category') || '',
+        page_path: window.location.pathname
+      });
+    });
+  </script>
+  {% endif %}
 </body>
 </html>

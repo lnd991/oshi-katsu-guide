@@ -3,6 +3,9 @@ title: "推し活用語ミニ辞典"
 description: "現場でよく聞く推し活の用語を、初めての人にもわかるようにやさしくまとめたミニ辞典です。"
 category: record
 date: 2026-12-23 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E8%BE%9E%E5%85%B8&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 推し活の会話やSNSには、独特の言葉がたくさん出てきます。最初は戸惑っても、意味がわかるとぐっと楽しくなります。よく使われる言葉を、ミニ辞典としてまとめました。

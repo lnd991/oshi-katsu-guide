@@ -3,6 +3,9 @@ title: "1年を通して推し活が盛り上がる時期の傾向"
 description: "年末年始から春・夏・年末までの、推し活が盛り上がりやすい時期の一般的な傾向を紹介します。"
 category: record
 date: 2026-12-23 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 推し活には、一年を通して「盛り上がりの波」があります。推しやジャンルによって大きく異なりますが、一般的な傾向を知っておくと予定を立てやすくなります。予定を詰め込みすぎないためにも、波を意識しておきましょう。

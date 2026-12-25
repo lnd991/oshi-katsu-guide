@@ -3,6 +3,9 @@ title: ライブ会場の「開演前・開演中・終演後」の過ごし方
 description: ライブ当日の時間帯ごとの動き方と注意点を解説します。開演前の待ち時間、開演中の過ごし方、終演後の帰り道まで、通しの流れでまとめます。
 category: live
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A9%E3%82%A4%E3%83%96%20%E6%8C%81%E3%81%A1%E7%89%A9&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ライブ当日は、開演前から終演後まで、時間帯ごとにやるべきことや注意点が異なります。当日の流れを把握しておくと、慌てずに現場を楽しめます。

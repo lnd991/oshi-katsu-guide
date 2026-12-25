@@ -4,7 +4,7 @@ description: "現場の前後で食事と休憩をうまく取る時間の使い
 category: live
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A9%E3%82%A4%E3%83%96%20%E6%8C%81%E3%81%A1%E7%89%A9%20%E3%82%B0%E3%83%83%E3%82%BA&tag=oshikatsu-guide-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A8%E3%82%B9%E3%83%88%E3%83%9D%E3%83%BC%E3%83%81&tag=oshikatsu-guide-22"
 affiliate_advertiser: "Amazon"
 ---
 

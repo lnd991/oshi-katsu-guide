@@ -3,6 +3,9 @@ title: グッズ販売列の「整理番号」と在庫状況についてのQ&A
 description: ライブ会場のグッズ販売列に関する疑問をQ&A形式で解説します。整理番号の仕組み、在庫状況の確認方法、売り切れのタイミングなどをまとめます。
 category: live
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%81%BF%E6%A4%85%E5%AD%90&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ライブ会場でグッズを購入する際、整理番号や在庫状況について不安を感じることがあります。よくある疑問をQ&A形式でまとめます。

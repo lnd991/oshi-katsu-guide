@@ -4,7 +4,7 @@ description: "チケット受付に備えて公式会員登録とアカウント
 category: ticket
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B9&tag=oshikatsu-guide-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E7%AE%A1%E7%90%86&tag=oshikatsu-guide-22"
 affiliate_advertiser: "Amazon"
 ---
 

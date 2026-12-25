@@ -3,6 +3,9 @@ title: グッズを「飾る」vs「しまう」の使い分けとインテリ�
 description: グッズを飾る収納としまう収納の使い分け、部屋への馴染ませ方について解説します。コレクションを楽しみながら、暮らしと両立するヒントです。
 category: goods
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%B1%E3%83%BC%E3%82%B9&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 推し活グッズは、飾って楽しむものとしまって保管するものに分けることで、部屋を散らかさずにコレクションを楽しめます。飾る収納としまう収納の使い分けと、インテリアへの馴染ませ方を解説します。

@@ -3,6 +3,9 @@ title: チケットトレード・リセールのトラブル事例と安全な�
 description: 公式リセールと個人譲渡の違い、よくあるトラブル事例、安全なチケットのやり取り方をまとめます。詐欺に遭わないためのポイントを解説します。
 category: ticket
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B9&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 チケットを手放したいときや、どうしても行けなくなったときに利用する「チケットトレード」や「リセール」。便利な反面、トラブルも少なくありません。安全に利用するためのポイントを整理します。

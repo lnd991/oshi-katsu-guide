@@ -16,11 +16,29 @@ layout: default
   {% if page.affiliate %}
   <p class="ad-disclosure">この記事にはアフィリエイト広告を含みます。</p>
   {% endif %}
+  {%- if page.affiliate_cta -%}
+    {%- assign cta_text = page.affiliate_cta -%}
+  {%- elsif page.category == 'ticket' -%}
+    {%- assign cta_text = 'チケットまわりの関連アイテムを確認する →' -%}
+  {%- elsif page.category == 'live' -%}
+    {%- assign cta_text = '現場の持ち物・関連グッズを確認する →' -%}
+  {%- elsif page.category == 'goods' -%}
+    {%- assign cta_text = 'グッズの収納・関連アイテムを確認する →' -%}
+  {%- elsif page.category == 'record' -%}
+    {%- assign cta_text = '記録まわりの関連アイテムを確認する →' -%}
+  {%- elsif page.category == 'budget' -%}
+    {%- assign cta_text = '予算管理まわりの関連アイテムを確認する →' -%}
+  {%- else -%}
+    {%- assign cta_text = '関連アイテムを確認する →' -%}
+  {%- endif -%}
+  {% if page.affiliate_link %}
+  <p class="cta-strip"><span class="cta-label-inline">広告 (PR) | {{ page.affiliate_advertiser }}</span> <a href="{{ page.affiliate_link }}" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="{{ page.affiliate_advertiser }}" data-ad-position="top" data-ad-category="{{ page.category }}">{{ cta_text }}</a></p>
+  {% endif %}
   {{ content }}
   {% if page.affiliate_link %}
   <aside class="cta">
     <p class="cta-label">広告 (PR) | {{ page.affiliate_advertiser }}</p>
-    <a href="{{ page.affiliate_link }}" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1">関連グッズをチェックする →</a>
+    <a href="{{ page.affiliate_link }}" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="{{ page.affiliate_advertiser }}" data-ad-position="bottom" data-ad-category="{{ page.category }}">{{ cta_text }}</a>
   </aside>
   {% endif %}
   {% assign related = site.posts | where: 'category', page.category %}

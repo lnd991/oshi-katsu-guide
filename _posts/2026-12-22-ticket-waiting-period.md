@@ -3,6 +3,9 @@ title: チケット申込後の「待機期間」の過ごし方
 description: 当落メールを待つ間の不安を和らげ、当日までにやっておくと安心な準備をまとめます。グッズ準備、遠征計画、同行者との調整など、待機期間を有効に使うヒントです。
 category: ticket
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E5%B8%B3&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 チケットを申し込んだ後、当落メールが届くまでの「待機期間」は、期待と不安が入り混じる時間です。何もせず待つのではなく、当日までにやっておくと安心な準備をいくつか挙げます。

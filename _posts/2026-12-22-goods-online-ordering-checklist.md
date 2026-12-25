@@ -4,8 +4,9 @@ description: "ネット通販で推しグッズを注文する前に、サイズ
 category: goods
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%82%B0%E3%83%83%E3%82%BA%20%E5%8F%8E%E7%B4%8D&tag=oshikatsu-guide-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIWSN+84XB6I+5KE6+5YJRM"
+affiliate_advertiser: "オリジナルファクトリー"
+affiliate_cta: "グッズ制作【オリジナルファクトリー】を見る →"
 ---
 
 通販は気づいたら買いすぎたり、届いてから「思っていたのと違う」こともあります。注文前の確認を習慣にしましょう。

@@ -3,6 +3,9 @@ title: "グッズを長く楽しむための考え方"
 description: "つい増えてしまうグッズとどう付き合うか、量より質の選び方と保管・手入れの心構えを綴ります。"
 category: goods
 date: 2026-12-23 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%B1%E3%83%BC%E3%82%B9&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 グッズは推しを身近に感じさせてくれる存在です。けれど気づけば箱だらけ、どこに何があるかわからない、なんてことも。長く楽しむためには、買うことよりも付き合い方のほうが大事なのかもしれません。

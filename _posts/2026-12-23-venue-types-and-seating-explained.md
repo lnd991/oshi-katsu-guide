@@ -3,6 +3,9 @@ title: "会場の種類と見え方の違いを知る"
 description: "ホール・アリーナなど会場の種類ごとの違いと、席の見え方について中立に解説します。"
 category: live
 date: 2026-12-23 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%8F%8C%E7%9C%BC%E9%8F%A1&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 ひと口に「ライブ会場」と言っても、形も座り方もいろいろです。種類が分かると、座席表の見方や席選びの判断もしやすくなります。同じ席種でも、会場の作りで見え方は違います。

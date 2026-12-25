@@ -3,6 +3,9 @@ title: "遠征費の内訳を読み解く"
 description: "遠征にかかる費用を交通・宿泊・飲食・グッズ・予備費などの項目に分け、考え方を解説します。"
 category: budget
 date: 2026-12-23 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%BC%E3%83%84%E3%82%B1%E3%83%BC%E3%82%B9&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 遠征費は交通・宿泊・飲食・グッズ・予備費などに分かれます。全体を眺めると何にお金がかかるかが見え、計画を立てやすくなります。

@@ -3,6 +3,9 @@ title: SNSでの「推し活アカウント」と「プライベートアカウ�
 description: SNSで推し活用のアカウントとプライベート用のアカウントを分けるメリット・デメリットを解説します。アカウント分離の判断基準と運用のヒントをまとめます。
 category: record
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%9E%E3%83%9B%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 SNSで推し活の発信をする際、「推し活専用アカウントを作るか、プライベートアカウントでまとめるか」悩むことがあります。アカウントを分けるメリット・デメリットと、使い分けの判断基準を解説します。

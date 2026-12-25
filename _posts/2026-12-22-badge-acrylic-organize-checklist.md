@@ -4,8 +4,9 @@ description: "増えがちな缶バッジとアクリルを、探しやすく傷
 category: goods
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E7%BC%B6%E3%83%90%E3%83%83%E3%82%B8%20%E5%8F%8E%E7%B4%8D&tag=oshikatsu-guide-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIWSN+8CNY1M+2ZQM+TRVYQ"
+affiliate_advertiser: "Cherish Palette"
+affiliate_cta: "推し色カスタムグッズ【Cherish Palette】を見る →"
 ---
 
 缶バッジとアクリルは気づくと増えて、どこに何があるかわからなくなりがちです。定期的に並べ替えると、探す時間が減って快適になります。

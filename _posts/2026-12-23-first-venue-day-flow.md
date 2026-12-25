@@ -3,6 +3,9 @@ title: "はじめての現場、当日はこんな流れで進む"
 description: "初めてライブ会場に行く人に向けて、開場前から終演後までの一日の流れを紹介します。"
 category: live
 date: 2026-12-23 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%A9%E3%82%A4%E3%83%96%20%E6%8C%81%E3%81%A1%E7%89%A9&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 初めての現場は、何時に着けばいいのか、どこで並べばいいのか、分からないことばかりです。分からないまま着くと、開演前から疲れてしまいがち。ここでは一日の流れを時間順にたどります。会場や公演によって差があるので、公式の案内と合わせて読んでください。

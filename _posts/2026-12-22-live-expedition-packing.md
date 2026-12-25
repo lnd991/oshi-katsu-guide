@@ -3,6 +3,9 @@ title: 遠征ライブの「荷物の最小化」と持ち物選びの考え方
 description: 遠征先でのライブに必要な持ち物を、最小限に抑えるための考え方を解説します。移動中の負担を減らし、現場に集中するためのヒントです。
 category: live
 date: 2026-12-22 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E5%9C%A7%E7%B8%AE%E8%A2%8B&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 遠征ライブは、宿泊や移動を伴うため、地元のライブよりも荷物が増えがちです。しかし、荷物が多いと移動中の負担が大きくなり、現場での動きも制限されます。荷物を最小化し、必要なものだけを持っていくための考え方をまとめます。

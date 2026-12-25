@@ -4,7 +4,7 @@ description: "ファンクラブの更新月を忘れずに管理し、会費の
 category: budget
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E8%A8%88%E7%B0%BF%20%E3%82%A2%E3%83%97%E3%83%AA&tag=oshikatsu-guide-22"
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC&tag=oshikatsu-guide-22"
 affiliate_advertiser: "Amazon"
 ---
 

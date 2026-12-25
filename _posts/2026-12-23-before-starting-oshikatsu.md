@@ -3,6 +3,9 @@ title: "推し活を始める前に考えておきたいこと"
 description: "推し活を始めるときに、目的・時間・お金・情報の集め方をあらかじめ考えておくための導入ガイドです。"
 category: record
 date: 2026-12-23 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E5%B8%B3&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 これから推し活を始めるなら、最初に「何を楽しみたいのか」をゆるく考えておくと、後の選択がしやすくなります。準備というより、自分なりの軸を作るイメージです。あれもこれもと始めるより、自分が心地よい範囲を知る方が長続きします。

@@ -3,6 +3,9 @@ title: "よくある質問：チケットの申込と当落"
 description: "チケットの申込や当落について、初めての人が迷いやすい点をQ&A形式でまとめます。"
 category: ticket
 date: 2026-12-23 00:00:00 +0900
+affiliate: true
+affiliate_link: "https://www.amazon.co.jp/s?k=%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B9&tag=oshikatsu-guide-22"
+affiliate_advertiser: "Amazon"
 ---
 
 チケットの申込と当落は、初めてだと分からないことだらけです。よく迷う点をQ&Aでまとめました。
