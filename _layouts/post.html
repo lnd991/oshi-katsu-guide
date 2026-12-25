@@ -41,6 +41,14 @@ layout: default
     <a href="{{ page.affiliate_link }}" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="{{ page.affiliate_advertiser }}" data-ad-position="bottom" data-ad-category="{{ page.category }}">{{ cta_text }}</a>
   </aside>
   {% endif %}
+  {% if page.affiliate %}
+  <aside class="admax" data-ad-name="忍者AdMax" data-ad-position="bottom" data-ad-category="{{ page.category }}">
+    <p class="cta-label">広告 (PR) | 忍者AdMax</p>
+    <!-- admax -->
+    <script src="https://adm.shinobi.jp/s/0af1a2107d5f5560ed97d383c67b75b6"></script>
+    <!-- admax -->
+  </aside>
+  {% endif %}
   {% assign related = site.posts | where: 'category', page.category %}
   {% if related.size > 1 %}
   <section class="related" aria-labelledby="related-heading">

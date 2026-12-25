@@ -178,6 +178,7 @@ footer.site { border-top: 3px dashed var(--mint); margin-top: 48px; padding: 18p
 .legal-links { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 10px; font-size: .8rem; color: var(--ink-soft); }
 .legal-links a { color: var(--ink-soft); text-decoration: none; border-bottom: 1.5px dashed var(--pink); }
 .legal-links a:hover { color: var(--ink); }
+.admax { border: 1px dashed #c9b79a; border-radius: 8px; padding: 1rem; margin: 1.5rem 0; background: #fffdf7; text-align: center; }
 @media (max-width: 560px) {
   .cards { grid-template-columns: 1fr; }
   .card:nth-child(odd), .card:nth-child(even) { transform: none; }

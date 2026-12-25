@@ -137,11 +137,15 @@
   <script>
     document.addEventListener('click', function (e) {
       var a = e.target && e.target.closest ? e.target.closest('a[data-affiliate]') : null;
-      if (!a || !window.gtag) return;
+      var adMax = e.target && e.target.closest ? e.target.closest('aside.admax') : null;
+      if ((!a && !adMax) || !window.gtag) return;
+      var name = a ? a.getAttribute('data-ad-name') || '' : '忍者AdMax';
+      var pos = a ? a.getAttribute('data-ad-position') || '' : (adMax ? adMax.getAttribute('data-ad-position') || '' : '');
+      var cat = a ? a.getAttribute('data-ad-category') || '' : (adMax ? adMax.getAttribute('data-ad-category') || '' : '');
       gtag('event', 'affiliate_click', {
-        ad_name: a.getAttribute('data-ad-name') || '',
-        ad_position: a.getAttribute('data-ad-position') || '',
-        ad_category: a.getAttribute('data-ad-category') || '',
+        ad_name: name,
+        ad_position: pos,
+        ad_category: cat,
         page_path: window.location.pathname
       });
     });
