@@ -4,8 +4,8 @@ description: "先行受付・一般受付・支払い期限を1年単位で整�
 category: ticket
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E5%B8%B3&tag=oshikatsu-guide-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2581%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 チケット受付は、発表から受付・当落・支払いまで複数の期限が連続します。年間の予定を先に整理しておくと、締切の見逃しや支払いの失効を防げます。

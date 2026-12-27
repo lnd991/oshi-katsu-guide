@@ -4,8 +4,8 @@ description: "年末に1年の推し活を振り返り、よかったことを�
 category: record
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E5%B8%B3&tag=oshikatsu-guide-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2589%258B%25E5%25B8%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 年末は、1年の推し活を振り返るのにぴったりの季節です。思い出を記録しておくと、来年の楽しみの計画にも役立ちます。

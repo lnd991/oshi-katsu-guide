@@ -8,7 +8,9 @@
 
 | 広告主 | プログラム | トラッキングID | 形式 | 備考 |
 | --- | --- | --- | --- | --- |
-| Amazon | Amazonアソシエイト | `oshikatsu-guide-22` | 商品検索結果ページへのリンク | 特定商品の推奨はしない。2026-12-22 にサイト登録と専用トラッキングIDの発行を確認済み。キーワードは記事ごとに最適化（対応表は `scripts/optimize-ads.cjs` が正） |
+| Amazon | Amazonアソシエイト | `oshikatsu-guide-22` | 商品検索結果ページへのリンク | 特定商品の推奨はしない。2026-12-22 にサイト登録と専用トラッキングIDの発行を確認済み。キーワードは記事ごとに最適化（対応表は `scripts/optimize-ads.cjs` が正）。2026-12-28 に楽天市場・ヤフーショッピングへ置き換え、Amazon 比率を低下 |
+| 楽天市場 | 楽天アフィリエイト | 計測ID 未発行（リンク生成時のサイト登録済み） | 商品検索結果ページへのテキストリンク | 2026-12-28 にサイト登録確認済み（ユーザー手動）。カテゴリ既定リンクを5種類生成（ticket/live/goods/record/budget） |
+| Yahoo!ショッピング | Yahoo!ショッピングアフィリエイト | 計測ID 未発行 | 商品検索結果ページへのテキストリンク | 2026-12-28 にサイト登録済み（chi-kun-003、未承認）。リンク生成後、Amazon から順次置き換え予定 |
 | サプライズボックス | A8.net `s00000022246002`（新規定期購入 税抜10%） | テキスト素材001 | テキストリンク | 提携完了（2026-12-22）。配置先: `goods-buying-checklist` |
 | Cherish Palette | A8.net `s00000013963005`（購入800円） | テキスト素材001 | テキストリンク | 提携完了（2026-12-22）。配置先: `badge-acrylic-organize-checklist`。しまうまプラス承認後は差し替えを検討 |
 | オリジナルファクトリー | A8.net `s00000025971001`（購入11%） | テキスト素材001 | テキストリンク | 提携完了（2026-12-22）。配置先: `goods-online-ordering-checklist` |
@@ -26,6 +28,16 @@
 - サプライズボックス（`goods-buying-checklist`）: https://px.a8.net/svt/ejp?a8mat=4BIWSN+84BVKQ+4RNG+BWVTE
 - Cherish Palette（`badge-acrylic-organize-checklist`）: https://px.a8.net/svt/ejp?a8mat=4BIWSN+8CNY1M+2ZQM+TRVYQ
 - オリジナルファクトリー（`goods-online-ordering-checklist`）: https://px.a8.net/svt/ejp?a8mat=4BIWSN+84XB6I+5KE6+5YJRM
+
+## 記録済みリンク（楽天市場・逐語記録）
+
+`scripts/check-posts.cjs` は楽天リンクがこの節に逐語で記録されていることを必須とする。
+
+- ticket（チケットケース）: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2581%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9
+- live（モバイルバッテリー）: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%2590%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%2590%25E3%2583%2583%25E3%2583%2586%25E3%2583%25AA%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9
+- goods（缶バッジ 収納）: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25BC%25B6%25E3%2583%2590%25E3%2583%2583%25E3%2582%25B8%2520%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9
+- record（手帳）: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2589%258B%25E5%25B8%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9
+- budget（家計簿）: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9
 
 ## 記録済みリンク（カテゴリ既定・旧例）
 

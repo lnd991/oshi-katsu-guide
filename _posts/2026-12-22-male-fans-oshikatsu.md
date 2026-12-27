@@ -4,8 +4,8 @@ description: 増えている男性ファンの推し活について、現場で�
 category: live
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%83%90%E3%83%83%E3%82%B0&tag=oshikatsu-guide-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%2590%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%2590%25E3%2583%2583%25E3%2583%2586%25E3%2583%25AA%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 推し活の層は広がっており、男性ファンの増加を取り上げる記事や調査も増えています。始めたばかりの男性ファンが現場でどう過ごせばいいか、考え方をまとめます。

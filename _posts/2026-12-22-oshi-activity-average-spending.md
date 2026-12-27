@@ -4,8 +4,8 @@ description: 推し活の年間平均支出や市場規模の数字を、自分�
 category: budget
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E8%A8%88%E7%B0%BF&tag=oshikatsu-guide-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 推し活関連の記事では、市場規模が約4兆円超、ファン1人の年間平均支出が約21万円といった数字が紹介されています（出典: 推し活総研「第3回 推し活実態アンケート調査」を紹介する2026年の記事）。数字は判断の材料になりますが、そのまま自分の支出と比べるには注意が必要です。

@@ -4,8 +4,8 @@ description: ファン仲間に贈る推し活ギフトの選び方を比較解�
 category: goods
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88&tag=oshikatsu-guide-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25BC%25B6%25E3%2583%2590%25E3%2583%2583%25E3%2582%25B8%2520%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 推し仲間への誕生日祝いや感謝の気持ちとして、推し活ギフトを贈る文化が広がっています。2026年でもギフト・プレゼントのランキング記事が上位表示されるほど関心が高く、選び方に悩む人も多いようです。基本の考え方をまとめます。

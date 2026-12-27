@@ -45,6 +45,9 @@ for (const f of files) {
   } else if (link.startsWith('https://px.a8.net/svt/ejp?a8mat=')) {
     if (!ADS.includes(link)) { console.log('A8 URL NOT RECORDED:', f, link); bad++; }
     if (!cta) { console.log('A8 CTA MISSING:', f); bad++; }
+  } else if (link.startsWith('https://hb.afl.rakuten.co.jp/hgc/')) {
+    if (!ADS.includes(link)) { console.log('RAKUTEN URL NOT RECORDED:', f, link); bad++; }
+    if (adv !== '楽天市場') { console.log('RAKUTEN ADVERTISER MISMATCH:', f); bad++; }
   } else {
     console.log('ROGUE AFFILIATE LINK:', f, link); bad++;
   }
