@@ -76,3 +76,10 @@ C群（30〜25）:
 
 - 2026-12-27確認時、プロフィール動画グリッドの読み込み分に動画リンク16件を表示（総数は未計数）
 - 投稿前にプロフィールで総数を再確認し、本MDを更新すること
+
+## 動画インベントリ（2026-12-28）
+
+- mp4 **120本**（1〜100は既存、101〜120は2026-12-22投稿の新規20記事分を2026-12-28生成）。`videos/manifest.csv` と `videos/metadata.json` は120件に更新済み
+- 新規20本の番号対応: 101 acrylic-stand-case-compared / 102 blind-goods-trading-safety / 103 expedition-cost-average-pack-guide / 104 fan-gift-guide / 105 fanclub-fee-guide / 106 gacha-goods-budget-guide / 107 goods-distribution-changes / 108 graduation-announcement-coping / 109 itabag-types-compared / 110 male-fans-oshikatsu / 111 nuikatsu-introduction / 112 official-resale-growth / 113 oshi-activity-average-spending / 114 photo-goods-storage-types / 115 revival-lottery-production-seats / 116 ticket-face-authentication-qa / 117 ticket-price-rise-seat-choice / 118 ticket-scam-on-x-qa / 119 uchiwa-letter-guide / 120 working-adult-oshikatsu-balance-qa
+- 新規20本のサムネイルは番号（No.表記）なしで生成（`_tools/make_thumbnails.py` のNo.描画を除去）。既存100枚のサムネイルは従来通り変更なし。動画本体には従来から番号描画なし
+- アップロード状況の注意: Instagramの100/100は旧100本分。新規20本はInstagram未投稿（投稿する場合はグリッド再抽出で重複確認し、本MDにURLを追記）。YouTubeは `metadata.json` に新規20件が含まれており、一括スクリプト再実行時にresults.jsonでスキップ制御される

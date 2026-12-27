@@ -59,7 +59,6 @@ def layout_1(theme, tc, post, idx, cat):
     for k, line in enumerate(title):
         f.append(t(line, "90", 300 + k * 104, 76, theme["ink"], m.FONT_B))
     f.append(t(cat, "92", 800, 38, tc, m.FONT_B, box=a[1], border=16))
-    f.append(t(f"No.{idx + 1:02d}", "w-text_w-90", 1250, 230, a[0], m.FONT_B))
     return f
 
 
@@ -75,7 +74,6 @@ def layout_2(theme, tc, post, idx, cat):
         y = 780 + k * 110
         f.append(t("●", "90", y + 14, 26, theme["bullet"], m.FONT_M))
         f.append(t(m.truncate(item, 18), "140", y, 44, theme["ink"], m.FONT_M))
-    f.append(t(f"No.{idx + 1:02d}", "w-text_w-90", 1500, 120, theme["soft"], m.FONT_B))
     return f
 
 
@@ -88,7 +86,6 @@ def layout_3(theme, tc, post, idx, cat):
         f.append(t(line, "200", 320 + k * 104, 78, theme["ink"], m.FONT_B))
     f.append(t(cat, "202", 1010, 38, tc, m.FONT_B, box=a[1], border=16))
     f.append(f"drawbox=x=200:y=1320:w=560:h=44:color={a[2]}@0.9:t=fill")
-    f.append(t(f"No.{idx + 1:02d}", "200", 1480, 96, theme["soft"], m.FONT_B))
     return f
 
 
@@ -114,7 +111,6 @@ def layout_5(theme, tc, post, idx, cat):
     f.append(f"drawbox=x=240:y=940:w=500:h=80:color={a[1]}@0.9:t=fill")
     f.append(f"drawbox=x=180:y=1010:w=560:h=70:color={a[2]}@0.9:t=fill")
     f.append(t(cat, "(w-text_w)/2", 1130, 40, tc, m.FONT_B, box=a[3], border=18))
-    f.append(t(f"No.{idx + 1:02d}", "(w-text_w)/2", 1300, 120, theme["soft"], m.FONT_B))
     return f
 
 
@@ -144,7 +140,6 @@ def main():
         name = stem
         filters = LAYOUTS[variant](theme, tc, post, idx, cat)
         filters.append(t(m.SITE, "(w-text_w)/2", 1760, 30, theme["soft"], m.FONT_M))
-        filters.append(t(f"No.{idx + 1:02d}", "900", 1830, 26, theme["soft"], m.FONT_M))
         fpath = os.path.join(WORK, name + ".txt")
         with open(fpath, "w", encoding="utf-8") as fh:
             fh.write("[0:v]" + ",\n".join(filters) + "[v]")
