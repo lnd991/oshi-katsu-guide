@@ -48,6 +48,9 @@ for (const f of files) {
   } else if (link.startsWith('https://hb.afl.rakuten.co.jp/hgc/')) {
     if (!ADS.includes(link)) { console.log('RAKUTEN URL NOT RECORDED:', f, link); bad++; }
     if (adv !== '楽天市場') { console.log('RAKUTEN ADVERTISER MISMATCH:', f); bad++; }
+  } else if (link.startsWith('https://store.shopping.yahoo.co.jp/')) {
+    if (!ADS.includes(link)) { console.log('YAHOO SHOPPING URL NOT RECORDED:', f, link); bad++; }
+    if (adv !== 'Yahoo!ショッピング') { console.log('YAHOO SHOPPING ADVERTISER MISMATCH:', f); bad++; }
   } else {
     console.log('ROGUE AFFILIATE LINK:', f, link); bad++;
   }
