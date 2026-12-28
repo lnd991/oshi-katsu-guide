@@ -1,6 +1,6 @@
 ---
 title: "高額商品を買う前の冷静判断チェックリスト"
-description: "高額なグッズやチケットの前の冷静判断の手順と確認項目。"
+description: "高額なグッズやチケットの購入前の冷静判断の手順と確認項目。"
 category: budget
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
