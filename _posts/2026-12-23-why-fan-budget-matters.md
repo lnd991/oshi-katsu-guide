@@ -4,8 +4,8 @@ description: "推し活を長く楽しむために予算管理が役立つ理由
 category: budget
 date: 2026-12-23 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E5%AE%B6%E8%A8%88%E7%B0%BF&tag=oshikatsu-guide-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 推し活には、チケット、交通費、グッズ、遠征の宿泊など、お金のかかる場面が思いのほか多くあります。予算管理は楽しみを制限する道具ではなく、長く続けるための土台と考えましょう。お金の不安があると、せっかくの楽しい時間にも集中しにくくなります。特に遠征やグッズなど、まとまった出費が重なる時期は注意が必要です。

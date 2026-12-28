@@ -8,9 +8,8 @@
 
 | 広告主 | プログラム | トラッキングID | 形式 | 備考 |
 | --- | --- | --- | --- | --- |
-| Amazon | Amazonアソシエイト | `oshikatsu-guide-22` | 商品検索結果ページへのリンク | 特定商品の推奨はしない。2026-12-22 にサイト登録と専用トラッキングIDの発行を確認済み。キーワードは記事ごとに最適化（対応表は `scripts/optimize-ads.cjs` が正）。2026-12-28 に楽天市場・ヤフーショッピングへ置き換え、Amazon 比率を低下 |
-| 楽天市場 | 楽天アフィリエイト | 計測ID 未発行（リンク生成時のサイト登録済み） | 商品検索結果ページへのテキストリンク | 2026-12-28 にサイト登録確認済み（ユーザー手動）。カテゴリ既定リンクを5種類生成（ticket/live/goods/record/budget） |
-| Yahoo!ショッピング | Yahoo!ショッピングアフィリエイト | 計測ID 未発行 | 商品検索結果ページへのテキストリンク | 2026-12-28 にサイト登録済み（chi-kun-003、未承認）。リンク生成後、Amazon から順次置き換え予定 |
+| 楽天市場 | 楽天アフィリエイト | 計測ID 未発行（リンク生成時のサイト登録済み） | 商品検索結果ページへのテキストリンク | 2026-12-28 にサイト登録確認済み（ユーザー手動）。カテゴリ既定リンクを5種類生成（ticket/live/goods/record/budget）。Amazon から順次置き換え完了（Amazon 比率 0%） |
+| Yahoo!ショッピング | Yahoo!ショッピングアフィリエイト | 計測ID 未発行 | 商品検索結果ページへのテキストリンク | 2026-12-28 にサイト登録済み（chi-kun-003、未承認）。リンク生成未実施。承認後にAmazon/楽天から順次置き換え予定 |
 | サプライズボックス | A8.net `s00000022246002`（新規定期購入 税抜10%） | テキスト素材001 | テキストリンク | 提携完了（2026-12-22）。配置先: `goods-buying-checklist` |
 | Cherish Palette | A8.net `s00000013963005`（購入800円） | テキスト素材001 | テキストリンク | 提携完了（2026-12-22）。配置先: `badge-acrylic-organize-checklist`。しまうまプラス承認後は差し替えを検討 |
 | オリジナルファクトリー | A8.net `s00000025971001`（購入11%） | テキスト素材001 | テキストリンク | 提携完了（2026-12-22）。配置先: `goods-online-ordering-checklist` |
@@ -41,31 +40,7 @@
 
 ## 記録済みリンク（カテゴリ既定・旧例）
 
-Amazon リンクは記事ごとにキーワードを最適化しているため、以下はカテゴリ既定の旧例。現行の全リンクは各記事の front matter と `scripts/optimize-ads.cjs` の対応表が正本で、検査は検索URL形式＋タグ一致で検証する。
-
-- ticket: https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%82%B1%E3%83%BC%E3%82%B9&tag=oshikatsu-guide-22
-- live: https://www.amazon.co.jp/s?k=%E3%83%A9%E3%82%A4%E3%83%96%20%E6%8C%81%E3%81%A1%E7%89%A9%20%E3%82%B0%E3%83%83%E3%82%BA&tag=oshikatsu-guide-22
-- goods: https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E3%82%B0%E3%83%83%E3%82%BA%20%E5%8F%8E%E7%B4%8D&tag=oshikatsu-guide-22
-- record: https://www.amazon.co.jp/s?k=%E6%8E%A8%E3%81%97%E6%B4%BB%20%E8%A8%98%E9%8C%B2%20%E3%83%8E%E3%83%BC%E3%83%88&tag=oshikatsu-guide-22
-- budget: https://www.amazon.co.jp/s?k=%E5%AE%B6%E8%A8%88%E7%B0%BF%20%E3%82%A2%E3%83%97%E3%83%AA&tag=oshikatsu-guide-22
-
-## 記録済みリンク（記事単位）
-
-- 缶バッジ 収納: https://www.amazon.co.jp/s?k=%E7%BC%B6%E3%83%90%E3%83%83%E3%82%B8%20%E5%8F%8E%E7%B4%8D&tag=oshikatsu-guide-22
-- ぬいぐるみ 収納: https://www.amazon.co.jp/s?k=%E3%81%AC%E3%81%84%E3%81%90%E3%82%8B%E3%81%BF%20%E5%8F%8E%E7%B4%8D&tag=oshikatsu-guide-22
-- タペストリー 収納: https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%9A%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%20%E5%8F%8E%E7%B4%8D&tag=oshikatsu-guide-22
-- フィギュア ディスプレイ: https://www.amazon.co.jp/s?k=%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%20%E3%83%87%E3%82%A3%E3%82%B9%E3%83%97%E3%83%AC%E3%82%A4&tag=oshikatsu-guide-22
-- 収納ボックス: https://www.amazon.co.jp/s?k=%E5%8F%8E%E7%B4%8D%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9&tag=oshikatsu-guide-22
-- キャリーケース: https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%A3%E3%83%AA%E3%83%BC%E3%82%B1%E3%83%BC%E3%82%B9&tag=oshikatsu-guide-22
-- 外付けHDD: https://www.amazon.co.jp/s?k=%E5%A4%96%E4%BB%98%E3%81%91HDD&tag=oshikatsu-guide-22
-- 写真 整理 アルバム: https://www.amazon.co.jp/s?k=%E5%86%99%E7%9C%9F%20%E6%95%B4%E7%90%86%20%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0&tag=oshikatsu-guide-22
-- ライブ 持ち物: https://www.amazon.co.jp/s?k=%E3%83%A9%E3%82%A4%E3%83%96%20%E6%8C%81%E3%81%A1%E7%89%A9&tag=oshikatsu-guide-22
-- レインコート: https://www.amazon.co.jp/s?k=%E3%83%AC%E3%82%A4%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%88&tag=oshikatsu-guide-22
-- 冷却グッズ: https://www.amazon.co.jp/s?k=%E5%86%B7%E5%8D%B4%E3%82%B0%E3%83%83%E3%82%BA&tag=oshikatsu-guide-22
-- モバイルバッテリー: https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC&tag=oshikatsu-guide-22
-- 電子チケット: https://www.amazon.co.jp/s?k=%E9%9B%BB%E5%AD%90%E3%83%81%E3%82%B1%E3%83%83%E3%83%88&tag=oshikatsu-guide-22
-- チケット 転売: https://www.amazon.co.jp/s?k=%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%20%E8%BB%A2%E5%A3%B2&tag=oshikatsu-guide-22
-- 貯金箱: https://www.amazon.co.jp/s?k=%E8%B2%AF%E9%87%91%E7%AE%B1&tag=oshikatsu-guide-22
+楽天市場リンクはカテゴリ既定の5種類のみを使用。Amazonアソシエイトは2026-12-28 に全記事から楽天市場へ置き換え完了し、Amazonリンクは0本。
 
 ## 外部ネットワークの登録状況
 

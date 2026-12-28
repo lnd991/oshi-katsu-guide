@@ -4,8 +4,8 @@ description: "推し活を始めるときに、目的・時間・お金・情報
 category: record
 date: 2026-12-23 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E6%89%8B%E5%B8%B3&tag=oshikatsu-guide-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2589%258B%25E5%25B8%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 これから推し活を始めるなら、最初に「何を楽しみたいのか」をゆるく考えておくと、後の選択がしやすくなります。準備というより、自分なりの軸を作るイメージです。あれもこれもと始めるより、自分が心地よい範囲を知る方が長続きします。

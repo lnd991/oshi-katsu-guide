@@ -4,8 +4,8 @@ description: "ぬいぐるみやマスコットを長くきれいに楽しむた
 category: goods
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://www.amazon.co.jp/s?k=%E3%81%AC%E3%81%84%E3%81%90%E3%82%8B%E3%81%BF%20%E5%8F%8E%E7%B4%8D&tag=oshikatsu-guide-22"
-affiliate_advertiser: "Amazon"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25BC%25B6%25E3%2583%2590%25E3%2583%2583%25E3%2582%25B8%2520%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
 ---
 
 ぬいぐるみは、毎日少しの手入れを続けるかどうかで状態が大きく変わります。まずは負担の少ない方法から始めましょう。
