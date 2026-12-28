@@ -1,6 +1,7 @@
 ---
 layout: default
 title_tag: "プライバシーポリシー | 推し活手帳"
+description: 推し活手帳のプライバシーポリシー。アクセス解析（Googleアナリティクス）とアフィリエイト広告（Amazonアソシエイト・楽天アフィリエイト・A8.net）に関する情報の収集と利用について説明します。
 permalink: /privacy/
 ---
 

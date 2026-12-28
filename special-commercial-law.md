@@ -1,6 +1,7 @@
 ---
 layout: default
 title_tag: "特定商取引法に基づく表記 | 推し活手帳"
+description: 推し活手帳の特定商取引法に基づく表記。本サイトはアフィリエイト広告を掲載する情報サイトであり、商品を直接販売しない旨と広告掲載の考え方を説明します。
 permalink: /special-commercial-law/
 ---
 

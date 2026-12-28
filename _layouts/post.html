@@ -51,12 +51,21 @@ layout: default
   {% endif %}
   {% assign related = site.posts | where: 'category', page.category %}
   {% if related.size > 1 %}
+  {%- comment -%} 自分より古い記事を優先して表示し、全記事に内部リンクが分散するようにする {%- endcomment -%}
+  {% assign my_idx = 0 %}
+  {% for p in related %}{% if p.url == page.url %}{% assign my_idx = forloop.index0 %}{% break %}{% endif %}{% endfor %}
   <section class="related" aria-labelledby="related-heading">
     <h2 id="related-heading">同じカテゴリの手帳ページ</h2>
     <ul>
       {% assign shown = 0 %}
       {% for p in related %}
-      {% if p.url != page.url and shown < 6 %}
+      {% if forloop.index0 > my_idx and shown < 6 %}
+      <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+      {% assign shown = shown | plus: 1 %}
+      {% endif %}
+      {% endfor %}
+      {% for p in related %}
+      {% if forloop.index0 < my_idx and p.url != page.url and shown < 6 %}
       <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
       {% assign shown = shown | plus: 1 %}
       {% endif %}
