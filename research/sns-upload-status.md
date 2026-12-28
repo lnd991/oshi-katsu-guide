@@ -68,9 +68,9 @@ C群（30〜25）:
 
 ## YouTube @oshikatsu_techo
 
-- **49/100投稿済み**（`videos/youtube_upload_results.json`、2026-12-27 22:52時点でも49件。最終記録: 48-monthly-expense-adjust-checklist）
-- 別セッション／ユーザー側でアップロード進行中。`_tools/batch_upload_youtube.py` は同時実行しないこと（実行前にresults.jsonの件数を再確認し、増えていたらそれに追随する）
+- **59/120投稿済み**（mp4総数120本のうち59件。別セッション／ユーザー側で進行。`_tools/batch_upload_youtube.py` は同時実行しないこと（実行前に`videos/youtube_upload_results.json`の件数を再確認し、増えていたらそれに追随する））
 - `UPLOAD LIMIT EXCEEDED` / `QUOTA EXCEEDED` が出たら停止し、時間を置いてから再実行する（再実行時は投稿済み分を自動スキップ）
+- 未投稿: 61件（120 - 59）。新規20本（101〜120）も含め、クォータ制限が解除され次第順次投稿する
 
 ## TikTok @oshikatsu_techo
 
