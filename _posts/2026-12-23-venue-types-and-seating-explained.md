@@ -4,8 +4,8 @@ description: "ホール・アリーナなど会場の種類ごとの違いと、
 category: live
 date: 2026-12-23 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%2590%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%2590%25E3%2583%2583%25E3%2583%2586%25E3%2583%25AA%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://store.shopping.yahoo.co.jp/ankerdirect/a1257.html?sc_e=af_ys_aflink"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 ひと口に「ライブ会場」と言っても、形も座り方もいろいろです。種類が分かると、座席表の見方や席選びの判断もしやすくなります。同じ席種でも、会場の作りで見え方は違います。

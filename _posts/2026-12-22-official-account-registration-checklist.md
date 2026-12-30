@@ -4,8 +4,8 @@ description: "チケット受付に備えて公式会員登録とアカウント
 category: ticket
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2581%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://store.shopping.yahoo.co.jp/zebrand-shop/2bjni3vyu1.html?sc_e=af_ys_aflink"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 先行受付は会員登録が済んでいないとそもそも応募できません。ツアー発表の前に、準備を整えておくと安心です。

@@ -4,8 +4,8 @@ description: "同じグッズを二重に買ってしまわないよう、持っ
 category: goods
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25BC%25B6%25E3%2583%2590%25E3%2583%2583%25E3%2582%25B8%2520%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://store.shopping.yahoo.co.jp/vastmart/131405.html?sc_e=af_ys_aflink"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 種類が増えると「これ買ったっけ？」が増え、二重購入や予算オーバーの原因になります。簡単な記録の仕組みを作りましょう。

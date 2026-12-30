@@ -4,8 +4,8 @@ description: ファンクラブ会費の相場の目安と、値上げや継続�
 category: budget
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2595%25E3%2582%25A1%25E3%2583%25B3%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%2596%2520%25E4%25BC%259A%25E8%25B2%25BB&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://store.shopping.yahoo.co.jp/htdd/cp014.html?sc_e=af_ys_aflink"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 ファンクラブの会費はアーティストやジャンルによって大きく異なります。2026年の相場解説では、年会費の中央値は年8,000円程度、月額制では月700円程度という数字が紹介されています（出典: glowlits.com「ファンクラブ年会費・月額の相場」）。ただし実際の金額は幅が広く、継続の判断は金額だけで決めるものではありません。

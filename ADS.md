@@ -48,6 +48,13 @@
 - ticket・チケットケース（`ticket-ordering-checklist`）: https://store.shopping.yahoo.co.jp/zebrand-shop/2bjni3vyu1.html?sc_e=af_ys_aflink
 - record・手帳（`record-note-template-checklist`）: https://store.shopping.yahoo.co.jp/nolty/6310.html?sc_e=af_ys_aflink
 - budget・家計簿（`budget-planning-checklist`）: https://store.shopping.yahoo.co.jp/htdd/cp014.html?sc_e=af_ys_aflink
+- goods・コレクションケース（複数記事）: https://store.shopping.yahoo.co.jp/busyman-jp/bun515p401211.html?sc_e=af_ys_aflink
+- goods・コレクションケース アクリル（複数記事）: https://store.shopping.yahoo.co.jp/vastmart/131405.html?sc_e=af_ys_aflink
+- live・レインコート（複数記事）: https://store.shopping.yahoo.co.jp/nextfreedom/raincoat.html?sc_e=af_ys_aflink
+- ticket・チケットホルダー（複数記事）: https://store.shopping.yahoo.co.jp/hatuki/hbk0094329.html?sc_e=af_ys_aflink
+- record・チェキ帳（複数記事）: https://store.shopping.yahoo.co.jp/zebrand-shop/2b9vywuutf.html?sc_e=af_ys_aflink
+- record・トレカスリーブ（複数記事）: https://store.shopping.yahoo.co.jp/goldstone/cardsleeve.html?sc_e=af_ys_aflink
+- budget・貯金箱（複数記事）: https://store.shopping.yahoo.co.jp/rimina/r-034.html?sc_e=af_ys_aflink
 
 
 - acrylic-stand-case-compared（アクリルケース）: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25AB%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9

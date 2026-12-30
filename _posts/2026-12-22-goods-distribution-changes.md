@@ -4,8 +4,8 @@ description: 推し活グッズの買い方が会場販売だけでなく、通�
 category: goods
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B0%25E3%2583%2583%25E3%2582%25BA%2520%25E6%25B5%2581%25E9%2580%259A&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://store.shopping.yahoo.co.jp/busyman-jp/bun515p401211.html?sc_e=af_ys_aflink"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 推し活グッズは、以前はライブ会場での購入が中心でした。しかし近年は、通販、事前予約、再販、ガチャなど、買い方の選択肢が広がっています。流通の変化を整理します。
