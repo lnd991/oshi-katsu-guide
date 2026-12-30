@@ -19,6 +19,14 @@ permalink: /sitemap.xml
     <priority>0.7</priority>
   </url>
   {% endfor %}
+  {% assign static_pages = site.pages | where_exp: "p", "p.url == '/privacy/' or p.url == '/contact/' or p.url == '/special-commercial-law/'" %}
+  {% for p in static_pages %}
+  <url>
+    <loc>{{ site.url }}{{ p.url | relative_url }}</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  {% endfor %}
   {% for post in site.posts %}
   <url>
     <loc>{{ site.url }}{{ post.url | relative_url }}</loc>
