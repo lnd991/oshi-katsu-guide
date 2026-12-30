@@ -4,7 +4,7 @@ description: "大きくて収納に困るタペストリーとポスターを、
 category: goods
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/goodz-store/hashibirokou.html?sc_e=af_ys_aflink"
+affiliate_link: "https://store.shopping.yahoo.co.jp/lool-shop/6qn-badge-tape.html?sc_e=af_ys_aflink"
 affiliate_advertiser: "Yahoo!ショッピング"
 ---
 

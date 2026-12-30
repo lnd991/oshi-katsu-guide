@@ -42,7 +42,12 @@
 
 `scripts/check-posts.cjs` は Yahoo!ショッピングリンクがこの節に逐語で記録されていることを必須とする。
 
-- goods（ハシビロコウ）: https://store.shopping.yahoo.co.jp/goodz-store/hashibirokou.html?sc_e=af_ys_aflink
+- goods・タペストリー（`tapestry-storage-checklist`）: https://store.shopping.yahoo.co.jp/lool-shop/6qn-badge-tape.html?sc_e=af_ys_aflink
+- goods・缶バッジ収納ファイル（`goods-storage-checklist`）: https://store.shopping.yahoo.co.jp/zebrand-shop/2b9onfd4sl.html?sc_e=af_ys_aflink
+- live・モバイルバッテリー（`live-day-flow`）: https://store.shopping.yahoo.co.jp/ankerdirect/a1257.html?sc_e=af_ys_aflink
+- ticket・チケットケース（`ticket-ordering-checklist`）: https://store.shopping.yahoo.co.jp/zebrand-shop/2bjni3vyu1.html?sc_e=af_ys_aflink
+- record・手帳（`record-note-template-checklist`）: https://store.shopping.yahoo.co.jp/nolty/6310.html?sc_e=af_ys_aflink
+- budget・家計簿（`budget-planning-checklist`）: https://store.shopping.yahoo.co.jp/htdd/cp014.html?sc_e=af_ys_aflink
 
 
 - acrylic-stand-case-compared（アクリルケース）: https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25AB%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9

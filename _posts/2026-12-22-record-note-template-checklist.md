@@ -4,8 +4,8 @@ description: "ライブやイベントの思い出を、あとで読み返しや
 category: record
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2589%258B%25E5%25B8%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate_link: "https://store.shopping.yahoo.co.jp/nolty/6310.html?sc_e=af_ys_aflink"
+affiliate_advertiser: "Yahoo!ショッピング"
 ---
 
 参戦の思い出は、記録しておくと数年後に読み返してたのしめます。まずは自分に合ったテンプレート（記入の型）を作りましょう。
