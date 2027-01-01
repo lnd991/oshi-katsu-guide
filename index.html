@@ -5,6 +5,23 @@ title_tag: "推し活手帳｜推し活の段取り・持ち物・チケット�
 <h2 class="washi-h2">はじめに</h2>
 <p>このサイトは、これから推し活を始める人・続けていく人向けに、<strong>段取り</strong>をまとめるサイトです。チケットの申し込み、現場の持ち物、グッズの保管、記録のしかた、予算管理まで、チェックリスト・解説・Q&Aなどの形式で順番に整えていきます。</p>
 
+<h2 class="washi-h2">初めての方はこちら</h2>
+<p>推し活を始めたばかりの人は、この順番で読むと段取りの全体像がつかめます。</p>
+{% assign beginner_slugs = "before-starting-oshikatsu,first-live-packing-checklist,first-venue-day-flow,ticket-ordering-checklist,budget-planning-checklist" | split: "," %}
+<ol class="beginner-list">
+  {% for slug in beginner_slugs %}
+    {% assign post = site.posts | where: "slug", slug | first %}
+    {% if post %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a><span>{{ post.description | strip_html | truncate: 50 }}</span></li>{% endif %}
+  {% endfor %}
+</ol>
+<p class="sns-links">
+  <span>動画でも解説しています:</span>
+  <a href="https://www.instagram.com/oshikatsu_techo/" rel="noopener" target="_blank">Instagram</a>
+  <a href="https://www.threads.net/@oshikatsu_techo" rel="noopener" target="_blank">Threads</a>
+  <a href="https://www.youtube.com/@oshikatsu_techo" rel="noopener" target="_blank">YouTube</a>
+  <a href="https://www.tiktok.com/@oshikatsu_techo" rel="noopener" target="_blank">TikTok</a>
+</p>
+
 {% for c in site.topics %}
 <h2 class="washi-h2" id="{{ c.key }}">{{ c.label }} <a class="hub-link" href="{{ c.key | prepend: '/' | append: '/' | relative_url }}">一覧 →</a></h2>
 <p style="color:#7a6c58;font-size:.9rem;margin-top:-8px">{{ c.description }}</p>

@@ -183,3 +183,8 @@ footer.site { border-top: 3px dashed var(--mint); margin-top: 48px; padding: 18p
   .cards { grid-template-columns: 1fr; }
   .card:nth-child(odd), .card:nth-child(even) { transform: none; }
 }
+
+/* beginner entry on the index */
+.beginner-list { padding-left: 1.4em; margin: 12px 0 18px; }
+.beginner-list li { margin: 8px 0; }
+.beginner-list span { display: block; font-size: .85rem; color: var(--ink-soft); }

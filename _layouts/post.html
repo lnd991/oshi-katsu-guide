@@ -10,7 +10,7 @@ layout: default
   </nav>
   <h1>{{ page.title }}</h1>
   <p class="post-meta">
-    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
+    著者: 推し活手帳編集部 | 公開日: <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>{% if page.last_modified_at %} | 更新日: <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%Y-%m-%d" }}</time>{% endif %}
     {% if topic %} | <a href="{{ topic.key | prepend: '/' | append: '/' | relative_url }}">{{ topic.label }}</a>{% endif %}
   </p>
   {% if page.affiliate %}
@@ -31,9 +31,6 @@ layout: default
   {%- else -%}
     {%- assign cta_text = '関連アイテムを確認する →' -%}
   {%- endif -%}
-  {% if page.affiliate_link %}
-  <p class="cta-strip"><span class="cta-label-inline">広告 (PR) | {{ page.affiliate_advertiser }}</span> <a href="{{ page.affiliate_link }}" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="{{ page.affiliate_advertiser }}" data-ad-position="top" data-ad-category="{{ page.category }}">{{ cta_text }}</a></p>
-  {% endif %}
   {{ content }}
   {% if page.affiliate_link %}
   <aside class="cta">
@@ -57,7 +54,7 @@ layout: default
   {% assign my_idx = 0 %}
   {% for p in related %}{% if p.url == page.url %}{% assign my_idx = forloop.index0 %}{% break %}{% endif %}{% endfor %}
   <section class="related" aria-labelledby="related-heading">
-    <h2 id="related-heading">同じカテゴリの手帳ページ</h2>
+    <h2 id="related-heading">次に読む（同じカテゴリの手帳ページ）</h2>
     <ul>
       {% assign shown = 0 %}
       {% for p in related %}
