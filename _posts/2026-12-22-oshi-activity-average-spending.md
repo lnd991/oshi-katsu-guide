@@ -8,6 +8,7 @@ affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9
 affiliate_advertiser: "楽天市場"
 redirect_from:
   - /budget/2027/01/01/oshikatsu-spending-average-median.html
+  - /budget/2026/12/31/oshikatsu-spending-average-median.html
 ---
 
 推し活関連の記事では、市場規模が約4兆円超、ファン1人の年間平均支出が約21万円といった数字が紹介されています（出典: [推し活総研「第3回 推し活実態アンケート調査」の発表リリース](https://prtimes.jp/main/html/rd/p/000000169.000095735.html)）。数字は判断の材料になりますが、そのまま自分の支出と比べるには注意が必要です。
