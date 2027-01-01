@@ -1,6 +1,6 @@
 # SNSアップロード状況（セッション共有用）
 
-最終更新: 2026-12-27 22:54
+最終更新: 2026-12-30 03:26
 ※ アップロード作業を始める前に、必ず実アカウントの表示と `videos/youtube_upload_results.json` を再確認すること。数値が古い場合は本MDを更新してから作業すること。
 
 ## Instagram @oshikatsu_techo
@@ -65,21 +65,61 @@ C群（30〜25）:
 
 - 2026-12-27: 照合完了（92/100投稿済み、未投稿8件を特定）
 - 2026-12-27 22:52: 未投稿8件を追加投稿し100/100に。グリッド全件再抽出で100ユニーク・重複0を確認
+- 2026-12-30: 新規20本（101〜120）の投稿完了をユーザー確認（120/120）
 
 ## YouTube @oshikatsu_techo
 
-- **59/120投稿済み**（mp4総数120本のうち59件。別セッション／ユーザー側で進行。`_tools/batch_upload_youtube.py` は同時実行しないこと（実行前に`videos/youtube_upload_results.json`の件数を再確認し、増えていたらそれに追随する））
-- `UPLOAD LIMIT EXCEEDED` / `QUOTA EXCEEDED` が出たら停止し、時間を置いてから再実行する（再実行時は投稿済み分を自動スキップ）
-- 未投稿: 61件（120 - 59）。新規20本（101〜120）も含め、クォータ制限が解除され次第順次投稿する
-
+- **120/120投稿済み**（`videos/youtube_upload_results.json` 120件、2026-12-30確認。上級者向け機能の有効化でチャンネルの1日アップロード上限が引き上げられ、残り51本を一括アップロード完了）
+- カスタムサムネイルはAPI権限エラー（403）のため未設定の動画がある。必要な場合はYouTube Studioから個別設定する
 ## TikTok @oshikatsu_techo
 
-- **120件投稿済み**（mp4総数120本と同数）。プロフィールで動画総数を確認し、すべて投稿済みであることを確認済み
-- 新規動画を追加する場合は、投稿前にプロフィールで総数を再確認し、本MDを更新すること
-
+- **120/120投稿済み**（2026-12-30確認。旧100本=2026-12-22〜24投稿、新規20本=101〜120を2026-12-30にTikTok Studioから投稿し、Studio一覧で新規20タイトルの存在を確認）
+- Studioヘッダーの件数表示は実数より遅れて追随する（2026-12-30朝は98→117→119件と増加し、ハードリロードでも119件のままだったが、プロフィール実測・Studio一覧は120件で全件公開を確認）。確認時はヘッダーではなく一覧の実測で行うこと
+- 2026-12-25 17:52〜18:06にLoop Blogの動画20本が誤って当アカウントに投稿されていたがユーザー削除済み（2026-12-30に動画URL不可・プロフィールから消滅を確認）。再投稿しないこと
+- TikTok APIトークン（`~/.config/social-upload/tiktok_token.json`）は @loopblog.telework 用であり、当アカウントへのAPI投稿には使えない（当アカウントはブラウザ手動投稿のみ）
 ## 動画インベントリ（2026-12-28）
 
 - mp4 **120本**（1〜100は既存、101〜120は2026-12-22投稿の新規20記事分を2026-12-28生成）。`videos/manifest.csv` と `videos/metadata.json` は120件に更新済み
 - 新規20本の番号対応: 101 acrylic-stand-case-compared / 102 blind-goods-trading-safety / 103 expedition-cost-average-pack-guide / 104 fan-gift-guide / 105 fanclub-fee-guide / 106 gacha-goods-budget-guide / 107 goods-distribution-changes / 108 graduation-announcement-coping / 109 itabag-types-compared / 110 male-fans-oshikatsu / 111 nuikatsu-introduction / 112 official-resale-growth / 113 oshi-activity-average-spending / 114 photo-goods-storage-types / 115 revival-lottery-production-seats / 116 ticket-face-authentication-qa / 117 ticket-price-rise-seat-choice / 118 ticket-scam-on-x-qa / 119 uchiwa-letter-guide / 120 working-adult-oshikatsu-balance-qa
 - 新規20本のサムネイルは番号（No.表記）なしで生成（`_tools/make_thumbnails.py` のNo.描画を除去）。既存100枚のサムネイルは従来通り変更なし。動画本体には従来から番号描画なし
-- アップロード状況の注意: Instagramの100/100は旧100本分。新規20本はInstagram未投稿（投稿する場合はグリッド再抽出で重複確認し、本MDにURLを追記）。YouTubeは `metadata.json` に新規20件が含まれており、一括スクリプト再実行時にresults.jsonでスキップ制御される
+- アップロード状況の注意: Instagramは120/120投稿済み（2026-12-30ユーザー確認完了。新規20本=101〜120を含む）。YouTubeは `metadata.json` に新規20件が含まれており、一括スクリプト再実行時にresults.jsonでスキップ制御される
+
+## 元旦挨拶動画（2027年1月1日用・作成済み／未投稿）
+
+- `121-happy-new-year-2027.mp4`（36.9秒、720x1280）＋サムネイル `videos/thumbs/121-happy-new-year-2027.png`（1080x1920）を2026-12-31に作成。`_tools/make_newyear_video.py` で再生成可能。
+- YouTube: **アップロード完了（2027-01-01、API）** https://youtu.be/ksrsyI1asCg （サムネイルもAPIで設定済み。`videos/youtube_upload_results.json` は121件）
+- TikTok: **投稿完了（2027-01-01、手動）**。投稿後Studio一覧で「121件の投稿」、先頭に本動画（審査中・自分のみ表示）を確認。カバー画像も設定済み。当初Braveのログインが @loopblog.telework だったため投稿を止め、ユーザーが @oshikatsu_techo へログインし直してから投稿（アカウント取り違えなし）
+- Instagram: **投稿完了（2027-01-01、手動リール）** https://www.instagram.com/oshikatsu_techo/reel/DhoEHNChFLy/ （プロフィールグリッド先頭で確認、カバー画像設定済み。シェア処理に約10分かかった）
+- CTAは動画内に入れずキャプション側のみ: YouTube説明文=チャンネル登録、TikTok/Instagramキャプション=フォロー（`videos/metadata.json` 121件目に反映済み）。
+
+
+## 新規記事分122〜131のアップロード（2027-01-01 完了）
+
+- **YouTube: 131件すべてアップロード済み**（`videos/youtube_upload_results.json`）
+- **TikTok: 122〜131 全10本投稿済み**（Studioコンテンツ一覧で131件を確認）
+- **Instagram: 121〜131 全11本投稿済み・プロフィールグリッドで確認**（131=DhoU59-hleZ / 130=DhoUn_yBRGp / 129=DhoUeh9haHL / 128=DhoURWdpNN3 / 127=DhoUFUDBAxQ / 126=DhoTzMQOAjS / 125=DhoTi3PMN00 / 124=DhoSvYlh83b / 123=DhoSiCzB2Y_ / 122=DhoST_HOsHz / 121=DhoEHNChFLy）
+- CTA: YouTube=チャンネル登録、TikTok/Instagram=「よければフォローお願いします。」で統一
+
+## 動画内テキストの途切れ調査とYouTube説明文の修正（2027-01-01）
+
+- **原因**: `_tools/make_short_videos.py` 362行目の `wrap_chars(item, 19)[:2]` で項目テキストが19文字×2行＝38文字で打ち切り、39文字目以降は描画されずに捨てられていた（音声ナレーションは全文を読むため、映像の字幕だけ途切れる）
+- **影響範囲**: 全131本中 **54本** に38文字超の項目あり（途切れ項目の合計188、1本平均3.5項目）。新規122〜131は全10本が対象。最長は123の197文字（159文字が画面に出ない）
+- **対応（動画の再制作なし）**: ユーザー選定によりYouTubeのみ対応。`_tools/update_youtube_descriptions.py` で54本の説明文に「▼動画内で表示しきれなかった本文（全文）」を追記し、API（`videos().update`・推し活手帳チャンネルをverify済み）で一括更新。**54/54成功**（記録: `videos/youtube_description_updates.json`、全文入り説明文: `videos/metadata.json` の `yt_description_full`）。129はAPI読み戻しで追記を確認済み
+- Instagram/TikTok は手動キャプション編集が残るが、未実施（音声で全文読まれているため情報自体は欠けていない）
+- 調査用スクリプト: `_tools/check_truncated_items.py`（記事単位）, `_tools/count_affected_videos.py`（動画単位）
+- 今後の再発防止: 修正コードは未適用（`[:2]` のまま）。次回の動画生成時に折り返し行数の見直しが必要
+
+## GitHub Pagesデプロイ失敗の修正（2027-01-01）
+
+- **症状**: 2026-12-30〜01-01の5コミット連続で「pages build and deployment」が failure。サイトは最後の成功ビルド（`a04c33b` Fix Ninja AdMax tag format）のまま止まり、新規記事122〜131が404だった
+- **原因**: `4eb50ae`（SEO: サイトマップ追加）の `sitemap.xml` 22行目 `{% assign static_pages = site.pages | where_exp: "p", "p.url == '/privacy/' or ..." %}`。**GitHub Pages の Jekyll 3.10 の `where_exp` は `or`/`and` 未対応**で `Expected end_of_string but found id` の構文エラー（Jekyll 4.x の `parse_binary_comparison` が追加されたのは後から）。エラー行「line 18」は frontmatter 4行を除いた本文行＝ファイル22行目
+- **修正**: `for site.pages` + `if ... or ...`（コアLiquidの`if`は`or`対応済み）に置換して `0420978` でプッシュ → run 53079357121 が **success**（build ✓ deploy ✓）
+- **確認**: 本番で新記事 `live/2026/12/31/seichi-junrei-guide.html`・`goods/2026/12/31/valentine-oshikatsu-gift-2027.html` とも HTTP 200、index.html に新記事リンク表示、sitemap.xml 200（139 URL）
+- **注意**: `_config.yml` は `timezone: UTC` のため、`date: 2027-01-01 +0900` の記事のURL日付は **2026/12/31** になる（UTC換算）。以後の記事URL生成はこの規則に従う
+
+## 新規10本の記事URL誤り修正（2027-01-01）
+
+- `make_sns_metadata.py` のフォールバックが日付ハードコード（`2026/12/21`）のため、未デプロイ時に生成された新規10本（122〜131）の `article_url`・`yt_description`・`yt_description_full`・`instagram_caption` が404 URLになっていた（旧121本は全件正常・不一致0件を監査で確認）
+- `_tools/fix_article_urls.py` で metadata.json 40箇所を修正し、YouTube のライブ説明文10本をAPIで差し替え（**10/10成功**、記録: `videos/youtube_url_fixes.json`）
+- 検証: 監査スクリプトで不一致0件、129の説明文をAPI読み戻して `2026/12/31` を確認、記載URLがHTTP 200
+- Instagram/TikTok の実投稿キャプションにURLは無い（手動入力の短文キャプション）ため影響なし

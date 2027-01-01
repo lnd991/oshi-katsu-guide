@@ -257,7 +257,7 @@ def drawtext(text, x, y, fs, color, font=FONT_M, start=None, end=None,
 
 
 # ---------------------------------------------------------------- build one video
-def build_video(no, post):
+def build_video(no, post, redo=False):
     theme = THEMES[(no - 1) % len(THEMES)]
     tcolor = theme["bg"] if theme["name"] == "night" else theme["ink"]
     bgm_idx = ((no - 1) * 5 + 2) % len(BGM_VARIANTS)
@@ -343,7 +343,7 @@ def build_video(no, post):
             y = 430
             for k, line in enumerate(title_lines):
                 filters.append(drawtext(line, "(w-text_w)/2", y + k * 62, 44, tcolor,
-                                        FONT_B, st + k * 0.15, en, fade=True,
+                                        FONT_B, st + k * 0.15, en, fade=(k > 0),
                                         box=theme["accents"][0], border=16))
             y2 = 430 + len(title_lines) * 62 + 26
             sub_lines = wrap_chars(sc["desc"], 18)[:2]
@@ -369,7 +369,6 @@ def build_video(no, post):
                                     st + 0.6, en, fade=True))
 
     filters.append(drawtext(SITE, "(w-text_w)/2", 1150, 22, theme["soft"], FONT_M))
-    filters.append(f"fade=t=in:st=0:d=0.6:color={theme['bg']}")
     filters.append(f"fade=t=out:st={total_dur - 0.8:.2f}:d=0.8:color={theme['bg']}[v]")
     filter_path = os.path.join(vdir, "filter.txt")
 
@@ -393,7 +392,7 @@ def build_video(no, post):
     row = {"no": no, "video": base + ".mp4", "title": post["title"],
            "theme": theme["name"], "bgm": bgm_idx, "voice": voice,
            "rate": rate, "pitch": pitch, "seconds": round(total_dur, 1)}
-    if os.path.exists(out_path) and os.path.getsize(out_path) > 100000:
+    if not redo and os.path.exists(out_path) and os.path.getsize(out_path) > 100000:
         print("   skip (already exists)", flush=True)
         return row
     common = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
@@ -427,6 +426,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--all", action="store_true")
+    ap.add_argument("--redo-from", type=int, default=0,
+                    help="この番号以上の動画を強制的に作り直す")
     args = ap.parse_args()
 
     os.makedirs(WORK, exist_ok=True)
@@ -459,7 +460,7 @@ def main():
             no = next_no
             next_no += 1
         print(f"[{no:02d}] {post['title']}", flush=True)
-        row = build_video(no, post)
+        row = build_video(no, post, redo=(args.redo_from and no >= args.redo_from))
         rows.append(row)
         print("   ->", row["video"], row["theme"], "bgm", row["bgm"], row["voice"],
               row["seconds"], "s", flush=True)

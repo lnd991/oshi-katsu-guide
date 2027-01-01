@@ -3,3 +3,7 @@ cache/
 _site/
 .jekyll-cache/
 .jekyll-metadata
+__pycache__/
+*.pyc
+newyear-2027-upload/*.mp4
+newyear-2027-upload/*.png

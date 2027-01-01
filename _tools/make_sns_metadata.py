@@ -49,9 +49,9 @@ def main():
         title = post["title"]
         yt_title = (title + " #Shorts")[:100]
         yt_desc = (post["desc"] + "\n\n記事はこちら: " + url +
-                   "\n\n推し活手帳｜初心者のための推し活ガイド")
+                   "\n\n推し活手帳｜初心者のための推し活ガイド\n\nチャンネル登録をお願いします。")
         caption = (title + "\n\n" + post["desc"] + "\n\n記事はこちら: " + url +
-                   "\n\n#推し活 #推し活手帳")
+                   "\n\n#推し活 #推し活手帳\n\nこの内容が気に入ったら「いいね」とフォローをお願いします。")
         rows.append({
             "video": stem + ".mp4",
             "thumbnail": os.path.join(m.OUT, "thumbs", stem + ".png"),
@@ -62,7 +62,7 @@ def main():
             "yt_description": yt_desc,
             "yt_tags": ["推し活", "推し活手帳", "Shorts", CAT_LABEL.get(post["category"], "")],
             "instagram_caption": caption,
-            "tiktok_caption": title + " #推し活 #推し活手帳",
+            "tiktok_caption": title + " #推し活 #推し活手帳\n\nこの内容が気に入ったら「いいね」とフォローをお願いします。",
         })
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(rows, f, ensure_ascii=False, indent=1)
