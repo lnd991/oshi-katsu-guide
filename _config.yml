@@ -7,6 +7,9 @@ ga4_id: "G-VBN8RMEYV8"
 # 記事URLの日付がビルド環境によって変わらないよう固定（GitHub Pages は UTC でビルド）
 timezone: UTC
 
+plugins:
+  - jekyll-redirect-from
+
 collections:
   posts:
     output: true
