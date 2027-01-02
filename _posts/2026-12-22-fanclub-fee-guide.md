@@ -3,9 +3,7 @@ title: ファンクラブ会費の相場と継続を判断する考え方
 description: ファンクラブ会費の相場の目安と、値上げや継続を判断する考え方を解説します。年会費・月額制の違いや、特典とのバランスの見方です。
 category: budget
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/htdd/cp014.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 ファンクラブの会費はアーティストやジャンルによって大きく異なります。2026年の相場解説では、年会費の中央値は年8,000円程度、月額制では月700円程度という数字が紹介されています（出典: glowlits.com「ファンクラブ年会費・月額の相場」）。ただし実際の金額は幅が広く、継続の判断は金額だけで決めるものではありません。

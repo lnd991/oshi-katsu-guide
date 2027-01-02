@@ -3,9 +3,7 @@ title: 推し活の衝動買い、意志力ではなく4つの仕組みで防ぐ
 description: "推し活の衝動買いを意志力ではなく仕組みで防ぐための確認項目。"
 category: budget
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/rimina/r-034.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 「気づいたら買っていた」をなくすには、意志力に頼らず仕組みで防ぐのが効果的です。事前のルール決めが鍵になります。

@@ -48,6 +48,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [チケット申込の前に確認することチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/ticket-ordering-checklist.html)
-- [当選後の支払いと入場準備チェックリスト](/oshi-katsu-guide/ticket/2026/12/21/payment-and-entry-checklist.html)
+- [チケット申込前に確認！13項目で申し込みを失敗しない](/oshi-katsu-guide/ticket/2026/12/21/ticket-ordering-checklist.html)
+- [当選、支払いと入場は何から？進める16のチェック項目](/oshi-katsu-guide/ticket/2026/12/21/payment-and-entry-checklist.html)
 - [年間の受付スケジュール管理チェックリスト](/oshi-katsu-guide/ticket/2026/12/21/yearly-ticket-schedule-checklist.html)

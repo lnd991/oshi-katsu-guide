@@ -3,9 +3,7 @@ title: 遠征費の平均5.9万円、新幹線とホテルはパック？個別�
 description: 推し活遠征費の平均額の目安と、新幹線とホテルの手配を個別予約とパックで比較します。遠征費が高くなりがちな理由と、使い分けの考え方を解説します。
 category: budget
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/rimina/r-034.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 遠征ライブにかかる費用は、年々高くなっています。2026年に[株式会社Oshicocoが実施した遠征消費調査](https://corp.oshicoco.co.jp/news/detail/sSDtDEom)では「1回の遠征で平均約5.9万円」という数字が発表されており、交通と宿をどう組むかが予算を大きく左右します。平均額の見方と、新幹線・ホテルパックの使い分けを整理します。

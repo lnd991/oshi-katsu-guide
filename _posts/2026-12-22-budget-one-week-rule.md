@@ -3,9 +3,7 @@ title: 高額グッズ・チケット購入前の「1週間ルール」と冷静
 description: 高額なグッズやチケットを購入する前に、1週間待つことで衝動買いを防ぐ「1週間ルール」と、冷静に判断するための考え方を解説します。
 category: budget
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/rimina/r-034.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 redirect_from:
   - /budget/2026/12/22/big-purchase-cooldown-checklist.html
   - /budget/2026/12/21/big-purchase-cooldown-checklist.html

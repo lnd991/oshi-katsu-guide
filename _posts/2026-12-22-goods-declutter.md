@@ -3,9 +3,7 @@ title: グッズの「整理・断捨離」の基準とタイミング
 description: グッズを整理・断捨離する基準とタイミングを解説します。使わなくなったグッズの手放し方と、思い出との向き合い方についてまとめます。
 category: goods
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/busyman-jp/bun515p401211.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 推し活を続けていると、グッズがどんどん増えていきます。すべてを大切に取っておきたい気持ちはわかりますが、収納に限界がある中で「整理・断捨離」の基準を持っておくと、コレクションを心地よく維持できます。

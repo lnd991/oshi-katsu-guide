@@ -3,9 +3,7 @@ title: 推し活グッズの流通変化：イベントだけじゃない買い�
 description: 推し活グッズの買い方が会場販売だけでなく、通販・事前予約・再販・ガチャなど広がっている変化を解説します。買い方の全体像と注意点です。
 category: goods
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/busyman-jp/bun515p401211.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 推し活グッズは、以前はライブ会場での購入が中心でした。しかし近年は、通販、事前予約、再販、ガチャなど、買い方の選択肢が広がっています。流通の変化を整理します。
@@ -44,4 +42,4 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 - [ガチャガチャの推し活グッズと無理のない予算の考え方](/oshi-katsu-guide/goods/2026/12/21/gacha-goods-budget-guide.html)
 - [グッズは飾る？しまう？部屋に馴染ませる使い分け](/oshi-katsu-guide/goods/2026/12/21/goods-display-vs-storage.html)
-- [ファン仲間への推し活ギフトの選び方](/oshi-katsu-guide/goods/2026/12/21/fan-gift-guide.html)
+- [ファン仲間へのギフト、現場渡し？郵送？選び方と渡し方](/oshi-katsu-guide/goods/2026/12/21/fan-gift-guide.html)

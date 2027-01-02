@@ -3,9 +3,7 @@ title: 推し活を「続けるか・一時休止するか」迷う時の考え�
 description: 推し活を続けるべきか、一時休止すべきか迷った時の考え方を解説します。ライフステージの変化、予算と時間のバランス、無理のない続け方についてまとめます。
 category: budget
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/rimina/r-034.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 推し活を続けていると、「今は続けるべきか、一旦休むべきか」と迷う時があります。ライフステージの変化や予算、時間のバランスなど、判断の材料を整理してみましょう。

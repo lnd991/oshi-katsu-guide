@@ -1,11 +1,9 @@
 ---
-title: "受付メールと通知の管理チェックリスト"
+title: "受付メール、また見逃し？通知管理の整え方"
 description: "チケット受付の通知やメールを見逃さず管理するためのチェックリスト。"
 category: ticket
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/zebrand-shop/2bjni3vyu1.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 受付通知の見落としは、当選したのに申し込み損ねるという最悪の事態につながります。通知の管理を仕組み化しましょう。

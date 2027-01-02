@@ -3,9 +3,7 @@ title: "先行予約でグッズを買う段取りチェックリスト"
 description: "先行予約の開始から入金・届くまでを逃さず進めるための段取りチェックリスト。"
 category: goods
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/busyman-jp/bun515p401211.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 先行予約は受付期間が短く、うっかり見逃すと一般販売まで待つことになります。段取りを先に決めておくと安心です。

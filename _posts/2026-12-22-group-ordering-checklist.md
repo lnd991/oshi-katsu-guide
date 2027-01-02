@@ -3,9 +3,7 @@ title: "友人と一緒に申し込むときの段取りチェックリスト"
 description: "複数人でチケットを申し込むときに揉めないための事前段取りチェックリスト。"
 category: ticket
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/zebrand-shop/2bjni3vyu1.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 友人と一緒に行く公演は、申込前の打ち合わせが大事です。当日の楽しさは段取りで決まります。
@@ -39,4 +37,4 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 - [店頭・コンビニ発券の受け取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/ticket-counter-pickup-checklist.html)
 - [座席が見えるか事前確認するチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/seat-visibility-checklist.html)
-- [ファンクラブ入会の段取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/fanclub-joining-checklist.html)
+- [ファンクラブ入会、迷う人の判断基準15のチェック項目](/oshi-katsu-guide/ticket/2026/12/21/fanclub-joining-checklist.html)

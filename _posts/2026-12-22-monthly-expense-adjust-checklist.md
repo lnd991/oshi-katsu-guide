@@ -43,6 +43,6 @@ affiliate_advertiser: "楽天市場"
 
 ## あわせて読みたい
 
-- [推し活の予算を組むチェックリスト](/oshi-katsu-guide/budget/2026/12/21/budget-planning-checklist.html)
+- [推し活の予算、決まらない？月ごとに組む考え方](/oshi-katsu-guide/budget/2026/12/21/budget-planning-checklist.html)
 - [推し活費の家計メモのつけ方チェックリスト](/oshi-katsu-guide/budget/2026/12/21/household-memo-checklist.html)
 - [推し活と生活のバランス見直しチェックリスト](/oshi-katsu-guide/budget/2026/12/21/life-balance-checklist.html)

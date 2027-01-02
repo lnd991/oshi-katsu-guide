@@ -35,5 +35,5 @@ affiliate_advertiser: "楽天市場"
 ## あわせて読みたい
 
 - [推し活グッズの流通変化：イベントだけじゃない買い方](/oshi-katsu-guide/goods/2026/12/21/goods-distribution-changes.html)
-- [ブラインドグッズの交換を安全に行うための考え方](/oshi-katsu-guide/goods/2026/12/21/blind-goods-trading-safety.html)
+- [交換はSNS募集？郵送？ブラインドグッズの安全な進め方](/oshi-katsu-guide/goods/2026/12/21/blind-goods-trading-safety.html)
 - [ぬい活入門：推しぬいとの外出と着せ替えの楽しみ方](/oshi-katsu-guide/goods/2026/12/21/nuikatsu-introduction.html)

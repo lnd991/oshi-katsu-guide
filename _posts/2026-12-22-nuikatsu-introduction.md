@@ -36,4 +36,4 @@ affiliate_advertiser: "楽天市場"
 
 - [痛バはクリア？痛板？シート？タイプ別の選び分け](/oshi-katsu-guide/goods/2026/12/21/itabag-types-compared.html)
 - [ガチャガチャの推し活グッズと無理のない予算の考え方](/oshi-katsu-guide/goods/2026/12/21/gacha-goods-budget-guide.html)
-- [ブラインドグッズの交換を安全に行うための考え方](/oshi-katsu-guide/goods/2026/12/21/blind-goods-trading-safety.html)
+- [交換はSNS募集？郵送？ブラインドグッズの安全な進め方](/oshi-katsu-guide/goods/2026/12/21/blind-goods-trading-safety.html)

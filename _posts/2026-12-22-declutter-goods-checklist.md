@@ -3,9 +3,7 @@ title: "使わなくなったグッズを手放すときのチェックリスト
 description: "手放すグッズを選び、後悔せずに整理して次の人に渡すためのチェックリスト。"
 category: budget
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/htdd/cp014.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 推し活が長く続くと、グッズは自然と増えていきます。手放す基準を決めておくと、整理がぐっと楽になります。

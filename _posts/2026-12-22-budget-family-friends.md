@@ -3,9 +3,7 @@ title: 推し活と「家族・友人」との付き合い方・説明の仕方
 description: 推し活を家族や友人にどう説明し、どう付き合っていくかを解説します。理解を得るための伝え方と、境界線の引き方をまとめます。
 category: budget
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/htdd/cp014.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 推し活を続けていると、家族や友人に「どうしてそんなにお金や時間をかけるのか」と聞かれることがあります。推し活を理解してもらい、良好な関係を保つための伝え方と付き合い方を解説します。
