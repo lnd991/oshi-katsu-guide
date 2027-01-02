@@ -34,6 +34,6 @@ A. 振込先やDMのスクリーンショットを保存し、決済会社や警
 
 ## あわせて読みたい
 
-- [チケット料金も上がる時代の席種選びの考え方](/oshi-katsu-guide/ticket/2026/12/22/ticket-price-rise-seat-choice.html)
-- [チケットの顔認証が広がる理由と当日の準備Q&A](/oshi-katsu-guide/ticket/2026/12/22/ticket-face-authentication-qa.html)
-- [チケットを「余らせず使いきる」ための同行者・スケジュール調整](/oshi-katsu-guide/ticket/2026/12/22/ticket-companion-schedule.html)
+- [チケット料金も上がる時代の席種選びの考え方](/oshi-katsu-guide/ticket/2026/12/21/ticket-price-rise-seat-choice.html)
+- [チケットの顔認証が広がる理由と当日の準備Q&A](/oshi-katsu-guide/ticket/2026/12/21/ticket-face-authentication-qa.html)
+- [チケットを「余らせず使いきる」ための同行者・スケジュール調整](/oshi-katsu-guide/ticket/2026/12/21/ticket-companion-schedule.html)

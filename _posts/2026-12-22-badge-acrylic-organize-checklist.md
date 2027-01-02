@@ -56,6 +56,6 @@ affiliate_cta: "推し色カスタムグッズ【Cherish Palette】を見る →
 
 ## あわせて読みたい
 
-- [グッズ収納アイテムのタイプ別の使い分け](/oshi-katsu-guide/goods/2026/12/23/goods-storage-types-compared.html)
-- [アクスタケースは3タイプで選ぶ｜傷・折れを防ぐサイズの測り方と持ち歩き5つの注意](/oshi-katsu-guide/live/2026/12/22/acrylic-stand-case-compared.html)
-- [グッズの「整理・断捨離」の基準とタイミング](/oshi-katsu-guide/goods/2026/12/22/goods-declutter.html)
+- [グッズ収納アイテムのタイプ別の使い分け](/oshi-katsu-guide/goods/2026/12/22/goods-storage-types-compared.html)
+- [アクスタケースは3タイプで選ぶ｜傷・折れを防ぐサイズの測り方と持ち歩き5つの注意](/oshi-katsu-guide/live/2026/12/21/acrylic-stand-case-compared.html)
+- [グッズの「整理・断捨離」の基準とタイミング](/oshi-katsu-guide/goods/2026/12/21/goods-declutter.html)

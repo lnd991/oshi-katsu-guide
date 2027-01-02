@@ -43,6 +43,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [連番？ペア席？隣で観るための16のチェック項目](/oshi-katsu-guide/ticket/2026/12/22/pair-seating-checklist.html)
-- [ファンクラブ入会の段取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/fanclub-joining-checklist.html)
-- [チケットのキャンセル・変更と公演中止・延期時の対応チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-cancellation-checklist.html)
+- [連番？ペア席？隣で観るための16のチェック項目](/oshi-katsu-guide/ticket/2026/12/21/pair-seating-checklist.html)
+- [ファンクラブ入会の段取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/fanclub-joining-checklist.html)
+- [チケットのキャンセル・変更と公演中止・延期時の対応チェックリスト](/oshi-katsu-guide/ticket/2026/12/21/ticket-cancellation-checklist.html)

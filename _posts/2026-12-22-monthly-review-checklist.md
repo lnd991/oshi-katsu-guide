@@ -34,6 +34,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [遠征記録と費用の記録チェックリスト](/oshi-katsu-guide/record/2026/12/22/trip-log-checklist.html)
-- [1年の推し活を振り返る年末記録チェックリスト](/oshi-katsu-guide/record/2026/12/22/year-end-review-checklist.html)
-- [推し活の「記録」をポートフォリオのようにまとめる方法](/oshi-katsu-guide/record/2026/12/22/record-portfolio.html)
+- [遠征記録と費用の記録チェックリスト](/oshi-katsu-guide/record/2026/12/21/trip-log-checklist.html)
+- [1年の推し活を振り返る年末記録チェックリスト](/oshi-katsu-guide/record/2026/12/21/year-end-review-checklist.html)
+- [推し活の「記録」をポートフォリオのようにまとめる方法](/oshi-katsu-guide/record/2026/12/21/record-portfolio.html)

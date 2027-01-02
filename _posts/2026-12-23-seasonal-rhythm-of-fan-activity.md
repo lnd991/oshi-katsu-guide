@@ -34,6 +34,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [推し納め・推し始めの過ごし方（年末年始のおうち推し活）](/oshi-katsu-guide/record/2027/01/01/oshi-osame-oshi-hajime-guide.html)
-- [卒業・活動休止の発表があった時の気持ちの整理の仕方](/oshi-katsu-guide/record/2026/12/22/graduation-announcement-coping.html)
-- [推し活アカウントは分けるべき？判断基準7項目と、分けるときの事故防止5ルール](/oshi-katsu-guide/record/2026/12/22/record-sns-separation.html)
+- [推し納め・推し始めの過ごし方（年末年始のおうち推し活）](/oshi-katsu-guide/record/2026/12/31/oshi-osame-oshi-hajime-guide.html)
+- [卒業・活動休止の発表があった時の気持ちの整理の仕方](/oshi-katsu-guide/record/2026/12/21/graduation-announcement-coping.html)
+- [推し活アカウントは分けるべき？判断基準7項目と、分けるときの事故防止5ルール](/oshi-katsu-guide/record/2026/12/21/record-sns-separation.html)

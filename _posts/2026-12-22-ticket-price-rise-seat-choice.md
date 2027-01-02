@@ -34,6 +34,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [遠征費の平均5.9万円、新幹線とホテルはパック？個別？](/oshi-katsu-guide/budget/2026/12/22/expedition-cost-average-pack-guide.html)
-- [復活当選と制作開放席の仕組み](/oshi-katsu-guide/ticket/2026/12/22/revival-lottery-production-seats.html)
-- [Xでのチケット詐欺の手口と見分け方Q&A](/oshi-katsu-guide/ticket/2026/12/22/ticket-scam-on-x-qa.html)
+- [遠征費の平均5.9万円、新幹線とホテルはパック？個別？](/oshi-katsu-guide/budget/2026/12/21/expedition-cost-average-pack-guide.html)
+- [復活当選と制作開放席の仕組み](/oshi-katsu-guide/ticket/2026/12/21/revival-lottery-production-seats.html)
+- [Xでのチケット詐欺の手口と見分け方Q&A](/oshi-katsu-guide/ticket/2026/12/21/ticket-scam-on-x-qa.html)

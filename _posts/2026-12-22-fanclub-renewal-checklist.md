@@ -44,6 +44,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [使わなくなったグッズを手放すときのチェックリスト](/oshi-katsu-guide/budget/2026/12/22/declutter-goods-checklist.html)
-- [推し活の予算を組むチェックリスト](/oshi-katsu-guide/budget/2026/12/22/budget-planning-checklist.html)
-- [支払い方法の整理と管理チェックリスト](/oshi-katsu-guide/budget/2026/12/22/payment-methods-checklist.html)
+- [使わなくなったグッズを手放すときのチェックリスト](/oshi-katsu-guide/budget/2026/12/21/declutter-goods-checklist.html)
+- [推し活の予算を組むチェックリスト](/oshi-katsu-guide/budget/2026/12/21/budget-planning-checklist.html)
+- [支払い方法の整理と管理チェックリスト](/oshi-katsu-guide/budget/2026/12/21/payment-methods-checklist.html)

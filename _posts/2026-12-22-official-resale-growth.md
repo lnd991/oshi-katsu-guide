@@ -37,6 +37,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [チケットトレード・リセールのトラブル事例と安全なやり取り](/oshi-katsu-guide/ticket/2026/12/22/ticket-resale-trade.html)
-- [チケットの顔認証が広がる理由と当日の準備Q&A](/oshi-katsu-guide/ticket/2026/12/22/ticket-face-authentication-qa.html)
-- [復活当選と制作開放席の仕組み](/oshi-katsu-guide/ticket/2026/12/22/revival-lottery-production-seats.html)
+- [チケットトレード・リセールのトラブル事例と安全なやり取り](/oshi-katsu-guide/ticket/2026/12/21/ticket-resale-trade.html)
+- [チケットの顔認証が広がる理由と当日の準備Q&A](/oshi-katsu-guide/ticket/2026/12/21/ticket-face-authentication-qa.html)
+- [復活当選と制作開放席の仕組み](/oshi-katsu-guide/ticket/2026/12/21/revival-lottery-production-seats.html)

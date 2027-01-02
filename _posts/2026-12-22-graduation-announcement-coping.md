@@ -32,6 +32,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [推し活を「続けるか・一時休止するか」迷う時の考え方](/oshi-katsu-guide/budget/2026/12/22/budget-continue-pause.html)
-- [推し活アカウントは分けるべき？判断基準7項目と、分けるときの事故防止5ルール](/oshi-katsu-guide/record/2026/12/22/record-sns-separation.html)
-- [チェキ帳・トレカファイル・フォトホルダーの使い分け](/oshi-katsu-guide/record/2026/12/22/photo-goods-storage-types.html)
+- [推し活を「続けるか・一時休止するか」迷う時の考え方](/oshi-katsu-guide/budget/2026/12/21/budget-continue-pause.html)
+- [推し活アカウントは分けるべき？判断基準7項目と、分けるときの事故防止5ルール](/oshi-katsu-guide/record/2026/12/21/record-sns-separation.html)
+- [チェキ帳・トレカファイル・フォトホルダーの使い分け](/oshi-katsu-guide/record/2026/12/21/photo-goods-storage-types.html)

@@ -37,6 +37,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [受付メールと通知の管理チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/entry-notification-checklist.html)
-- [公式アカウントと会員登録の準備チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/official-account-registration-checklist.html)
-- [連番？ペア席？隣で観るための16のチェック項目](/oshi-katsu-guide/ticket/2026/12/22/pair-seating-checklist.html)
+- [受付メールと通知の管理チェックリスト](/oshi-katsu-guide/ticket/2026/12/21/entry-notification-checklist.html)
+- [公式アカウントと会員登録の準備チェックリスト](/oshi-katsu-guide/ticket/2026/12/21/official-account-registration-checklist.html)
+- [連番？ペア席？隣で観るための16のチェック項目](/oshi-katsu-guide/ticket/2026/12/21/pair-seating-checklist.html)

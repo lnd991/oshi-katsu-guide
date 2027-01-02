@@ -34,6 +34,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [チケットトレード・リセールのトラブル事例と安全なやり取り](/oshi-katsu-guide/ticket/2026/12/22/ticket-resale-trade.html)
-- [公式リセールが増える背景と定価取引の広がり](/oshi-katsu-guide/ticket/2026/12/22/official-resale-growth.html)
-- [Xでのチケット詐欺の手口と見分け方Q&A](/oshi-katsu-guide/ticket/2026/12/22/ticket-scam-on-x-qa.html)
+- [チケットトレード・リセールのトラブル事例と安全なやり取り](/oshi-katsu-guide/ticket/2026/12/21/ticket-resale-trade.html)
+- [公式リセールが増える背景と定価取引の広がり](/oshi-katsu-guide/ticket/2026/12/21/official-resale-growth.html)
+- [Xでのチケット詐欺の手口と見分け方Q&A](/oshi-katsu-guide/ticket/2026/12/21/ticket-scam-on-x-qa.html)

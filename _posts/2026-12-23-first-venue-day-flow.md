@@ -28,6 +28,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [ライブ会場の「開演前・開演中・終演後」の過ごし方](/oshi-katsu-guide/live/2026/12/22/live-day-flow.html)
-- [遠征の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/22/trip-planning-checklist.html)
-- [初ライブの持ち物チェックリスト](/oshi-katsu-guide/live/2026/12/22/first-live-packing-checklist.html)
+- [ライブ会場の「開演前・開演中・終演後」の過ごし方](/oshi-katsu-guide/live/2026/12/21/live-day-flow.html)
+- [遠征の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/21/trip-planning-checklist.html)
+- [初ライブの持ち物チェックリスト](/oshi-katsu-guide/live/2026/12/21/first-live-packing-checklist.html)

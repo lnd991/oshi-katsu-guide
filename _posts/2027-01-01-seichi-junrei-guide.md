@@ -29,6 +29,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [ライブ現場での「声出し・ペンライト・撮影」ルールとマナー](/oshi-katsu-guide/live/2026/12/22/live-manner-rules.html)
-- [ぼっち参戦は珍しくない｜一人ライブを快適にする段取り7つと当日の時間配分](/oshi-katsu-guide/live/2027/01/01/solo-live-guide.html)
-- [ライブ会場の「開演前・開演中・終演後」の過ごし方](/oshi-katsu-guide/live/2026/12/22/live-day-flow.html)
+- [ライブ現場での「声出し・ペンライト・撮影」ルールとマナー](/oshi-katsu-guide/live/2026/12/21/live-manner-rules.html)
+- [ぼっち参戦は珍しくない｜一人ライブを快適にする段取り7つと当日の時間配分](/oshi-katsu-guide/live/2026/12/31/solo-live-guide.html)
+- [ライブ会場の「開演前・開演中・終演後」の過ごし方](/oshi-katsu-guide/live/2026/12/21/live-day-flow.html)

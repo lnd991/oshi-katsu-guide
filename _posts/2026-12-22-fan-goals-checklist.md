@@ -39,6 +39,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [SNS発信の段取りとルール決めチェックリスト](/oshi-katsu-guide/record/2026/12/22/sns-posting-rules-checklist.html)
-- [1年の推し活を振り返る年末記録チェックリスト](/oshi-katsu-guide/record/2026/12/22/year-end-review-checklist.html)
-- [記録ノートのバックアップと保管チェックリスト](/oshi-katsu-guide/record/2026/12/22/record-backup-checklist.html)
+- [SNS発信の段取りとルール決めチェックリスト](/oshi-katsu-guide/record/2026/12/21/sns-posting-rules-checklist.html)
+- [1年の推し活を振り返る年末記録チェックリスト](/oshi-katsu-guide/record/2026/12/21/year-end-review-checklist.html)
+- [記録ノートのバックアップと保管チェックリスト](/oshi-katsu-guide/record/2026/12/21/record-backup-checklist.html)

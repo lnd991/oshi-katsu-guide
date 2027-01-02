@@ -42,6 +42,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [ガチャガチャの推し活グッズと無理のない予算の考え方](/oshi-katsu-guide/goods/2026/12/22/gacha-goods-budget-guide.html)
-- [グッズは飾る？しまう？部屋に馴染ませる使い分け](/oshi-katsu-guide/goods/2026/12/22/goods-display-vs-storage.html)
-- [ファン仲間への推し活ギフトの選び方](/oshi-katsu-guide/goods/2026/12/22/fan-gift-guide.html)
+- [ガチャガチャの推し活グッズと無理のない予算の考え方](/oshi-katsu-guide/goods/2026/12/21/gacha-goods-budget-guide.html)
+- [グッズは飾る？しまう？部屋に馴染ませる使い分け](/oshi-katsu-guide/goods/2026/12/21/goods-display-vs-storage.html)
+- [ファン仲間への推し活ギフトの選び方](/oshi-katsu-guide/goods/2026/12/21/fan-gift-guide.html)

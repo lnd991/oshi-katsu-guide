@@ -38,6 +38,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [通販でグッズを買うときの確認チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-online-ordering-checklist.html)
-- [グッズを買う前に確認することチェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-buying-checklist.html)
-- [ぬいぐるみ系グッズのお手入れチェックリスト](/oshi-katsu-guide/goods/2026/12/22/plush-care-checklist.html)
+- [通販でグッズを買うときの確認チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-online-ordering-checklist.html)
+- [グッズを買う前に確認することチェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-buying-checklist.html)
+- [ぬいぐるみ系グッズのお手入れチェックリスト](/oshi-katsu-guide/goods/2026/12/21/plush-care-checklist.html)

@@ -36,6 +36,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [参戦履歴を一覧表にまとめるチェックリスト](/oshi-katsu-guide/record/2026/12/22/attendance-history-table-checklist.html)
-- [推し活の目標設定チェックリスト](/oshi-katsu-guide/record/2026/12/22/fan-goals-checklist.html)
-- [推し活の予定カレンダーづくりチェックリスト](/oshi-katsu-guide/record/2026/12/22/fan-calendar-checklist.html)
+- [参戦履歴を一覧表にまとめるチェックリスト](/oshi-katsu-guide/record/2026/12/21/attendance-history-table-checklist.html)
+- [推し活の目標設定チェックリスト](/oshi-katsu-guide/record/2026/12/21/fan-goals-checklist.html)
+- [推し活の予定カレンダーづくりチェックリスト](/oshi-katsu-guide/record/2026/12/21/fan-calendar-checklist.html)

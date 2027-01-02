@@ -41,6 +41,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [うちわ文字の作り方とライブ現場のルール](/oshi-katsu-guide/live/2026/12/22/uchiwa-letter-guide.html)
-- [増える男性ファンの推し活：現場での居場所の作り方](/oshi-katsu-guide/live/2026/12/22/male-fans-oshikatsu.html)
-- [ライブ現場での「声出し・ペンライト・撮影」ルールとマナー](/oshi-katsu-guide/live/2026/12/22/live-manner-rules.html)
+- [うちわ文字の作り方とライブ現場のルール](/oshi-katsu-guide/live/2026/12/21/uchiwa-letter-guide.html)
+- [増える男性ファンの推し活：現場での居場所の作り方](/oshi-katsu-guide/live/2026/12/21/male-fans-oshikatsu.html)
+- [ライブ現場での「声出し・ペンライト・撮影」ルールとマナー](/oshi-katsu-guide/live/2026/12/21/live-manner-rules.html)

@@ -40,6 +40,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [現場での人間関係とマナーの準備チェックリスト](/oshi-katsu-guide/live/2026/12/22/venue-etiquette-checklist.html)
-- [特典会・お見送り会の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/22/benefit-event-checklist.html)
-- [遠征の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/22/trip-planning-checklist.html)
+- [現場での人間関係とマナーの準備チェックリスト](/oshi-katsu-guide/live/2026/12/21/venue-etiquette-checklist.html)
+- [特典会・お見送り会の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/21/benefit-event-checklist.html)
+- [遠征の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/21/trip-planning-checklist.html)

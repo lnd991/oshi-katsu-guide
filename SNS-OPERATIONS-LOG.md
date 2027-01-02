@@ -96,3 +96,4 @@ OpenCodeとループ（Muse）の間で共有するための運用記録。新�
 - 全124記事末尾に「あわせて読みたい」内部リンクを各3本追加（計372本、全リンク実在検証済み）。
 - タイトル改善10本を selective 適用（二択・数字＋期限・問い型を分散、数字は本文根拠あり）。
 - llms.txt のタイトル表記を新タイトルへ同期。記事削除・非公開化なし。
+- 注意: サイト timezone が UTC のため、記事URLの日付はファイル名日付の前日になる（例: 2026-12-22-acrylic-stand-case-compared.md → /live/2026/12/21/acrylic-stand-case-compared.html）。内部リンク・llms.txt は実URLに合わせて修正済み。timezone を Asia/Tokyo に変えると全URLが変わるため変更しないこと。

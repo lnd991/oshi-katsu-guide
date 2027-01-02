@@ -30,6 +30,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [グッズ販売列の「整理番号」と在庫状況についてのQ&A](/oshi-katsu-guide/live/2026/12/22/live-goods-line-qna.html)
-- [ペンライトの選び方（現場数と推し色で選ぶ）](/oshi-katsu-guide/live/2027/01/01/penlight-choice-guide.html)
-- [増える男性ファンの推し活：現場での居場所の作り方](/oshi-katsu-guide/live/2026/12/22/male-fans-oshikatsu.html)
+- [グッズ販売列の「整理番号」と在庫状況についてのQ&A](/oshi-katsu-guide/live/2026/12/21/live-goods-line-qna.html)
+- [ペンライトの選び方（現場数と推し色で選ぶ）](/oshi-katsu-guide/live/2026/12/31/penlight-choice-guide.html)
+- [増える男性ファンの推し活：現場での居場所の作り方](/oshi-katsu-guide/live/2026/12/21/male-fans-oshikatsu.html)

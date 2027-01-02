@@ -38,6 +38,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [グッズの持ち歩き用ポーチの準備チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-pouch-checklist.html)
-- [グッズの在庫と重複を防ぐ記録チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-inventory-checklist.html)
-- [グッズを飾る棚と展示の準備チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-display-checklist.html)
+- [グッズの持ち歩き用ポーチの準備チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-pouch-checklist.html)
+- [グッズの在庫と重複を防ぐ記録チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-inventory-checklist.html)
+- [グッズを飾る棚と展示の準備チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-display-checklist.html)
