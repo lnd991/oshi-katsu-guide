@@ -68,3 +68,9 @@ redirect_from:
 1週間ルールは、推し活を無理なく続けるための工夫の一つです。「買わない」という選択肢も含めて、自分にとって心地よい推し活を続けていってください。
 
 （2026-12-24 17:37:00）
+
+## あわせて読みたい
+
+- [社会人になってからの推し活と仕事の両立Q&A](/oshi-katsu-guide/budget/2026/12/22/working-adult-oshikatsu-balance-qa.html)
+- [ファンクラブ会費の相場と継続を判断する考え方](/oshi-katsu-guide/budget/2026/12/22/fanclub-fee-guide.html)
+- [遠征費の内訳を読み解く](/oshi-katsu-guide/budget/2026/12/23/trip-cost-breakdown-explained.html)

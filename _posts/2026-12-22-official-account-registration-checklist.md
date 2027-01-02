@@ -35,3 +35,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 会員種別や受付方法は公演ごとに異なります。必ず公式案内を確認してください
 - 登録情報の変更は受付前に済ませるのが安全です
 - 個人情報の入力を求めるサイトは、公式かどうかを必ず見極めてください
+
+## あわせて読みたい
+
+- [受付メールと通知の管理チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/entry-notification-checklist.html)
+- [抽選に外れたら次は何する？次の一手を13のチェック項目で整理](/oshi-katsu-guide/ticket/2026/12/22/lottery-fallback-checklist.html)
+- [席種と料金の選び方チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/seat-type-selection-checklist.html)

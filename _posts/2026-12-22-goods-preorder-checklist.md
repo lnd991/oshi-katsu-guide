@@ -35,3 +35,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 受付方法・支払い・発送時期は主催者や店舗の公式案内を必ず確認する
 - 予約は確実に取れるものではないので、一般販売の情報もチェックしておく
 - 転売からの購入は避ける
+
+## あわせて読みたい
+
+- [通販でグッズを買うときの確認チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-online-ordering-checklist.html)
+- [現場からグッズを安全に持ち帰るチェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-transport-checklist.html)
+- [グッズの持ち歩き用ポーチの準備チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-pouch-checklist.html)

@@ -35,3 +35,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 席種の名称や見え方は公演・会場ごとに異なります。公式案内を必ず確認してください
 - 当落・座席の結果は申込後にしか分からない場合があります
 - 高額な席種を無理して選ぶより、予算内で楽しめる選択を優先しましょう
+
+## あわせて読みたい
+
+- [友人と一緒に申し込むときの段取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/group-ordering-checklist.html)
+- [座席が見えるか事前確認するチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/seat-visibility-checklist.html)
+- [公式アカウントと会員登録の準備チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/official-account-registration-checklist.html)

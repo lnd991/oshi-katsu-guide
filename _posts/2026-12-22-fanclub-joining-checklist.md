@@ -38,3 +38,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 類似の有料サイトに注意し、登録先は公式ページか必ず確認する
 
 出典: 各ファンクラブ運営元の公式案内（投稿時に確認日を記載します）。
+
+## あわせて読みたい
+
+- [店頭・コンビニ発券の受け取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-counter-pickup-checklist.html)
+- [チケットのキャンセル・変更と公演中止・延期時の対応チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-cancellation-checklist.html)
+- [チケット申込の前に確認することチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-ordering-checklist.html)

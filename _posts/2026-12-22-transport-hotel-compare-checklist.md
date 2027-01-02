@@ -3,9 +3,7 @@ title: "交通手段と宿の比較手順チェックリスト"
 description: "遠征の交通と宿を、迷いが出ない手順で比較して決めるための確認項目。"
 category: budget
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 交通と宿は組み合わせで総額が大きく変わります。比較の順番を決めておくと、後悔の少ない選択ができます。
@@ -40,3 +38,9 @@ affiliate_advertiser: "楽天市場"
 
 - 料金や時刻は変動します。必ず公式案内で最新情報を確認してください
 - 予約の締切やキャンセル期限の直前は慌てないためにも、早めの確認が大切です
+
+## あわせて読みたい
+
+- [遠征費の節約アイデアを評価するチェックリスト](/oshi-katsu-guide/budget/2026/12/22/trip-saving-checklist.html)
+- [推し活費の家計メモのつけ方チェックリスト](/oshi-katsu-guide/budget/2026/12/22/household-memo-checklist.html)
+- [チケットの転売・詐欺に遭わないためのチェックリスト](/oshi-katsu-guide/budget/2026/12/22/ticket-resale-scam-checklist.html)

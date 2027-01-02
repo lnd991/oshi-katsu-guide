@@ -3,9 +3,7 @@ title: "推し活用語ミニ辞典"
 description: "現場でよく聞く推し活の用語を、初めての人にもわかるようにやさしくまとめたミニ辞典です。"
 category: record
 date: 2026-12-23 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2589%258B%25E5%25B8%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 推し活の会話やSNSには、独特の言葉がたくさん出てきます。最初は戸惑っても、意味がわかるとぐっと楽しくなります。よく使われる言葉を、ミニ辞典としてまとめました。
@@ -39,3 +37,9 @@ affiliate_advertiser: "楽天市場"
 ## 使うときの注意
 
 用語の意味は、グループや界隈によって少しずつ違うことがあります。とくにチケットや特典会の決まりは公式案内が優先なので、迷ったらまず主催者の案内を確認しましょう。
+
+## あわせて読みたい
+
+- [推し活の「記録」をポートフォリオのようにまとめる方法](/oshi-katsu-guide/record/2026/12/22/record-portfolio.html)
+- [推し活の予定カレンダーづくりチェックリスト](/oshi-katsu-guide/record/2026/12/22/fan-calendar-checklist.html)
+- [推し活アプリ・専用カレンダーの選び方](/oshi-katsu-guide/record/2027/01/01/oshi-app-calendar-guide.html)

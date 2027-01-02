@@ -34,3 +34,9 @@ affiliate_advertiser: "楽天市場"
 
 - 移動方法やグッズの種類によって丁寧な扱い方は変わります。無理のない範囲で段取りしましょう
 - 貴重品とグッズを同じポケットに入れない。人混みでは紛失に気づきにくいです
+
+## あわせて読みたい
+
+- [先行予約でグッズを買う段取りチェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-preorder-checklist.html)
+- [コレクションの写真台帳づくりチェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-catalog-checklist.html)
+- [通販グッズの届き具合と初期不良の確認チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-delivery-inspection-checklist.html)

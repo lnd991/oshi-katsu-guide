@@ -34,3 +34,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 通知方法や期限は受付サイト・公演ごとに異なります。必ず公式案内を確認してください
 - 「当選」「支払い」をうたう不審なメールに注意し、リンク先が公式か必ず見極めてください
 - 期限切れによる当選失効は取り返しがつきません。期限だけは最優先で管理しましょう
+
+## あわせて読みたい
+
+- [公式アカウントと会員登録の準備チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/official-account-registration-checklist.html)
+- [抽選に外れたら次は何する？次の一手を13のチェック項目で整理](/oshi-katsu-guide/ticket/2026/12/22/lottery-fallback-checklist.html)
+- [席種と料金の選び方チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/seat-type-selection-checklist.html)

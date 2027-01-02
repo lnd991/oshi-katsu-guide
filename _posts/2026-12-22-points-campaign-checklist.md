@@ -41,3 +41,9 @@ affiliate_advertiser: "楽天市場"
 - キャンペーンの内容や期限は変更・終了することがあります。参加前に必ず公式案内を確認してください
 - 不審なメールやサイトからの「ポイント獲得」の案内には注意してください。正式なサービスの公式ページから確認してください
 - ポイント目的の買いすぎは本末転倒です。楽しみのための節約に留めてください
+
+## あわせて読みたい
+
+- [使わなくなったグッズを手放すときのチェックリスト](/oshi-katsu-guide/budget/2026/12/22/declutter-goods-checklist.html)
+- [ファンクラブ会費と更新月の管理チェックリスト](/oshi-katsu-guide/budget/2026/12/22/fanclub-renewal-checklist.html)
+- [特典会・お見送り会の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/22/benefit-event-checklist.html)

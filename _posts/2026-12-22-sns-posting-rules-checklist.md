@@ -35,3 +35,9 @@ SNS発信は推し活の楽しみの1つですが、決めておいたルール�
 - 主催者や配信・グッズ公式の規約で、SNS発信の可否は異なる。公式案内を確認する
 - ファン同士のトラブルを避け、批判や比較の投稿は控えめに
 - ルールは一度決めたら終わりではなく、時々見直してよい
+
+## あわせて読みたい
+
+- [1年の推し活を振り返る年末記録チェックリスト](/oshi-katsu-guide/record/2026/12/22/year-end-review-checklist.html)
+- [推し活の目標設定チェックリスト](/oshi-katsu-guide/record/2026/12/22/fan-goals-checklist.html)
+- [記録ノートのバックアップと保管チェックリスト](/oshi-katsu-guide/record/2026/12/22/record-backup-checklist.html)

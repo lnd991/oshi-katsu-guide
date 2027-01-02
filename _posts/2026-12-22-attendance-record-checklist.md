@@ -1,11 +1,9 @@
 ---
-title: "参戦記録のつけ方チェックリスト"
+title: 参戦記録は当日の5分、月1回振り返るつけ方
 description: "ライブやイベントの記録を、当日中・週末・月1回の3つのタイミングで残す方法。"
 category: record
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/goldstone/cardsleeve.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 記録は当日中につけるのが最も正確です。負担を減らすために、3つのタイミングに分けて残します。
@@ -34,3 +32,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - セットリストや衣装の詳細は、公式の発表前にはSNSに載せない配慮をする
 - 他の参加者の顔が写る写真は公開しない
 - 記録は完璧より続けることが大事。項目は最小でよい
+
+## あわせて読みたい
+
+- [参戦記録ノートのテンプレート作りチェックリスト](/oshi-katsu-guide/record/2026/12/22/record-note-template-checklist.html)
+- [チケット申込の記録、残してる？締切と入金忘れを防ぐ記録項目10と見直し3タイミング](/oshi-katsu-guide/record/2026/12/22/application-history-checklist.html)
+- [参戦記録を「振り返る」ことのメリットと次のチケット申込への活用法](/oshi-katsu-guide/record/2026/12/22/record-reuse.html)

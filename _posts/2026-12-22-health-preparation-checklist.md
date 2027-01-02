@@ -1,11 +1,9 @@
 ---
-title: "体調を崩さないための準備チェックリスト"
+title: 遠征ライブで体調を崩さないための5つのポイント
 description: "遠征や長時間の公演で体調を崩さないよう、前日から当日にかけて整えるためのチェックリスト。"
 category: live
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/ankerdirect/a1257.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 お目当ての公演本番に体調が付いていけるかどうかは、前日までの過ごし方で大きく変わります。基本的な準備を確認しておきましょう。
@@ -40,3 +38,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 - 体調に関する具体的な判断（服薬・受診の要否など）は、自分の体調と医療機関・薬剤師等の指示に従ってください
 - ここで紹介しているのは一般的な準備の例です。体調が優れない場合は、無理をせず公演の参加自体を見直すことも選択肢です
+
+## あわせて読みたい
+
+- [夏の暑い日の現場対策チェックリスト](/oshi-katsu-guide/live/2026/12/22/summer-venue-checklist.html)
+- [開演前の待ち時間の過ごし方チェックリスト](/oshi-katsu-guide/live/2026/12/22/waiting-time-checklist.html)
+- [ライブ当日の時間配分チェックリスト](/oshi-katsu-guide/live/2026/12/22/show-day-timing-checklist.html)

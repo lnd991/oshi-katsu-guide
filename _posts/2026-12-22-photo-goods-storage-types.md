@@ -35,3 +35,8 @@ L判写真や生写真を入れるホルダーです。持ち歩きを前提と�
 
 写真グッズは「増やす」ことと「守る」ことの両方が大切です。自分のコレクション量と使い方に合わせて、アイテムを使い分けてください。
 
+## あわせて読みたい
+
+- [推し活アプリ・専用カレンダーの選び方](/oshi-katsu-guide/record/2027/01/01/oshi-app-calendar-guide.html)
+- [グッズ収納アイテムのタイプ別の使い分け](/oshi-katsu-guide/goods/2026/12/23/goods-storage-types-compared.html)
+- [電子チケットと紙チケットの違い](/oshi-katsu-guide/ticket/2026/12/22/ticket-electronic-vs-paper.html)

@@ -40,3 +40,9 @@ affiliate_advertiser: "楽天市場"
 
 - カードの締め日により、実際の支払い月がずれることがあります。各カード会社の公式案内を確認してください
 - 毎月完璧に調整する必要はありません。数か月単位で見直す程度でも十分に効果があります
+
+## あわせて読みたい
+
+- [推し活の予算を組むチェックリスト](/oshi-katsu-guide/budget/2026/12/22/budget-planning-checklist.html)
+- [推し活費の家計メモのつけ方チェックリスト](/oshi-katsu-guide/budget/2026/12/22/household-memo-checklist.html)
+- [推し活と生活のバランス見直しチェックリスト](/oshi-katsu-guide/budget/2026/12/22/life-balance-checklist.html)

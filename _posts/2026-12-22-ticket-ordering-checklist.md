@@ -36,3 +36,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 転売サイトやSNSでの個人売買はトラブルと規約違反のもと
 
 出典: 各チケットサービス・主催者の公式案内（投稿時に確認日を記載します）。
+
+## あわせて読みたい
+
+- [先行・一般・抽選、チケット受付のしくみをやさしく解説](/oshi-katsu-guide/ticket/2026/12/23/ticket-reception-types-explained.html)
+- [年間の受付スケジュール管理チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/yearly-ticket-schedule-checklist.html)
+- [チケットのキャンセル・変更と公演中止・延期時の対応チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-cancellation-checklist.html)

@@ -40,3 +40,9 @@ affiliate_advertiser: "楽天市場"
 - 発券の方法・期限・必要書類は主催者・チケットサービスの公式案内 <span class="badge-official">公式確認</span> を参照する
 - 紙のチケットは再発行できない場合が多い。紛失・濡れ・破れに注意する
 - 店頭では並ぶ時間を考えて、余裕をもって発券しに行く
+
+## あわせて読みたい
+
+- [チケットのキャンセル・変更と公演中止・延期時の対応チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-cancellation-checklist.html)
+- [当選後の支払いと入場準備チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/payment-and-entry-checklist.html)
+- [チケット申込の前に確認することチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-ordering-checklist.html)

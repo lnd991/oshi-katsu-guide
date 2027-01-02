@@ -33,3 +33,9 @@ affiliate_advertiser: "楽天市場"
 ## チケット代と優先順位
 
 チケット代そのものも忘れずに。複数公演を狙うなら行きたい順番を決めると、費用も気持ちも整理されます。各項目を書き出して合計することが遠征計画の第一歩です。抽選結果の前に宿を取る場合は、キャンセル条件も確認しておきましょう。
+
+## あわせて読みたい
+
+- [遠征費の平均5.9万円、新幹線とホテルはパック？個別？](/oshi-katsu-guide/budget/2026/12/22/expedition-cost-average-pack-guide.html)
+- [高額グッズ・チケット購入前の「1週間ルール」と冷静判断の考え方](/oshi-katsu-guide/budget/2026/12/22/budget-one-week-rule.html)
+- [ファンクラブ会費の相場と継続を判断する考え方](/oshi-katsu-guide/budget/2026/12/22/fanclub-fee-guide.html)

@@ -42,3 +42,9 @@ affiliate_advertiser: "楽天市場"
 - 振り返りは「不足の洗い出し」ではなく、楽しかったことを中心にしてください
 - 出費の合計を見て落ち込む必要はありません。自分が納得しているかだけが大事です
 - 公式発表がまだの公演や予定は、確定情報のみを記録してください。詳細は各公式案内を確認してください
+
+## あわせて読みたい
+
+- [遠征記録と費用の記録チェックリスト](/oshi-katsu-guide/record/2026/12/22/trip-log-checklist.html)
+- [月1回の推し活ふりかえりチェックリスト](/oshi-katsu-guide/record/2026/12/22/monthly-review-checklist.html)
+- [推し納め・推し始めの過ごし方（年末年始のおうち推し活）](/oshi-katsu-guide/record/2027/01/01/oshi-osame-oshi-hajime-guide.html)

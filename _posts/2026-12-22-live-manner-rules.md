@@ -3,9 +3,7 @@ title: ライブ現場での「声出し・ペンライト・撮影」ルール�
 description: ライブ会場での声出し、ペンライト、撮影に関するルールとマナーを解説します。ルールの背景や変遷、周囲への配慮の考え方をまとめます。
 category: live
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/nextfreedom/raincoat.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 ライブ会場では、声出しやペンライト、撮影に関するルールが設けられています。アーティストやイベント、会場によって異なるため、事前に確認しておくことが大切です。ルールの背景と、周囲への配慮について解説します。
@@ -50,3 +48,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 公演ごとにルールが変わることもあるため、毎回最新の情報を確認する習慣をつけましょう。
 
 （2026-12-24 17:37:00）
+
+## あわせて読みたい
+
+- [遠征ライブの「荷物の最小化」と持ち物選びの考え方](/oshi-katsu-guide/live/2026/12/22/live-expedition-packing.html)
+- [グッズ販売列の「整理番号」と在庫状況についてのQ&A](/oshi-katsu-guide/live/2026/12/22/live-goods-line-qna.html)
+- [聖地巡礼の歩き方とマナー](/oshi-katsu-guide/live/2027/01/01/seichi-junrei-guide.html)

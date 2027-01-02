@@ -3,9 +3,7 @@ title: ライブ会場の「開演前・開演中・終演後」の過ごし方
 description: ライブ当日の時間帯ごとの動き方と注意点を解説します。開演前の待ち時間、開演中の過ごし方、終演後の帰り道まで、通しの流れでまとめます。
 category: live
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/ankerdirect/a1257.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 ライブ当日は、開演前から終演後まで、時間帯ごとにやるべきことや注意点が異なります。当日の流れを把握しておくと、慌てずに現場を楽しめます。
@@ -46,3 +44,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 開演前から終演後まで、各時間帯の流れを把握しておくと、当日も落ち着いて行動できます。
 
 （2026-12-24 17:37:00）
+
+## あわせて読みたい
+
+- [ぼっち参戦は珍しくない｜一人ライブを快適にする段取り7つと当日の時間配分](/oshi-katsu-guide/live/2027/01/01/solo-live-guide.html)
+- [はじめての現場、当日はこんな流れで進む](/oshi-katsu-guide/live/2026/12/23/first-venue-day-flow.html)
+- [ライブ現場での「声出し・ペンライト・撮影」ルールとマナー](/oshi-katsu-guide/live/2026/12/22/live-manner-rules.html)

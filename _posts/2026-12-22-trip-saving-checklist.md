@@ -3,9 +3,7 @@ title: "遠征費の節約アイデアを評価するチェックリスト"
 description: "遠征費の節約案が本当に効果があるか、無理がないかを見極める確認項目。"
 category: budget
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 遠征費は節約の余地が大きい反面、方法を間違えると現場の楽しさを損ないます。アイデアを「採用するか」で判断するチェックリストです。
@@ -39,3 +37,9 @@ affiliate_advertiser: "楽天市場"
 
 - 運賃や宿の料金は時期・設定で変動します。必ず各社・各宿の公式案内を確認してください
 - 体調と安全を削る節約は結局、出費や後悔につながります
+
+## あわせて読みたい
+
+- [交通手段と宿の比較手順チェックリスト](/oshi-katsu-guide/budget/2026/12/22/transport-hotel-compare-checklist.html)
+- [推し活費の家計メモのつけ方チェックリスト](/oshi-katsu-guide/budget/2026/12/22/household-memo-checklist.html)
+- [チケットの転売・詐欺に遭わないためのチェックリスト](/oshi-katsu-guide/budget/2026/12/22/ticket-resale-scam-checklist.html)

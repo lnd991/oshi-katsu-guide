@@ -1,5 +1,5 @@
 ---
-title: "連番・ペア席の段取りチェックリスト"
+title: 連番？ペア席？隣で観るための16のチェック項目
 description: "友人や家族と並んで観るための、申込時と当日の確認項目を整理します。"
 category: ticket
 date: 2026-12-22 00:00:00 +0900
@@ -40,3 +40,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 連番・同行者登録のルールは公演ごとに異なるため、公式案内 <span class="badge-official">公式確認</span> を参照する
 - 名義の貸し借りや、申込枠をまたぐ調整は規約違反にならないよう注意する
 - 譲渡は公式の譲渡サービスがあれば、それを使う
+
+## あわせて読みたい
+
+- [当選メールとフィッシングの見分けチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/winner-email-safety-checklist.html)
+- [チケット申込の前に確認することチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-ordering-checklist.html)
+- [店頭・コンビニ発券の受け取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-counter-pickup-checklist.html)

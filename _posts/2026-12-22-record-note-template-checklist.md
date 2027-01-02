@@ -44,3 +44,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - ライブ会場内の撮影や録音は禁止されていることが多いです。会場の公式案内や当日のルールを必ず守ってください
 - セットリストや映像の無断拡散は避けてください。公式発表がある場合はそれを参照してください
 - 記録の内容をSNSに載せる場合は、ほかの参加者の顔や個人情報が写らないように注意してください
+
+## あわせて読みたい
+
+- [参戦記録は当日の5分、月1回振り返るつけ方](/oshi-katsu-guide/record/2026/12/22/attendance-record-checklist.html)
+- [参戦履歴を一覧表にまとめるチェックリスト](/oshi-katsu-guide/record/2026/12/22/attendance-history-table-checklist.html)
+- [チケット申込の記録、残してる？締切と入金忘れを防ぐ記録項目10と見直し3タイミング](/oshi-katsu-guide/record/2026/12/22/application-history-checklist.html)

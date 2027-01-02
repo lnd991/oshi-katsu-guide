@@ -3,9 +3,7 @@ title: "開演前の待ち時間の過ごし方チェックリスト"
 description: "開場・開演までの待ち時間を、体力と気持ちを整える時間に変えるためのチェックリスト。"
 category: live
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%2590%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%2590%25E3%2583%2583%25E3%2583%2586%25E3%2583%25AA%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 開演までの待ち時間は、過ごし方で本番の満足度が変わります。体力を残しつつ気持ちを上げておきましょう。
@@ -45,3 +43,9 @@ affiliate_advertiser: "楽天市場"
 - SNSで得た「設営情報」「セトリ予想」の取り扱いは慎重に。公式案内を優先する
 
 出典: 各主催者の公式サイト（投稿時に確認日を記載します）。
+
+## あわせて読みたい
+
+- [ライブ当日の時間配分チェックリスト](/oshi-katsu-guide/live/2026/12/22/show-day-timing-checklist.html)
+- [遠征ライブで体調を崩さないための5つのポイント](/oshi-katsu-guide/live/2026/12/22/health-preparation-checklist.html)
+- [現場での人間関係とマナーの準備チェックリスト](/oshi-katsu-guide/live/2026/12/22/venue-etiquette-checklist.html)
