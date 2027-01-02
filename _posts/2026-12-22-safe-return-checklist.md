@@ -60,6 +60,6 @@ redirect_from:
 
 ## あわせて読みたい
 
-- [遠征ライブで体調を崩さないための5つのポイント](/oshi-katsu-guide/live/2026/12/21/health-preparation-checklist.html)
-- [会場ルールの確認方法チェックリスト](/oshi-katsu-guide/live/2026/12/21/venue-rules-checklist.html)
+- [遠征ライブで体調を崩さないための準備と当日の対策](/oshi-katsu-guide/live/2026/12/21/health-preparation-checklist.html)
+- [会場ルール、確認した？撮影・持ち込みの事前チェック](/oshi-katsu-guide/live/2026/12/21/venue-rules-checklist.html)
 - [特典会・お見送り会の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/21/benefit-event-checklist.html)

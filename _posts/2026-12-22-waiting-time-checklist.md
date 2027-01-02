@@ -46,6 +46,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [ライブ当日の時間配分チェックリスト](/oshi-katsu-guide/live/2026/12/21/show-day-timing-checklist.html)
-- [遠征ライブで体調を崩さないための5つのポイント](/oshi-katsu-guide/live/2026/12/21/health-preparation-checklist.html)
+- [ライブ当日、慌てる？開演から逆算する時間配分](/oshi-katsu-guide/live/2026/12/21/show-day-timing-checklist.html)
+- [遠征ライブで体調を崩さないための準備と当日の対策](/oshi-katsu-guide/live/2026/12/21/health-preparation-checklist.html)
 - [現場での人間関係とマナーの準備チェックリスト](/oshi-katsu-guide/live/2026/12/21/venue-etiquette-checklist.html)

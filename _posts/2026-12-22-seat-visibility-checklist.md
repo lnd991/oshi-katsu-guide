@@ -42,5 +42,5 @@ affiliate: false
 ## あわせて読みたい
 
 - [チケット申込前に確認！13項目で申し込みを失敗しない](/oshi-katsu-guide/ticket/2026/12/21/ticket-ordering-checklist.html)
-- [友人と一緒に申し込むときの段取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/group-ordering-checklist.html)
+- [友人と一緒にチケット申込、揉めない段取りの決め方](/oshi-katsu-guide/ticket/2026/12/21/group-ordering-checklist.html)
 - [当選メールとフィッシングの見分けチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/winner-email-safety-checklist.html)

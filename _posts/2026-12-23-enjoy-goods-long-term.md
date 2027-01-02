@@ -32,6 +32,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [ぬいぐるみ系グッズのお手入れチェックリスト](/oshi-katsu-guide/goods/2026/12/21/plush-care-checklist.html)
+- [ぬいぐるみの手入れ、何からする？日常ケアと保管](/oshi-katsu-guide/goods/2026/12/21/plush-care-checklist.html)
 - [グッズを「長持ちさせる」ための環境管理](/oshi-katsu-guide/goods/2026/12/21/goods-storage-environment.html)
 - [ガチャガチャの推し活グッズと無理のない予算の考え方](/oshi-katsu-guide/goods/2026/12/21/gacha-goods-budget-guide.html)

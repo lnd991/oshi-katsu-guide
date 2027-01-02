@@ -40,4 +40,4 @@ affiliate_advertiser: "楽天市場"
 
 - [月1回の推し活ふりかえりチェックリスト](/oshi-katsu-guide/record/2026/12/21/monthly-review-checklist.html)
 - [1年の推し活を振り返る年末記録チェックリスト](/oshi-katsu-guide/record/2026/12/21/year-end-review-checklist.html)
-- [参戦写真とデータの整理チェックリスト](/oshi-katsu-guide/record/2026/12/21/photo-organizing-checklist.html)
+- [参戦写真、たまってない？現場ごとに整理する手順](/oshi-katsu-guide/record/2026/12/21/photo-organizing-checklist.html)

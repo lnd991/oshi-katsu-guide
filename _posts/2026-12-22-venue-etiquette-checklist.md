@@ -46,4 +46,4 @@ affiliate: false
 
 - [配信視聴の準備チェックリスト](/oshi-katsu-guide/live/2026/12/21/streaming-viewing-checklist.html)
 - [開演前の待ち時間の過ごし方チェックリスト](/oshi-katsu-guide/live/2026/12/21/waiting-time-checklist.html)
-- [初めての会場でのアクセス確認チェックリスト](/oshi-katsu-guide/live/2026/12/21/venue-access-checklist.html)
+- [初めての会場、アクセス確認は済んだ？当日の移動計画](/oshi-katsu-guide/live/2026/12/21/venue-access-checklist.html)
