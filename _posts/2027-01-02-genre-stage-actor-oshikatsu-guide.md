@@ -44,6 +44,19 @@ affiliate_cta: "後方の席でも表情が見える、コンパクトなオペ�
 - 当選が重なり、チケット代と遠征費が予算を超える
 - 劇場のアクセスを確認せず、開演に遅れる
 
+## まず追ってみる入口：スターと伸び盛り
+
+順位付けではなく、公式情報とチケット申込の流れを掴みやすい入口の例です。
+
+- **宝塚歌劇**：花組・月組・雪組・星組・宙組の5組体制で、公式YouTubeチャンネル「宝塚歌劇 公式チャンネル Takarazuka Revue Company」があります（出典: [PR TIMES](https://prtimes.jp/main/html/rd/p/000000143.000097141.html)）。組ごとにトップスターがいるので、「どの組を観るか」から入ると申込の段取りが決めやすくなります。
+- **劇団四季『ライオンキング』**：公式サイトで作品紹介と動画が公開されているロングラン公演です（出典: [劇団四季公式サイト](https://www.shiki.jp/applause/lionking/)）。日程の選択肢が多い公演は、遠征費と合わせて計画しやすい入口です。
+- **ミュージカル『刀剣乱舞』（2.5次元の例）**：ゲーム原案のミュージカルシリーズで、新作公演の公式情報が公開されています（出典: [公式サイト](https://musical-toukenranbu.jp/pages/spring2027)）。出演者先行など申込経路が多いので、申込記録を残す習慣が特に効きます。
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;margin:1em 0;"><iframe src="https://www.youtube.com/embed/Ha7TCwIDzxM" title="劇団四季『ライオンキング』より「サークル・オブ・ライフ」（shikichannel）" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p style="font-size:0.85em;">公式動画：劇団四季『ライオンキング』より「サークル・オブ・ライフ」（shikichannel）（YouTube公式チャンネルより埋め込み）</p>
+
+観劇が決まったら、オペラグラスと遠征の段取りを先に確認しておくと、当日の満足度が上がります。
+
 ## まとめ
 
 情報の入り口、申込記録、予算の上限。この3つを整えると、舞台・俳優系の推し活は安定します。席が後方でも、オペラグラスがあれば楽しみ方は広がります。

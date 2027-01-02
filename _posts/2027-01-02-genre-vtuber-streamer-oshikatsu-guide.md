@@ -43,6 +43,22 @@ affiliate_cta: "配信の声を聞き取りやすくする、低遅延のワイ�
 - メンバーシップの更新日を把握せず、使っていない月額が残る
 - グッズの発売情報を追いきれず、後から高値で探すことになる
 
+## まず追ってみる入口：スターと伸び盛り
+
+順位付けではなく、公式チャンネルで追いやすい入口の例です。
+
+- **星街すいせいさん**：ホロライブ所属のバーチャルアイドル。公式チャンネル「Suisei Channel」でオリジナル楽曲のMVが公開されています。歌枠やライブ配信を追う場合は、イヤホンと通信環境を先に整えると快適です。
+- **葛葉さん**：にじさんじ所属のバーチャルライバー。楽曲「王道」のMVが公開されたと報じられています（出典: [音楽ナタリー](https://natalie.mu/music/news/684318)）。ゲーム配信と音楽活動の両方があるため、配信スケジュールとグッズ購入の予算を分けて管理するのがおすすめです。
+- **伸び盛りを探すコツ**：所属グループの公式チャンネルや新人デビュー告知を入口にすると、配信開始直後から追えます。推しが決まる前は、スパチャやメンバーシップの上限だけ先に決めておきましょう。
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;margin:1em 0;"><iframe src="https://www.youtube.com/embed/8ZP5eqm4JqM" title="ビビデバ / 星街すいせい(official)" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p style="font-size:0.85em;">公式動画：ビビデバ / 星街すいせい(official)（YouTube公式チャンネルより埋め込み）</p>
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;margin:1em 0;"><iframe src="https://www.youtube.com/embed/X8njjHdF1go" title="【MV】王道/葛葉" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p style="font-size:0.85em;">公式動画：【MV】王道/葛葉（YouTube公式チャンネルより埋め込み）</p>
+
+配信を追う時間が増えるほど、視聴環境と応援予算の上限決めが効いてきます。上の「最初に決める5つ」から整えてください。
+
 ## まとめ
 
 追う範囲、視聴環境、応援予算の上限。この3つを決めると、VTuber・配信者系の推し活は生活に無理なく組み込めます。記録を軽く残すと、予算の見直しも楽になります。

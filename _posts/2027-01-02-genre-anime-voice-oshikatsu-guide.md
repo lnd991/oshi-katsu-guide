@@ -44,6 +44,18 @@ affiliate_cta: "トレカやブロマイドを傷つけずにしまう、ファ�
 - 収納を後回しにして、紙ものに傷や折れが入る
 - イベント申込の締切と入金期限を忘れる
 
+## まず追ってみる入口：スターと伸び盛り
+
+順位付けではなく、作品と声優の両方を追いやすい入口の例です。
+
+- **花江夏樹さん・鬼頭明里さん**：TVアニメ『鬼滅の刃』で竈門炭治郎役・竈門禰豆子役を演じています（出典: [コミックナタリー](https://natalie.mu/comic/news/313361)）。作品の公式PVでキャラクターボイスを確認してから、イベントや舞台挨拶の申込に進む流れが作りやすいジャンルです。
+- **羊宮妃那さん（伸び盛りの例）**：『僕の心のヤバイやつ』山田杏奈役、『BanG Dream! It's MyGO!!!!!』高松燈役などを演じ、第18回声優アワードで新人声優賞を受賞したと紹介されています（出典: [アニメイトタイムズ](https://www.animatetimes.com/tag/details.php?id=12062)）。リアルバンド形式の作品は、ライブ申込とグッズ収納の両方が必要になる点もこのジャンルらしいところです。
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;margin:1em 0;"><iframe src="https://www.youtube.com/embed/dqNj1XnS9r8" title="『劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来』第3弾キービジュアル解禁PV（アニプレックス チャンネル）" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p style="font-size:0.85em;">公式動画：『劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来』第3弾キービジュアル解禁PV（アニプレックス チャンネル）（YouTube公式チャンネルより埋め込み）</p>
+
+作品から入ったら、トレカやアクスタの収納を先に決めておくと、イベント物販で買いすぎても帰宅後に困りません。
+
 ## まとめ
 
 置き場所の上限、種類ごとの収納の型、ランダムの上限。この3つを先に決めると、二次元・声優系の推し活は長く楽しめます。イベントは申込記録を残す習慣とセットで。

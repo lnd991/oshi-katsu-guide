@@ -44,6 +44,22 @@ affiliate_cta: "うちわを折らずに持ち運ぶ、ライブ用うちわケ�
 
 申込と入金の記録を残す習慣が、このジャンルでは一番効きます。
 
+## まず追ってみる入口：スターと伸び盛り
+
+順位付けではなく、公式情報を追いやすい入口の例です。
+
+- **Snow Man**：9人組。デビューシングル「D.D.」（2020年1月22日発売）のMVは2023年10月に1億回再生を達成したと報じられています（出典: [音楽ナタリー](https://natalie.mu/music/column/545754)）。公式YouTubeでMVとバラエティ動画の両方を追えるので、現場に行く前の「担当カラー・ペンライト文化」の予習にも向きます。
+- **乃木坂46**：公式YouTubeはMV中心の「乃木坂46 OFFICIAL YouTube CHANNEL」と、冠番組などを配信する「乃木坂配信中」の2つに分かれています。曲から入るか、メンバーの人となりから入るかで入口を選べます。
+- **FRUITS ZIPPER（伸び盛りの例）**：2022年4月10日デビューの7人組。「わたしの一番かわいいところ」がSNSで広がったと紹介されています（出典: [ABEMA TIMES](https://times.abema.tv/articles/-/10159948)）。SNS発で広がるグループは、公式SNSを主情報源にするとチケット先行の締切を逃しにくくなります。
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;margin:1em 0;"><iframe src="https://www.youtube.com/embed/rSD7jb4Xjq8" title="Snow Man「D.D.」MV (YouTube ver.)" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p style="font-size:0.85em;">公式動画：Snow Man「D.D.」MV (YouTube ver.)（YouTube公式チャンネルより埋め込み）</p>
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;margin:1em 0;"><iframe src="https://www.youtube.com/embed/r4SdiT7mm7Y" title="乃木坂46『インフルエンサー』" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p style="font-size:0.85em;">公式動画：乃木坂46『インフルエンサー』（YouTube公式チャンネルより埋め込み）</p>
+
+推しが決まったら、上の「現場デビュー前にそろえる7つ」に戻って、うちわケースやモバイルバッテリーなど必要なものだけを先にそろえるのが無駄のない順番です。
+
 ## まとめ
 
 公式の入り口、チケットの段取り、月の予算。この3つを決めてから現場デビューすると、推し活は長く続きます。グッズは現場を経験してから、必要なものだけ足していけば十分です。

@@ -44,6 +44,19 @@ affiliate_cta: "長時間の観戦で腰が楽になる、折りたたみクッ�
 
 観戦記録を残すと、来シーズンの予算と日程計画が楽になります。
 
+## まず追ってみる入口：スターと伸び盛り
+
+順位付けではなく、公式映像で追いやすい入口の例です。
+
+- **大谷翔平選手**：MLBの公式YouTubeやMLB Japan公式チャンネルで、日本人選手のハイライトが配信されています。現地観戦が難しい選手ほど、公式ハイライトとグッズ収集の組み合わせで推し活の形を作れます。
+- **横浜DeNAベイスターズ**：SMBC日本シリーズ2024で26年ぶり3度目の日本一になったとNPBが伝えています（出典: [NPB.JP](https://npb.jp/mailmaga/20241107.html)）。球団を推す形は、ホーム球場の観戦デビューと遠征の両方を計画しやすいのが特徴です。
+- **伸び盛りを探すコツ**：プロ野球のドラフト会議や若手選手の特集はNPB公式チャンネルで公開されています。入団直後から追うと、ユニフォームや応援グッズをそろえるタイミングも計画しやすくなります。
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;margin:1em 0;"><iframe src="https://www.youtube.com/embed/n4UPpTEv8nw" title="第6戦ゲームハイライト -SMBC日本シリーズ2024-（日本野球機構(NPB)公式チャンネル）" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p style="font-size:0.85em;">公式動画：第6戦ゲームハイライト -SMBC日本シリーズ2024-（日本野球機構(NPB)公式チャンネル）（YouTube公式チャンネルより埋め込み）</p>
+
+観戦デビュー前に、折りたたみクッションなど座席まわりの持ち物をそろえておくと、長時間の試合でも疲れにくくなります。
+
 ## まとめ
 
 チケットの取り方、座席の選び方、シーズンの予算。この3つを決めて観戦デビューすると、スポーツ系の推し活は長く続きます。まずは1試合、全体が見える席から始めるのがおすすめです。
