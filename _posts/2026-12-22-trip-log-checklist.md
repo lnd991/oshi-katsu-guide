@@ -4,8 +4,9 @@ description: "遠征の移動・宿泊・費用を記録して、次回の計画
 category: record
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2589%258B%25E5%25B8%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%258E%25A8%25E3%2581%2597%25E6%25B4%25BB%2520%25E6%2589%258B%25E5%25B8%25B3%2520%25E9%2581%25A0%25E5%25BE%2581%25E8%25A8%2598%25E9%258C%25B2%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+affiliate_cta: "遠征の行程と費用を一緒に残す、記録用手帳・ノートを探す →"
 ---
 
 遠征は楽しい反面、費用と疲れがたまりやすいもの。記録を残すと次回の計画がぐっと楽になります。

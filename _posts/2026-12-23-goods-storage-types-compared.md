@@ -4,8 +4,9 @@ description: "棚・ボックス・ケース・ファイルの4タイプを、�
 category: goods
 date: 2026-12-23 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25BC%25B6%25E3%2583%2590%25E3%2583%2583%25E3%2582%25B8%2520%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B3%25E3%2583%25AC%25E3%2582%25AF%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2520%25E6%258E%25A8%25E3%2581%2597%25E6%25B4%25BB%2520%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+affiliate_cta: "飾る・しまうを使い分ける、推し活グッズ用コレクションケースを探す →"
 ---
 
 グッズが増えてくると、「どこにしまうか」が悩みになります。収納アイテムは大きく分けると棚・ボックス・ケース・ファイルの4タイプ。それぞれ得意なことが違うので、見た目からではなく用途から逆算して選ぶのがおすすめです。

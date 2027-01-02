@@ -4,8 +4,9 @@ description: 推し活アプリと専用カレンダーの選び方を解説。�
 category: record
 date: 2027-01-01 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%258E%25A8%25E3%2581%2597%25E6%25B4%25BB%2520%25E3%82%25AB%25E3%2583%25AC%25E3%2583%25B3%25E3%2583%2580%25E3%2583%25BC%2520%25E6%2589%258B%25E5%25B8%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%258E%25A8%25E3%2581%2597%25E6%25B4%25BB%2520%25E3%2582%25B9%25E3%2582%25B1%25E3%2582%25B8%25E3%2583%25A5%25E3%2583%25BC%25E3%2583%25AB%25E5%25B8%25B3%2520%25E6%2589%258B%25E5%25B8%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+affiliate_cta: "申込締切と公演日を一目で追える、推し活スケジュール帳を探す →"
 ---
 
 推し活を整理するためにアプリやカレンダーを使いたいけれど、「何を管理したいか」によって合う道具は変わります。用途別に選び方の軸を整理します。

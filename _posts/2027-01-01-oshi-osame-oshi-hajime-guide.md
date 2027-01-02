@@ -4,8 +4,9 @@ description: 推し納め・推し始めの意味と年末年始の楽しみ方�
 category: record
 date: 2027-01-01 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%258E%25A8%25E3%2581%2597%25E6%25B4%25BB%2520%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%258E%25A8%25E3%2581%2597%25E6%25B4%25BB%2520%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2520%25E6%2589%258B%25E5%25B8%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+affiliate_cta: "年末年始の推し活を書き残す、推し活ノート・手帳を探す →"
 ---
 
 年末年始は「推し納め」と「推し始め」で1年の区切りをつけ、次の一歩を楽しむのにぴったりの時期です。ライブ会場へ行くのが難しい時期でも、テレビや配信で推しを見る「おうち推し活」で無理なく過ごせます。

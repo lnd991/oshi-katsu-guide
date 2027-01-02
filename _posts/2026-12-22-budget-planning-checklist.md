@@ -6,6 +6,7 @@ date: 2026-12-22 00:00:00 +0900
 affiliate: true
 affiliate_link: "https://store.shopping.yahoo.co.jp/htdd/cp014.html?sc_e=af_ys_aflink"
 affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_cta: "月ごとの予算を書き出して決める、家計簿（Yahoo!ショッピング）を見る →"
 ---
 
 推し活を続けるには、楽しさと同じくらいお金の段取りが大事です。月ごとの予算を先に決めるのが基本です。

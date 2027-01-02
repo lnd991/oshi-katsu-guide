@@ -3,7 +3,10 @@ title: "配信視聴の準備チェックリスト"
 description: "ライブ配信を見逃さず快適に視聴するため、視聴環境と当日の流れを事前に整えるチェックリスト。"
 category: live
 date: 2026-12-22 00:00:00 +0900
-affiliate: false
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2583%259E%25E3%2583%259B%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2520%25E5%258D%2593%25E4%25B8%258A%2520%25E9%2585%258D%25E4%25BF%25A1%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
+affiliate_cta: "配信視聴で手が疲れない、角度調整できる卓上スマホスタンドを探す →"
 ---
 
 配信は視聴環境さえ整えておけば、自宅にいながら現場に近い体験ができます。配信開始前の準備を確認しましょう。

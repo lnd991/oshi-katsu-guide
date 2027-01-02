@@ -6,6 +6,7 @@ date: 2026-12-22 00:00:00 +0900
 affiliate: true
 affiliate_link: "https://store.shopping.yahoo.co.jp/nolty/6310.html?sc_e=af_ys_aflink"
 affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_cta: "公演日と申込締切を一目で追える、手帳（Yahoo!ショッピング）を見る →"
 ---
 
 推し活の予定は「申込」「当落」「参戦」「発売日」と種類が多く、頭だけでは管理しきれません。1つのカレンダーにまとめましょう。

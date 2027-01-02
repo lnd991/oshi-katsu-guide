@@ -3,7 +3,10 @@ title: "タペストリー、飾る？しまう？折りじわを守る保管の
 description: "大きくて収納に困るタペストリーとポスターを、折りじわや色あせから守る保管チェックリスト。"
 category: goods
 date: 2026-12-22 00:00:00 +0900
-affiliate: false
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259D%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25BC%2520%25E4%25BF%259D%25E7%25AE%25A1%25E7%25AD%2592%2520%25E3%2582%25BF%25E3%2583%259A%25E3%2582%25B9%25E3%2583%2588%25E3%2583%25AA%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
+affiliate_cta: "折りじわをつけずに巻いてしまえる、タペストリー・ポスター用保管筒を探す →"
 ---
 
 タペストリーとポスターは大きいぶん、折りじわと色あせが出やすいグッズです。置き場所の工夫で長持ちさせられます。

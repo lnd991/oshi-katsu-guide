@@ -4,8 +4,9 @@ description: "お気に入りのグッズを傷つけずに持ち歩くための
 category: goods
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/zebrand-shop/2b9onfd4sl.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%258E%25A8%25E3%2581%2597%25E6%25B4%25BB%2520%25E3%2583%259D%25E3%2583%25BC%25E3%2583%2581%2520%25E3%2582%25AF%25E3%2583%25AA%25E3%2582%25A2%2520%25E7%25AA%2593%25E4%25BB%2598%25E3%2581%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
+affiliate_cta: "中身が見えて出し入れしやすい、窓付きクリア推し活ポーチを探す →"
 ---
 
 推しのグッズを毎日持ち歩くなら、ポーチの中身としまい方を先に決めておくと安心です。カバンの中での擦れや紛失を防げます。

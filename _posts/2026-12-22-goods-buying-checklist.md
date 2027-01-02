@@ -6,7 +6,7 @@ date: 2026-12-22 00:00:00 +0900
 affiliate: true
 affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIWSN+84BVKQ+4RNG+BWVTE"
 affiliate_advertiser: "サプライズボックス"
-affiliate_cta: "推しグッズ定期便【サプライズボックス】を見る →"
+affiliate_cta: "定期便は置き場所と月予算を確認してから、推しグッズ定期便【サプライズボックス】を見る →"
 ---
 
 グッズは現場の熱気で衝動買いしやすいものです。並ぶ前に確認項目を決めておくと、後悔が減ります。

@@ -6,6 +6,7 @@ date: 2026-12-22 00:00:00 +0900
 affiliate: true
 affiliate_link: "https://store.shopping.yahoo.co.jp/htdd/cp014.html?sc_e=af_ys_aflink"
 affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_cta: "推し活費のメモを続ける、家計簿（Yahoo!ショッピング）を見る →"
 ---
 
 家計メモは詳しければいいものではありません。続けやすい形に落とし込むことが大切です。

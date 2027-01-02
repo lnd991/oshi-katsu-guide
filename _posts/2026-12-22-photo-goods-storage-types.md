@@ -4,8 +4,9 @@ description: チェキ・トレカ・生写真の整理に使うチェキ帳、�
 category: record
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/nolty/6310.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2581%25E3%2582%25A7%25E3%2582%25AD%25E5%25B8%25B3%2520%25E3%2583%2588%25E3%2583%25AC%25E3%2582%25AB%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2520%25E3%2583%25AA%25E3%2583%2595%25E3%2582%25A3%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
+affiliate_cta: "サイズ違いで買い直さない、チェキ帳・トレカファイルとリフィルを探す →"
 ---
 
 チェキやトレカ、生写真が増えてくると、保管方法に悩みます。代表的なアイテムであるチェキ帳、トレカファイル、フォトホルダーは似ていますが、向いている用途が違います。使い分けの考え方をまとめます。

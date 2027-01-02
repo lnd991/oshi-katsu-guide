@@ -4,8 +4,9 @@ description: グッズを飾る収納としまう収納の使い分け、部屋�
 category: goods
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/zebrand-shop/2b9onfd4sl.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B3%25E3%2583%25AC%25E3%2582%25AF%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2520%25E9%2580%258F%25E6%2598%258E%2520%25E5%258F%258E%25E7%25B4%258D%25E3%2583%259C%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
+affiliate_cta: "見せて飾るか隠してしまうか、透明コレクションケース・収納ボックスを探す →"
 ---
 
 推し活グッズは、飾って楽しむものとしまって保管するものに分けることで、部屋を散らかさずにコレクションを楽しめます。飾る収納としまう収納の使い分けと、インテリアへの馴染ませ方を解説します。

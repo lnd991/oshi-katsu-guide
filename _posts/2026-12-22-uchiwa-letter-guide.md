@@ -4,8 +4,9 @@ description: 推し活うちわの文字の作り方を、材料・文字サイ�
 category: live
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2581%2586%25E3%2581%25A1%25E3%2582%258F%2520%25E6%2596%2587%25E5%25AD%2597&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2581%2586%25E3%2581%25A1%25E3%2582%258F%25E6%2596%2587%25E5%25AD%2597%2520%25E3%2582%25B7%25E3%2583%25BC%25E3%2583%25AB%2520%25E7%25B4%25A0%25E6%259D%2590%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+affiliate_cta: "遠くから読める文字を作る、うちわ文字用シール・素材を探す →"
 ---
 
 ライブでよく見かける「うちわ文字」は、推しに名前を覚えてもらうための定番アイテムです。作り方自体は難しくありませんが、現場で使えるかどうかはルールと見やすさで決まります。初心者向けに、作り方の基本と現場の注意点をまとめます。

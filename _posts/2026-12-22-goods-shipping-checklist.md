@@ -4,8 +4,9 @@ description: "グッズを同人誌即売会の搬入や友達への譲渡など
 category: goods
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/vastmart/131405.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25A2%25B1%25E5%258C%2585%25E6%259D%2590%2520%25E7%25B7%25A9%25E8%25A1%259D%25E6%259D%2590%2520%25E3%2582%25B0%25E3%2583%2583%25E3%2582%25BA%2520%25E7%2599%25BA%25E9%2580%2581%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
+affiliate_cta: "郵送中の折れ・擦れを防ぐ、グッズ発送用の緩衝材・梱包材を探す →"
 ---
 
 グッズを郵送するとき、梱包の丁寧さが届き具合を左右します。緩衝材と材質ごとの工夫で破損をかなり防げます。

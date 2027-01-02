@@ -4,8 +4,9 @@ description: 遠征先でのライブに必要な持ち物を、最小限に抑�
 category: live
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/nextfreedom/raincoat.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%259C%25A7%25E7%25B8%25AE%25E3%2583%2590%25E3%2583%2583%25E3%2582%25B0%2520%25E6%2597%2585%25E8%25A1%258C%2520%25E3%2583%2588%25E3%2583%25A9%25E3%2583%2599%25E3%2583%25AB%25E3%2583%259D%25E3%2583%25BC%25E3%2583%2581%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
+affiliate_cta: "遠征の荷物を減らす、衣類用圧縮バッグとトラベルポーチを探す →"
 ---
 
 遠征ライブは、宿泊や移動を伴うため、地元のライブよりも荷物が増えがちです。しかし、荷物が多いと移動中の負担が大きくなり、現場での動きも制限されます。荷物を最小化し、必要なものだけを持っていくための考え方をまとめます。

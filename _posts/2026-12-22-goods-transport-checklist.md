@@ -4,8 +4,9 @@ description: "ライブやイベントで買ったグッズを、破損や紛失
 category: goods
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25BC%25B6%25E3%2583%2590%25E3%2583%2583%25E3%2582%25B8%2520%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A1%25AC%25E8%25B3%25AA%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2520%25E3%2582%25AF%25E3%2583%25AA%25E3%2582%25A2%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2520%25E6%258C%2581%25E3%2581%25A1%25E5%25B8%25B0%25E3%2582%258A%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+affiliate_cta: "帰り道の折れ・反りを防ぐ、硬質ケースとクリアファイルを探す →"
 ---
 
 現場で買ったグッズは、帰り道の移動や人混みで傷みやすいものです。帰る前のひと手間で状態が変わります。

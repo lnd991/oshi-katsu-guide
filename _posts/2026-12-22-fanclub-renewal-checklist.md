@@ -4,8 +4,9 @@ description: "ファンクラブの更新月を忘れずに管理し、会費の
 category: budget
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/rimina/r-034.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2582%25B1%25E3%2582%25B8%25E3%2583%25A5%25E3%2583%25BC%25E3%2583%25AB%25E5%25B8%25B3%2520%25E6%2589%258B%25E5%25B8%25B3%2520%25E6%259B%25B4%25E6%2596%25B0%25E7%25AE%25A1%25E7%2590%2586%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
+affiliate_cta: "更新月と会費の支払いを忘れない、月間スケジュール帳を探す →"
 ---
 
 ファンクラブの更新時期が重なると出費がかさみます。更新月を先に把握しておくと、予算が組みやすくなります。

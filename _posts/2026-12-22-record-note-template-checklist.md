@@ -6,6 +6,7 @@ date: 2026-12-22 00:00:00 +0900
 affiliate: true
 affiliate_link: "https://store.shopping.yahoo.co.jp/nolty/6310.html?sc_e=af_ys_aflink"
 affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_cta: "参戦記録のテンプレートを書く、手帳（Yahoo!ショッピング）を見る →"
 ---
 
 参戦の思い出は、記録しておくと数年後に読み返してたのしめます。まずは自分に合ったテンプレート（記入の型）を作りましょう。

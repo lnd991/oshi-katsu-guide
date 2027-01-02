@@ -4,8 +4,9 @@ description: "参戦記録を残すと何が変わるのか、記録する意味
 category: record
 date: 2026-12-23 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2589%258B%25E5%25B8%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258F%2582%25E6%2588%25A6%25E8%25A8%2598%25E9%258C%25B2%2520%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2520%25E6%2589%258B%25E5%25B8%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+affiliate_cta: "当日の5分で書ける、参戦記録用ノート・手帳を探す →"
 ---
 
 ライブの翌日、余韻に浸りながら「何か残しておきたい」と思ったことはありませんか。参戦記録は単なる日記ではなく、後から読み返したときにその日の自分に戻れる、小さなタイムカプセルのようなものです。

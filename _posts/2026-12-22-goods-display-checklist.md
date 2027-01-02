@@ -4,8 +4,9 @@ description: "推しグッズをきれいに長持ちさせて飾るために、
 category: goods
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/lool-shop/6qn-badge-tape.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B3%25E3%2583%25AC%25E3%2582%25AF%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E6%25A3%259A%2520%25E3%2582%25A2%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25AB%2520%25E3%2583%2587%25E3%2582%25A3%25E3%2582%25B9%25E3%2583%2597%25E3%2583%25AC%25E3%2582%25A4%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
+affiliate_cta: "倒れ・落下を防いで飾れる、アクリル製コレクション棚を探す →"
 ---
 
 グッズは「どこに・どう飾るか」で見栄えも劣化も変わります。買い足す前に、まず飾る場所を整えましょう。

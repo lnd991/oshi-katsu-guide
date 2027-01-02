@@ -4,8 +4,9 @@ description: "推し活で使う支払い方法を整理し、締め日と残高
 category: budget
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2520%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%2520%25E6%2594%25AF%25E6%2589%2595%25E3%2581%2584%25E7%25AE%25A1%25E7%2590%2586%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+affiliate_cta: "支払い方法ごとの支出を追える、家計簿ノートを探す →"
 ---
 
 推し活の支払いは現金・カード・電子マネーと分散しがちです。整理しておくと、後から来る請求に慌てません。

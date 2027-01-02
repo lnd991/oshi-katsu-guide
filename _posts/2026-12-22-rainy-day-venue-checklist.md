@@ -3,7 +3,10 @@ title: 雨の日のライブ、びしょ濡れになる？チェック項目16�
 description: "雨の日のライブ・イベントで、荷物と自分を守りながら快適に過ごすためのチェックリスト。"
 category: live
 date: 2026-12-22 00:00:00 +0900
-affiliate: false
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%2598%25B2%25E6%25B0%25B4%25E3%2583%259D%25E3%2583%25BC%25E3%2583%2581%2520%25E3%2582%25B9%25E3%2583%259E%25E3%2583%259B%2520%25E9%2598%25B2%25E6%25B0%25B4%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
+affiliate_cta: "雨の日の整列でグッズとスマホを濡らさない、防水ポーチ・ケースを探す →"
 ---
 
 雨の日は移動も整列も時間がかかり、いつもより余裕が必要です。前日と当日朝に分けて準備しておくと安心です。

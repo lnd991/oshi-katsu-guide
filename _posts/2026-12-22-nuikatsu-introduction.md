@@ -4,8 +4,9 @@ description: 推しのぬいぐるみと一緒に過ごす「ぬい活」の楽�
 category: goods
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2581%25AC%25E3%2581%2584%25E6%25B4%25BB&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2581%25AC%25E3%2581%2584%25E3%2581%2590%25E3%2582%258B%25E3%2581%25BF%2520%25E3%2583%259D%25E3%2583%25BC%25E3%2583%2581%2520%25E7%2597%259B%25E3%2583%2590%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+affiliate_cta: "外出先で汚れ・紛失を防ぐ、ぬいぐるみ用クリアポーチを探す →"
 ---
 
 「ぬい活」は、推しのぬいぐるみを日常や遠征に連れて行く楽しみ方で、2026年の調査では推しのいる人の約5人に1人が楽しんでいると紹介されています（VALUES「推し活調査2026」）。始めてみたい人に向けて、基本の考え方をまとめます。

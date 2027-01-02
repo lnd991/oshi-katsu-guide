@@ -3,7 +3,10 @@ title: "座席が見えるか事前確認するチェックリスト"
 description: "申し込み前に座席の見え方を調べ、後悔しない席選びをするためのチェックリスト。"
 category: ticket
 date: 2026-12-22 00:00:00 +0900
-affiliate: false
+affiliate: true
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258F%258C%25E7%259C%25BC%25E9%258F%25A1%2520%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2596%2520%25E8%25BB%25BD%25E9%2587%258F%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
+affiliate_cta: "スタンド後方でも表情を見逃さない、ライブ用の軽量双眼鏡を探す →"
 ---
 
 同じ会場でも、席の場所で見え方は大きく変わります。申し込みの前に会場の情報を調べておくと、席種選びの後悔を減らせます。

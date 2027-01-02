@@ -4,8 +4,9 @@ description: ペンライトの選び方を解説。公式と汎用、充電式�
 category: live
 date: 2027-01-01 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%259A%25E3%2583%25B3%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2588%2520%25E3%2582%25AB%25E3%2583%25A9%25E3%2583%25BC%25E3%2583%2581%25E3%2582%25A7%25E3%2583%25B3%25E3%2582%25B8%2520%25E5%2585%2585%25E9%259B%25BB%25E5%25BC%258F%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+affiliate_cta: "公式ルールを確認したうえで、推し色に近い充電式ペンライトを探す →"
 ---
 
 ペンライトはライブ現場で欠かせないアイテムの一つですが、「どれを選べばいいか」が分かりにくいこともあります。公式ペンライトと汎用ペンライトの違い、選び方の軸を整理します。

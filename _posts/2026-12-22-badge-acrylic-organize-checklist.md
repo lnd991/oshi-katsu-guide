@@ -4,9 +4,9 @@ description: "増えがちな缶バッジとアクリルを、探しやすく傷
 category: goods
 date: 2026-12-22 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://px.a8.net/svt/ejp?a8mat=4BIWSN+8CNY1M+2ZQM+TRVYQ"
-affiliate_advertiser: "Cherish Palette"
-affiliate_cta: "推し色カスタムグッズ【Cherish Palette】を見る →"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25BC%25B6%25E3%2583%2590%25E3%2583%2583%25E3%2582%25B8%2520%25E5%258F%258E%25E7%25B4%258D%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%2520%25E3%2583%25AA%25E3%2583%2595%25E3%2582%25A3%25E3%2583%25AB%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_advertiser: "楽天市場"
+affiliate_cta: "重ね置きの擦れ傷を防ぐ、1個ずつ入れられる缶バッジ収納ファイルを探す →"
 ---
 
 缶バッジとアクリルグッズは、1個ずつは小さいのに、気づくと数が増えて「どこに何があるかわからない」状態になりがちです。探す時間が増えるだけでなく、重ねて置くことで表面が擦れて傷がつく原因にもなります。整理の目的は、見た目をきれいにすることよりも、探しやすさと傷の防止です。この記事では、3分類の分け方、収納4タイプの使い分け、並べ替えの手順をまとめます。

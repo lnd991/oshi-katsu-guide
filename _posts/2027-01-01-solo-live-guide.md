@@ -4,8 +4,9 @@ description: 一人でのライブ参戦を楽しむためのガイド。席の�
 category: live
 date: 2027-01-01 00:00:00 +0900
 affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%2590%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%2590%25E3%2583%2583%25E3%2583%2586%25E3%2583%25AA%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
+affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%2590%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%2590%25E3%2583%2583%25E3%2583%2586%25E3%2583%25AA%25E3%2583%25BC%2520%25E8%25BB%25BD%25E9%2587%258F%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
 affiliate_advertiser: "楽天市場"
+affiliate_cta: "一人参戦の帰り道までスマホを切らさない、軽量モバイルバッテリーを探す →"
 ---
 
 ライブに一人で参戦することは、決して珍しいことではありません。参加者の半数前後が一人参戦という紹介もあり、一人で没頭する楽しみ方を説くガイドが多く見られます（出典: [oshichan 一人参戦コラム](https://oshichan.com/column/live_hitori/)、[oshifuturelab 一人推し活](https://oshifuturelab.com/articles/hitori-oshikatsu/)）。
