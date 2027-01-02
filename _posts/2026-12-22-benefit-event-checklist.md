@@ -41,6 +41,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [配信視聴の準備チェックリスト](/oshi-katsu-guide/live/2026/12/22/streaming-viewing-checklist.html)
-- [現場での人間関係とマナーの準備チェックリスト](/oshi-katsu-guide/live/2026/12/22/venue-etiquette-checklist.html)
-- [遠征の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/22/trip-planning-checklist.html)
+- [配信視聴の準備チェックリスト](/oshi-katsu-guide/live/2026/12/21/streaming-viewing-checklist.html)
+- [現場での人間関係とマナーの準備チェックリスト](/oshi-katsu-guide/live/2026/12/21/venue-etiquette-checklist.html)
+- [遠征の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/21/trip-planning-checklist.html)

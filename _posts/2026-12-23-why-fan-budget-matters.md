@@ -26,6 +26,6 @@ SNSでは大きな遠征や大量のグッズが目に入り、焦ることも�
 
 ## あわせて読みたい
 
-- [推し活を「続けるか・一時休止するか」迷う時の考え方](/oshi-katsu-guide/budget/2026/12/22/budget-continue-pause.html)
-- [2027年の推し活予算の立て方（年始の3段取り）](/oshi-katsu-guide/budget/2027/01/01/oshikatsu-budget-2027-guide.html)
-- [社会人になってからの推し活と仕事の両立Q&A](/oshi-katsu-guide/budget/2026/12/22/working-adult-oshikatsu-balance-qa.html)
+- [推し活を「続けるか・一時休止するか」迷う時の考え方](/oshi-katsu-guide/budget/2026/12/21/budget-continue-pause.html)
+- [2027年の推し活予算の立て方（年始の3段取り）](/oshi-katsu-guide/budget/2026/12/31/oshikatsu-budget-2027-guide.html)
+- [社会人になってからの推し活と仕事の両立Q&A](/oshi-katsu-guide/budget/2026/12/21/working-adult-oshikatsu-balance-qa.html)

@@ -30,6 +30,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [うちわ文字の作り方とライブ現場のルール](/oshi-katsu-guide/live/2026/12/22/uchiwa-letter-guide.html)
-- [遠征ライブの「荷物の最小化」と持ち物選びの考え方](/oshi-katsu-guide/live/2026/12/22/live-expedition-packing.html)
-- [ぼっち参戦は珍しくない｜一人ライブを快適にする段取り7つと当日の時間配分](/oshi-katsu-guide/live/2027/01/01/solo-live-guide.html)
+- [うちわ文字の作り方とライブ現場のルール](/oshi-katsu-guide/live/2026/12/21/uchiwa-letter-guide.html)
+- [遠征ライブの「荷物の最小化」と持ち物選びの考え方](/oshi-katsu-guide/live/2026/12/21/live-expedition-packing.html)
+- [ぼっち参戦は珍しくない｜一人ライブを快適にする段取り7つと当日の時間配分](/oshi-katsu-guide/live/2026/12/31/solo-live-guide.html)

@@ -30,6 +30,6 @@ A. プライベートの楽しみとして、無理に共有する必要はあ�
 
 ## あわせて読みたい
 
-- [推し活と「家族・友人」との付き合い方・説明の仕方](/oshi-katsu-guide/budget/2026/12/22/budget-family-friends.html)
-- [高額グッズ・チケット購入前の「1週間ルール」と冷静判断の考え方](/oshi-katsu-guide/budget/2026/12/22/budget-one-week-rule.html)
-- [うちわ文字の作り方とライブ現場のルール](/oshi-katsu-guide/live/2026/12/22/uchiwa-letter-guide.html)
+- [推し活と「家族・友人」との付き合い方・説明の仕方](/oshi-katsu-guide/budget/2026/12/21/budget-family-friends.html)
+- [高額グッズ・チケット購入前の「1週間ルール」と冷静判断の考え方](/oshi-katsu-guide/budget/2026/12/21/budget-one-week-rule.html)
+- [うちわ文字の作り方とライブ現場のルール](/oshi-katsu-guide/live/2026/12/21/uchiwa-letter-guide.html)

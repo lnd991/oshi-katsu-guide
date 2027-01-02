@@ -35,6 +35,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [チケット申込の記録、残してる？締切と入金忘れを防ぐ記録項目10と見直し3タイミング](/oshi-katsu-guide/record/2026/12/22/application-history-checklist.html)
-- [推し活の目標設定チェックリスト](/oshi-katsu-guide/record/2026/12/22/fan-goals-checklist.html)
-- [SNS発信の段取りとルール決めチェックリスト](/oshi-katsu-guide/record/2026/12/22/sns-posting-rules-checklist.html)
+- [チケット申込の記録、残してる？締切と入金忘れを防ぐ記録項目10と見直し3タイミング](/oshi-katsu-guide/record/2026/12/21/application-history-checklist.html)
+- [推し活の目標設定チェックリスト](/oshi-katsu-guide/record/2026/12/21/fan-goals-checklist.html)
+- [SNS発信の段取りとルール決めチェックリスト](/oshi-katsu-guide/record/2026/12/21/sns-posting-rules-checklist.html)

@@ -29,6 +29,6 @@ affiliate_advertiser: "楽天市場"
 
 ## あわせて読みたい
 
-- [チェキ帳・トレカファイル・フォトホルダーの使い分け](/oshi-katsu-guide/record/2026/12/22/photo-goods-storage-types.html)
-- [ペンライトの選び方（現場数と推し色で選ぶ）](/oshi-katsu-guide/live/2027/01/01/penlight-choice-guide.html)
-- [卒業・活動休止の発表があった時の気持ちの整理の仕方](/oshi-katsu-guide/record/2026/12/22/graduation-announcement-coping.html)
+- [チェキ帳・トレカファイル・フォトホルダーの使い分け](/oshi-katsu-guide/record/2026/12/21/photo-goods-storage-types.html)
+- [ペンライトの選び方（現場数と推し色で選ぶ）](/oshi-katsu-guide/live/2026/12/31/penlight-choice-guide.html)
+- [卒業・活動休止の発表があった時の気持ちの整理の仕方](/oshi-katsu-guide/record/2026/12/21/graduation-announcement-coping.html)

@@ -35,6 +35,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [初ライブの持ち物チェックリスト](/oshi-katsu-guide/live/2026/12/22/first-live-packing-checklist.html)
-- [現場での人間関係とマナーの準備チェックリスト](/oshi-katsu-guide/live/2026/12/22/venue-etiquette-checklist.html)
-- [会場ルールの確認方法チェックリスト](/oshi-katsu-guide/live/2026/12/22/venue-rules-checklist.html)
+- [初ライブの持ち物チェックリスト](/oshi-katsu-guide/live/2026/12/21/first-live-packing-checklist.html)
+- [現場での人間関係とマナーの準備チェックリスト](/oshi-katsu-guide/live/2026/12/21/venue-etiquette-checklist.html)
+- [会場ルールの確認方法チェックリスト](/oshi-katsu-guide/live/2026/12/21/venue-rules-checklist.html)

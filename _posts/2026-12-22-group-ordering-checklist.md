@@ -37,6 +37,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [店頭・コンビニ発券の受け取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-counter-pickup-checklist.html)
-- [座席が見えるか事前確認するチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/seat-visibility-checklist.html)
-- [ファンクラブ入会の段取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/fanclub-joining-checklist.html)
+- [店頭・コンビニ発券の受け取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/ticket-counter-pickup-checklist.html)
+- [座席が見えるか事前確認するチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/seat-visibility-checklist.html)
+- [ファンクラブ入会の段取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/fanclub-joining-checklist.html)

@@ -32,6 +32,6 @@ A. 無料で譲る場合でも、受け取り側にチケットの種類や座�
 
 ## あわせて読みたい
 
-- [Xでのチケット詐欺の手口と見分け方Q&A](/oshi-katsu-guide/ticket/2026/12/22/ticket-scam-on-x-qa.html)
-- [チケットトレード・リセールのトラブル事例と安全なやり取り](/oshi-katsu-guide/ticket/2026/12/22/ticket-resale-trade.html)
-- [チケットの顔認証が広がる理由と当日の準備Q&A](/oshi-katsu-guide/ticket/2026/12/22/ticket-face-authentication-qa.html)
+- [Xでのチケット詐欺の手口と見分け方Q&A](/oshi-katsu-guide/ticket/2026/12/21/ticket-scam-on-x-qa.html)
+- [チケットトレード・リセールのトラブル事例と安全なやり取り](/oshi-katsu-guide/ticket/2026/12/21/ticket-resale-trade.html)
+- [チケットの顔認証が広がる理由と当日の準備Q&A](/oshi-katsu-guide/ticket/2026/12/21/ticket-face-authentication-qa.html)

@@ -30,6 +30,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [推し納め・推し始めの過ごし方（年末年始のおうち推し活）](/oshi-katsu-guide/record/2027/01/01/oshi-osame-oshi-hajime-guide.html)
-- [推し活用語ミニ辞典](/oshi-katsu-guide/record/2026/12/23/oshi-katsu-glossary.html)
-- [1年を通して推し活が盛り上がる時期の傾向](/oshi-katsu-guide/record/2026/12/23/seasonal-rhythm-of-fan-activity.html)
+- [推し納め・推し始めの過ごし方（年末年始のおうち推し活）](/oshi-katsu-guide/record/2026/12/31/oshi-osame-oshi-hajime-guide.html)
+- [推し活用語ミニ辞典](/oshi-katsu-guide/record/2026/12/22/oshi-katsu-glossary.html)
+- [1年を通して推し活が盛り上がる時期の傾向](/oshi-katsu-guide/record/2026/12/22/seasonal-rhythm-of-fan-activity.html)

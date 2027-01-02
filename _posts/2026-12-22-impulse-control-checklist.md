@@ -36,6 +36,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [2027年の推し活予算の立て方（年始の3段取り）](/oshi-katsu-guide/budget/2027/01/01/oshikatsu-budget-2027-guide.html)
-- [推し活と生活のバランス見直しチェックリスト](/oshi-katsu-guide/budget/2026/12/22/life-balance-checklist.html)
-- [推し活費の家計メモのつけ方チェックリスト](/oshi-katsu-guide/budget/2026/12/22/household-memo-checklist.html)
+- [2027年の推し活予算の立て方（年始の3段取り）](/oshi-katsu-guide/budget/2026/12/31/oshikatsu-budget-2027-guide.html)
+- [推し活と生活のバランス見直しチェックリスト](/oshi-katsu-guide/budget/2026/12/21/life-balance-checklist.html)
+- [推し活費の家計メモのつけ方チェックリスト](/oshi-katsu-guide/budget/2026/12/21/household-memo-checklist.html)

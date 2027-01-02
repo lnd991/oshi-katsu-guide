@@ -43,6 +43,6 @@ affiliate_advertiser: "楽天市場"
 
 ## あわせて読みたい
 
-- [チェキ帳・トレカファイル・フォトホルダーの使い分け](/oshi-katsu-guide/record/2026/12/22/photo-goods-storage-types.html)
-- [痛バはクリア？痛板？シート？タイプ別の選び分け](/oshi-katsu-guide/goods/2026/12/22/itabag-types-compared.html)
-- [公式グッズ？非公式？見分け方と購入時の注意12の項目](/oshi-katsu-guide/goods/2026/12/22/goods-official-vs-unofficial.html)
+- [チェキ帳・トレカファイル・フォトホルダーの使い分け](/oshi-katsu-guide/record/2026/12/21/photo-goods-storage-types.html)
+- [痛バはクリア？痛板？シート？タイプ別の選び分け](/oshi-katsu-guide/goods/2026/12/21/itabag-types-compared.html)
+- [公式グッズ？非公式？見分け方と購入時の注意12の項目](/oshi-katsu-guide/goods/2026/12/21/goods-official-vs-unofficial.html)

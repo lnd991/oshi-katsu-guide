@@ -38,6 +38,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [帰り道の安全確保チェックリスト](/oshi-katsu-guide/live/2026/12/22/safe-return-checklist.html)
-- [初めての会場でのアクセス確認チェックリスト](/oshi-katsu-guide/live/2026/12/22/venue-access-checklist.html)
-- [夏の暑い日の現場対策チェックリスト](/oshi-katsu-guide/live/2026/12/22/summer-venue-checklist.html)
+- [帰り道の安全確保チェックリスト](/oshi-katsu-guide/live/2026/12/21/safe-return-checklist.html)
+- [初めての会場でのアクセス確認チェックリスト](/oshi-katsu-guide/live/2026/12/21/venue-access-checklist.html)
+- [夏の暑い日の現場対策チェックリスト](/oshi-katsu-guide/live/2026/12/21/summer-venue-checklist.html)

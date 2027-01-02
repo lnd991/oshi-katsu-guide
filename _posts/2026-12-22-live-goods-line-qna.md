@@ -34,6 +34,6 @@ A. 整理番号が遅くても、在庫が残っていれば購入できます�
 
 ## あわせて読みたい
 
-- [推し活と税金Q&A（収入側の申告ラインを知る）](/oshi-katsu-guide/budget/2027/01/01/oshikatsu-tax-qa.html)
-- [ライブ現場での「声出し・ペンライト・撮影」ルールとマナー](/oshi-katsu-guide/live/2026/12/22/live-manner-rules.html)
-- [ライブ会場の「開演前・開演中・終演後」の過ごし方](/oshi-katsu-guide/live/2026/12/22/live-day-flow.html)
+- [推し活と税金Q&A（収入側の申告ラインを知る）](/oshi-katsu-guide/budget/2026/12/31/oshikatsu-tax-qa.html)
+- [ライブ現場での「声出し・ペンライト・撮影」ルールとマナー](/oshi-katsu-guide/live/2026/12/21/live-manner-rules.html)
+- [ライブ会場の「開演前・開演中・終演後」の過ごし方](/oshi-katsu-guide/live/2026/12/21/live-day-flow.html)

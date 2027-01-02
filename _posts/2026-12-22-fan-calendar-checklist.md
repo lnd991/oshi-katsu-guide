@@ -39,6 +39,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [参戦履歴を一覧表にまとめるチェックリスト](/oshi-katsu-guide/record/2026/12/22/attendance-history-table-checklist.html)
-- [SNS発信の段取りとルール決めチェックリスト](/oshi-katsu-guide/record/2026/12/22/sns-posting-rules-checklist.html)
-- [月1回の推し活ふりかえりチェックリスト](/oshi-katsu-guide/record/2026/12/22/monthly-review-checklist.html)
+- [参戦履歴を一覧表にまとめるチェックリスト](/oshi-katsu-guide/record/2026/12/21/attendance-history-table-checklist.html)
+- [SNS発信の段取りとルール決めチェックリスト](/oshi-katsu-guide/record/2026/12/21/sns-posting-rules-checklist.html)
+- [月1回の推し活ふりかえりチェックリスト](/oshi-katsu-guide/record/2026/12/21/monthly-review-checklist.html)

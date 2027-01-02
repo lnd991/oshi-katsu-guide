@@ -36,6 +36,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [遠征費の平均5.9万円、新幹線とホテルはパック？個別？](/oshi-katsu-guide/budget/2026/12/22/expedition-cost-average-pack-guide.html)
-- [推し活を「続けるか・一時休止するか」迷う時の考え方](/oshi-katsu-guide/budget/2026/12/22/budget-continue-pause.html)
-- [高額グッズ・チケット購入前の「1週間ルール」と冷静判断の考え方](/oshi-katsu-guide/budget/2026/12/22/budget-one-week-rule.html)
+- [遠征費の平均5.9万円、新幹線とホテルはパック？個別？](/oshi-katsu-guide/budget/2026/12/21/expedition-cost-average-pack-guide.html)
+- [推し活を「続けるか・一時休止するか」迷う時の考え方](/oshi-katsu-guide/budget/2026/12/21/budget-continue-pause.html)
+- [高額グッズ・チケット購入前の「1週間ルール」と冷静判断の考え方](/oshi-katsu-guide/budget/2026/12/21/budget-one-week-rule.html)

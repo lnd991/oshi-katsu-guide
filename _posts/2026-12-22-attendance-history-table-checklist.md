@@ -39,6 +39,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [推し活の「記録」をポートフォリオのようにまとめる方法](/oshi-katsu-guide/record/2026/12/22/record-portfolio.html)
-- [参戦記録ノートのテンプレート作りチェックリスト](/oshi-katsu-guide/record/2026/12/22/record-note-template-checklist.html)
-- [推し活の予定カレンダーづくりチェックリスト](/oshi-katsu-guide/record/2026/12/22/fan-calendar-checklist.html)
+- [推し活の「記録」をポートフォリオのようにまとめる方法](/oshi-katsu-guide/record/2026/12/21/record-portfolio.html)
+- [参戦記録ノートのテンプレート作りチェックリスト](/oshi-katsu-guide/record/2026/12/21/record-note-template-checklist.html)
+- [推し活の予定カレンダーづくりチェックリスト](/oshi-katsu-guide/record/2026/12/21/fan-calendar-checklist.html)

@@ -42,6 +42,6 @@ affiliate_advertiser: "楽天市場"
 
 ## あわせて読みたい
 
-- [開演前の待ち時間の過ごし方チェックリスト](/oshi-katsu-guide/live/2026/12/22/waiting-time-checklist.html)
-- [雨の日のライブ、びしょ濡れになる？チェック項目16個](/oshi-katsu-guide/live/2026/12/22/rainy-day-venue-checklist.html)
-- [遠征ライブで体調を崩さないための5つのポイント](/oshi-katsu-guide/live/2026/12/22/health-preparation-checklist.html)
+- [開演前の待ち時間の過ごし方チェックリスト](/oshi-katsu-guide/live/2026/12/21/waiting-time-checklist.html)
+- [雨の日のライブ、びしょ濡れになる？チェック項目16個](/oshi-katsu-guide/live/2026/12/21/rainy-day-venue-checklist.html)
+- [遠征ライブで体調を崩さないための5つのポイント](/oshi-katsu-guide/live/2026/12/21/health-preparation-checklist.html)

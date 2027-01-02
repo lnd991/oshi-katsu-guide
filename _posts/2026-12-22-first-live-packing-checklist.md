@@ -40,6 +40,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [雨の日のライブ、びしょ濡れになる？チェック項目16個](/oshi-katsu-guide/live/2026/12/22/rainy-day-venue-checklist.html)
-- [初めての会場でのアクセス確認チェックリスト](/oshi-katsu-guide/live/2026/12/22/venue-access-checklist.html)
-- [会場ルールの確認方法チェックリスト](/oshi-katsu-guide/live/2026/12/22/venue-rules-checklist.html)
+- [雨の日のライブ、びしょ濡れになる？チェック項目16個](/oshi-katsu-guide/live/2026/12/21/rainy-day-venue-checklist.html)
+- [初めての会場でのアクセス確認チェックリスト](/oshi-katsu-guide/live/2026/12/21/venue-access-checklist.html)
+- [会場ルールの確認方法チェックリスト](/oshi-katsu-guide/live/2026/12/21/venue-rules-checklist.html)

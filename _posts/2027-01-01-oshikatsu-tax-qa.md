@@ -28,6 +28,6 @@ A. グッズ転売やBOOTH・FANBOX・同人活動などで収入を得ている
 
 ## あわせて読みたい
 
-- [グッズ販売列の「整理番号」と在庫状況についてのQ&A](/oshi-katsu-guide/live/2026/12/22/live-goods-line-qna.html)
-- [社会人になってからの推し活と仕事の両立Q&A](/oshi-katsu-guide/budget/2026/12/22/working-adult-oshikatsu-balance-qa.html)
-- [推し活を「続けるか・一時休止するか」迷う時の考え方](/oshi-katsu-guide/budget/2026/12/22/budget-continue-pause.html)
+- [グッズ販売列の「整理番号」と在庫状況についてのQ&A](/oshi-katsu-guide/live/2026/12/21/live-goods-line-qna.html)
+- [社会人になってからの推し活と仕事の両立Q&A](/oshi-katsu-guide/budget/2026/12/21/working-adult-oshikatsu-balance-qa.html)
+- [推し活を「続けるか・一時休止するか」迷う時の考え方](/oshi-katsu-guide/budget/2026/12/21/budget-continue-pause.html)

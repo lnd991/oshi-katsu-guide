@@ -39,6 +39,6 @@ affiliate_advertiser: "楽天市場"
 
 ## あわせて読みたい
 
-- [はじめての現場、当日はこんな流れで進む](/oshi-katsu-guide/live/2026/12/23/first-venue-day-flow.html)
-- [配信視聴の準備チェックリスト](/oshi-katsu-guide/live/2026/12/22/streaming-viewing-checklist.html)
-- [会場周辺の食事・休憩の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/22/venue-meal-break-checklist.html)
+- [はじめての現場、当日はこんな流れで進む](/oshi-katsu-guide/live/2026/12/22/first-venue-day-flow.html)
+- [配信視聴の準備チェックリスト](/oshi-katsu-guide/live/2026/12/21/streaming-viewing-checklist.html)
+- [会場周辺の食事・休憩の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/21/venue-meal-break-checklist.html)

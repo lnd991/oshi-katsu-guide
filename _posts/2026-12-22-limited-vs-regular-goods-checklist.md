@@ -36,6 +36,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [グッズの在庫と重複を防ぐ記録チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-inventory-checklist.html)
-- [グッズの梱包と発送の準備チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-shipping-checklist.html)
-- [コレクションの写真台帳づくりチェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-catalog-checklist.html)
+- [グッズの在庫と重複を防ぐ記録チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-inventory-checklist.html)
+- [グッズの梱包と発送の準備チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-shipping-checklist.html)
+- [コレクションの写真台帳づくりチェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-catalog-checklist.html)

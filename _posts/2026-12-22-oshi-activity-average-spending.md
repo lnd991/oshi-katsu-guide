@@ -39,6 +39,6 @@ redirect_from:
 
 ## あわせて読みたい
 
-- [推し活と「家族・友人」との付き合い方・説明の仕方](/oshi-katsu-guide/budget/2026/12/22/budget-family-friends.html)
-- [2027年の推し活予算の立て方（年始の3段取り）](/oshi-katsu-guide/budget/2027/01/01/oshikatsu-budget-2027-guide.html)
-- [推し活と税金Q&A（収入側の申告ラインを知る）](/oshi-katsu-guide/budget/2027/01/01/oshikatsu-tax-qa.html)
+- [推し活と「家族・友人」との付き合い方・説明の仕方](/oshi-katsu-guide/budget/2026/12/21/budget-family-friends.html)
+- [2027年の推し活予算の立て方（年始の3段取り）](/oshi-katsu-guide/budget/2026/12/31/oshikatsu-budget-2027-guide.html)
+- [推し活と税金Q&A（収入側の申告ラインを知る）](/oshi-katsu-guide/budget/2026/12/31/oshikatsu-tax-qa.html)

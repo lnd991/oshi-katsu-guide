@@ -74,10 +74,10 @@ redirect_from:
 
 （2026-12-24 17:37:00）
 
-グッズとの付き合い方そのものについては、[グッズを長く楽しむための考え方](/oshi-katsu-guide/goods/2026/12/23/enjoy-goods-long-term.html)もあわせてどうぞ。
+グッズとの付き合い方そのものについては、[グッズを長く楽しむための考え方](/oshi-katsu-guide/goods/2026/12/22/enjoy-goods-long-term.html)もあわせてどうぞ。
 
 ## あわせて読みたい
 
-- [ブラインドグッズの交換を安全に行うための考え方](/oshi-katsu-guide/goods/2026/12/22/blind-goods-trading-safety.html)
-- [グッズは飾る？しまう？部屋に馴染ませる使い分け](/oshi-katsu-guide/goods/2026/12/22/goods-display-vs-storage.html)
-- [公式グッズ？非公式？見分け方と購入時の注意12の項目](/oshi-katsu-guide/goods/2026/12/22/goods-official-vs-unofficial.html)
+- [ブラインドグッズの交換を安全に行うための考え方](/oshi-katsu-guide/goods/2026/12/21/blind-goods-trading-safety.html)
+- [グッズは飾る？しまう？部屋に馴染ませる使い分け](/oshi-katsu-guide/goods/2026/12/21/goods-display-vs-storage.html)
+- [公式グッズ？非公式？見分け方と購入時の注意12の項目](/oshi-katsu-guide/goods/2026/12/21/goods-official-vs-unofficial.html)

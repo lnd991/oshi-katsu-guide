@@ -29,6 +29,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [公式リセールが増える背景と定価取引の広がり](/oshi-katsu-guide/ticket/2026/12/22/official-resale-growth.html)
-- [ライブ会場の「開演前・開演中・終演後」の過ごし方](/oshi-katsu-guide/live/2026/12/22/live-day-flow.html)
-- [復活当選と制作開放席の仕組み](/oshi-katsu-guide/ticket/2026/12/22/revival-lottery-production-seats.html)
+- [公式リセールが増える背景と定価取引の広がり](/oshi-katsu-guide/ticket/2026/12/21/official-resale-growth.html)
+- [ライブ会場の「開演前・開演中・終演後」の過ごし方](/oshi-katsu-guide/live/2026/12/21/live-day-flow.html)
+- [復活当選と制作開放席の仕組み](/oshi-katsu-guide/ticket/2026/12/21/revival-lottery-production-seats.html)

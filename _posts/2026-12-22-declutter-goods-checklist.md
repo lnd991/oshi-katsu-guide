@@ -45,6 +45,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [ポイントとキャンペーンの使い方チェックリスト](/oshi-katsu-guide/budget/2026/12/22/points-campaign-checklist.html)
-- [支払い方法の整理と管理チェックリスト](/oshi-katsu-guide/budget/2026/12/22/payment-methods-checklist.html)
-- [ファンクラブ会費と更新月の管理チェックリスト](/oshi-katsu-guide/budget/2026/12/22/fanclub-renewal-checklist.html)
+- [ポイントとキャンペーンの使い方チェックリスト](/oshi-katsu-guide/budget/2026/12/21/points-campaign-checklist.html)
+- [支払い方法の整理と管理チェックリスト](/oshi-katsu-guide/budget/2026/12/21/payment-methods-checklist.html)
+- [ファンクラブ会費と更新月の管理チェックリスト](/oshi-katsu-guide/budget/2026/12/21/fanclub-renewal-checklist.html)
