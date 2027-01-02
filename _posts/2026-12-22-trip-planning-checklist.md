@@ -36,3 +36,9 @@ affiliate_advertiser: "楽天市場"
 - 宿のキャンセル条件を確認しておく
 - 交通機関の運行情報は当日朝に確認する
 - 深夜の移動は安全を最優先する
+
+## あわせて読みたい
+
+- [はじめての現場、当日はこんな流れで進む](/oshi-katsu-guide/live/2026/12/23/first-venue-day-flow.html)
+- [配信視聴の準備チェックリスト](/oshi-katsu-guide/live/2026/12/22/streaming-viewing-checklist.html)
+- [会場周辺の食事・休憩の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/22/venue-meal-break-checklist.html)

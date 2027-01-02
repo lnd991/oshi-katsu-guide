@@ -3,9 +3,7 @@ title: グッズ販売列の「整理番号」と在庫状況についてのQ&A
 description: ライブ会場のグッズ販売列に関する疑問をQ&A形式で解説します。整理番号の仕組み、在庫状況の確認方法、売り切れのタイミングなどをまとめます。
 category: live
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/ankerdirect/a1257.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 ライブ会場でグッズを購入する際、整理番号や在庫状況について不安を感じることがあります。よくある疑問をQ&A形式でまとめます。
@@ -33,3 +31,9 @@ A. 整理番号が遅くても、在庫が残っていれば購入できます�
 グッズ購入は推し活の楽しみの一つです。整理番号や在庫状況を把握し、計画的に買い物を楽しんでください。
 
 （2026-12-24 17:37:00）
+
+## あわせて読みたい
+
+- [推し活と税金Q&A（収入側の申告ラインを知る）](/oshi-katsu-guide/budget/2027/01/01/oshikatsu-tax-qa.html)
+- [ライブ現場での「声出し・ペンライト・撮影」ルールとマナー](/oshi-katsu-guide/live/2026/12/22/live-manner-rules.html)
+- [ライブ会場の「開演前・開演中・終演後」の過ごし方](/oshi-katsu-guide/live/2026/12/22/live-day-flow.html)

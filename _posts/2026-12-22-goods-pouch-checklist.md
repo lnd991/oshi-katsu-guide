@@ -40,3 +40,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 持ち歩きは色あせ・傷のリスクと引き換えです。大切なものは専用の保護を
 - グッズを使った写真の公開は肖像権や利用規約に配慮する
 - 荷物が多い日は、破損しやすいものは家に残す判断も大事です
+
+## あわせて読みたい
+
+- [グッズを飾る棚と展示の準備チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-display-checklist.html)
+- [グッズの梱包と発送の準備チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-shipping-checklist.html)
+- [現場からグッズを安全に持ち帰るチェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-transport-checklist.html)

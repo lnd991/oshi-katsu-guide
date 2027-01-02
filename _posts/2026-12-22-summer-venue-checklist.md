@@ -39,3 +39,9 @@ affiliate_advertiser: "楽天市場"
 - 体調が優れないときは、無理をせず帰宅を判断する。公演はほかの機会もある
 
 出典: 各主催者の公式サイト（投稿時に確認日を記載します）。
+
+## あわせて読みたい
+
+- [雨の日のライブ、びしょ濡れになる？チェック項目16個](/oshi-katsu-guide/live/2026/12/22/rainy-day-venue-checklist.html)
+- [遠征ライブで体調を崩さないための5つのポイント](/oshi-katsu-guide/live/2026/12/22/health-preparation-checklist.html)
+- [帰り道の安全確保チェックリスト](/oshi-katsu-guide/live/2026/12/22/safe-return-checklist.html)

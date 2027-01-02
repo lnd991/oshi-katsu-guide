@@ -40,3 +40,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 台帳に正解の形式はありません。完璧を目指さず続けることが目的です
 - 記録した個人情報や金額の取り扱いには注意する
 - 写真の公開・共有は肖像権や利用規約に配慮する
+
+## あわせて読みたい
+
+- [現場からグッズを安全に持ち帰るチェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-transport-checklist.html)
+- [グッズの在庫と重複を防ぐ記録チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-inventory-checklist.html)
+- [現場限定グッズと常設グッズの見分け方チェックリスト](/oshi-katsu-guide/goods/2026/12/22/limited-vs-regular-goods-checklist.html)

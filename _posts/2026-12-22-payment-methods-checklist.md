@@ -40,3 +40,9 @@ affiliate_advertiser: "楽天市場"
 
 - 締め日や引き落とし日、手数料はサービスごとに異なります。必ず各社の公式案内を確認してください
 - 支払いの遅延は翌月以降の資金を圧迫します。余裕のある口座管理を心がけてください
+
+## あわせて読みたい
+
+- [チケットの転売・詐欺に遭わないためのチェックリスト](/oshi-katsu-guide/budget/2026/12/22/ticket-resale-scam-checklist.html)
+- [推し活と生活のバランス見直しチェックリスト](/oshi-katsu-guide/budget/2026/12/22/life-balance-checklist.html)
+- [遠征費の節約アイデアを評価するチェックリスト](/oshi-katsu-guide/budget/2026/12/22/trip-saving-checklist.html)

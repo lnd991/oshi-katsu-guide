@@ -3,9 +3,7 @@ title: 平均21万円と中央値4万円の違いで読む推し活支出
 description: 推し活の年間平均支出約21万円と中央値約4万円の違いを解説。調査ごとの数え方の違いと、自分の支出をどう読み解くかをまとめます。
 category: budget
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%258E%25A8%25E3%2581%2597%25E6%25B4%25BB%2520%25E5%25B9%25B3%25E5%259D%2587%2520%25E6%2594%25AF%25E5%2587%25BA&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 redirect_from:
   - /budget/2027/01/01/oshikatsu-spending-average-median.html
   - /budget/2026/12/31/oshikatsu-spending-average-median.html
@@ -39,3 +37,8 @@ redirect_from:
 
 数字は「周りと比べるため」ではなく「自分の推し活を客観視するため」に使うと、予算管理のヒントになります。
 
+## あわせて読みたい
+
+- [推し活と「家族・友人」との付き合い方・説明の仕方](/oshi-katsu-guide/budget/2026/12/22/budget-family-friends.html)
+- [2027年の推し活予算の立て方（年始の3段取り）](/oshi-katsu-guide/budget/2027/01/01/oshikatsu-budget-2027-guide.html)
+- [推し活と税金Q&A（収入側の申告ラインを知る）](/oshi-katsu-guide/budget/2027/01/01/oshikatsu-tax-qa.html)

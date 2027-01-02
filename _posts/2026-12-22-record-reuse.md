@@ -33,3 +33,9 @@ affiliate_advertiser: "楽天市場"
 参戦記録は、過去の推し活を振り返り、未来の推し活を計画するための宝物です。振り返りを楽しみながら、次のライブに備えてください。
 
 （2026-12-24 17:37:00）
+
+## あわせて読みたい
+
+- [推し活の「記録」をポートフォリオのようにまとめる方法](/oshi-katsu-guide/record/2026/12/22/record-portfolio.html)
+- [推し活アカウントは分けるべき？判断基準7項目と、分けるときの事故防止5ルール](/oshi-katsu-guide/record/2026/12/22/record-sns-separation.html)
+- [参戦記録を書く意味と続けるコツ](/oshi-katsu-guide/record/2026/12/23/why-keep-attendance-records.html)

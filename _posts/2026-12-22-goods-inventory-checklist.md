@@ -38,3 +38,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 - 記録の方法に正解はありません。続けやすい形に工夫しましょう
 - 転売目的の買い込みは避け、あくまで自分の楽しみのための管理としてください
+
+## あわせて読みたい
+
+- [コレクションの写真台帳づくりチェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-catalog-checklist.html)
+- [グッズの梱包と発送の準備チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-shipping-checklist.html)
+- [現場限定グッズと常設グッズの見分け方チェックリスト](/oshi-katsu-guide/goods/2026/12/22/limited-vs-regular-goods-checklist.html)

@@ -3,9 +3,7 @@ title: "推し活を始める前に考えておきたいこと"
 description: "推し活を始めるときに、目的・時間・お金・情報の集め方をあらかじめ考えておくための導入ガイドです。"
 category: record
 date: 2026-12-23 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2589%258B%25E5%25B8%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 これから推し活を始めるなら、最初に「何を楽しみたいのか」をゆるく考えておくと、後の選択がしやすくなります。準備というより、自分なりの軸を作るイメージです。あれもこれもと始めるより、自分が心地よい範囲を知る方が長続きします。
@@ -29,3 +27,9 @@ affiliate_advertiser: "楽天市場"
 ## 最初の一歩
 
 いきなり高額な遠征や大量の購入をしなくても大丈夫です。配信を見る、本を読む、小さなイベントに行くなど、できる範囲から始めましょう。自分のペースを見つけることが、長く続ける近道です。気になったイベントを一つ選び、小さく試してみるのもいい方法です。
+
+## あわせて読みたい
+
+- [推し納め・推し始めの過ごし方（年末年始のおうち推し活）](/oshi-katsu-guide/record/2027/01/01/oshi-osame-oshi-hajime-guide.html)
+- [推し活用語ミニ辞典](/oshi-katsu-guide/record/2026/12/23/oshi-katsu-glossary.html)
+- [1年を通して推し活が盛り上がる時期の傾向](/oshi-katsu-guide/record/2026/12/23/seasonal-rhythm-of-fan-activity.html)

@@ -26,3 +26,9 @@ affiliate_advertiser: "楽天市場"
 アプリを新しく入れなくても、Googleカレンダーで「推し活専用カレンダー」を作り、イベント・発売・配信を色分けして一元化する方法もあります（出典: [oshinomi.app 推し活カレンダーアプリ比較](https://oshinomi.app/blog/oshi-katsu-calendar-app-hikaku/））。スマホの標準カレンダーで見られるため、ハードルが低いのが特徴です。
 
 特定のアプリを推奨するのではなく、自分の管理したい内容に合った道具を選ぶことが、長く続けるコツです。
+
+## あわせて読みたい
+
+- [チェキ帳・トレカファイル・フォトホルダーの使い分け](/oshi-katsu-guide/record/2026/12/22/photo-goods-storage-types.html)
+- [ペンライトの選び方（現場数と推し色で選ぶ）](/oshi-katsu-guide/live/2027/01/01/penlight-choice-guide.html)
+- [卒業・活動休止の発表があった時の気持ちの整理の仕方](/oshi-katsu-guide/record/2026/12/22/graduation-announcement-coping.html)

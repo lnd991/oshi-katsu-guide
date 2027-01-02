@@ -3,9 +3,7 @@ title: 推し活と税金Q&A（収入側の申告ラインを知る）
 description: 推し活と税金についてQ&A形式で解説。経費にならない前提と、収入側の申告ラインを知る大切さをまとめます。断定を避け、税理士等の確認を前提としています。
 category: budget
 date: 2027-01-01 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 推し活と税金の関係について、よくある疑問をQ&A形式でまとめます。税金は断定できない内容を含むため、具体的な申告や手続きについては税理士等の専門家にご確認ください。
@@ -27,3 +25,9 @@ A. グッズ転売やBOOTH・FANBOX・同人活動などで収入を得ている
 推し活費は「経費にできない」前提で、家計から支出する費用として捉えると分かりやすいです。月の予算上限を決め、支出記録を残しておくと、いざという時の参考になります。
 
 本記事は一般的な情報の提供を目的としており、税務上の判断を保証するものではありません。詳細は国税庁や税理士等の専門家にご相談ください。
+
+## あわせて読みたい
+
+- [グッズ販売列の「整理番号」と在庫状況についてのQ&A](/oshi-katsu-guide/live/2026/12/22/live-goods-line-qna.html)
+- [社会人になってからの推し活と仕事の両立Q&A](/oshi-katsu-guide/budget/2026/12/22/working-adult-oshikatsu-balance-qa.html)
+- [推し活を「続けるか・一時休止するか」迷う時の考え方](/oshi-katsu-guide/budget/2026/12/22/budget-continue-pause.html)

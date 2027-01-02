@@ -36,3 +36,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 座席番号や個人情報を載せる場合は、表の公開範囲に気をつける
 - 記録は完璧を目指さず、続けることを優先する
 - 公式情報（公演名・日程）は主催者の発表を優先する
+
+## あわせて読みたい
+
+- [推し活の「記録」をポートフォリオのようにまとめる方法](/oshi-katsu-guide/record/2026/12/22/record-portfolio.html)
+- [参戦記録ノートのテンプレート作りチェックリスト](/oshi-katsu-guide/record/2026/12/22/record-note-template-checklist.html)
+- [推し活の予定カレンダーづくりチェックリスト](/oshi-katsu-guide/record/2026/12/22/fan-calendar-checklist.html)

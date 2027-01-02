@@ -3,9 +3,7 @@ title: "チケットの転売・詐欺に遭わないためのチェックリス
 description: "SNSや個人売買でのチケット取引のリスクと、安全な入手方法の確認項目。"
 category: budget
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 「チケットが手に入らない」ときほど、危険な取引に近づきやすいものです。落ち着いて公式の範囲で動くのが一番の安全策です。
@@ -33,3 +31,9 @@ affiliate_advertiser: "楽天市場"
 
 - 譲渡・トレードの可否や条件は公演ごとに公式案内を確認する
 - ダフ屋からの購入は違法になる場合がある
+
+## あわせて読みたい
+
+- [支払い方法の整理と管理チェックリスト](/oshi-katsu-guide/budget/2026/12/22/payment-methods-checklist.html)
+- [交通手段と宿の比較手順チェックリスト](/oshi-katsu-guide/budget/2026/12/22/transport-hotel-compare-checklist.html)
+- [推し活の予算を組むチェックリスト](/oshi-katsu-guide/budget/2026/12/22/budget-planning-checklist.html)

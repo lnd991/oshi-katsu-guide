@@ -64,3 +64,9 @@ Q. 転売サイトで買っても大丈夫ですか。
 A. 公式のリセール以外の個人売買は規約違反やトラブルのもとで、入場できない可能性もあります。公式の案内に従うのが安心です。
 
 条件は公演ごとに変わります。分からないことは主催者の公式案内で確認してください。
+
+## あわせて読みたい
+
+- [チケット申込後の「待機期間」の過ごし方](/oshi-katsu-guide/ticket/2026/12/22/ticket-waiting-period.html)
+- [チケット申込の前に確認することチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-ordering-checklist.html)
+- [チケットトレード・リセールのトラブル事例と安全なやり取り](/oshi-katsu-guide/ticket/2026/12/22/ticket-resale-trade.html)

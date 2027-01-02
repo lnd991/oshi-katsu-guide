@@ -3,9 +3,7 @@ title: "初めての会場でのアクセス確認チェックリスト"
 description: "行き慣れない会場でも当日迷わないよう、移動経路と所要時間を事前に確認するチェックリスト。"
 category: live
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%2590%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%2590%25E3%2583%2583%25E3%2583%2586%25E3%2583%25AA%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 初めての会場は、当日の移動だけで思わぬ時間を使いがちです。前日までに経路を確認しておけば、余裕をもって到着できます。
@@ -34,3 +32,9 @@ affiliate_advertiser: "楽天市場"
 
 - 案内されている最寄り駅や出口は、会場・主催者の公式案内を基準に確認してください
 - 経路アプリの所要時間は混雑や遅延で変わることがあります。当日の遅延情報は各交通機関の公式案内で確認してください
+
+## あわせて読みたい
+
+- [初ライブの持ち物チェックリスト](/oshi-katsu-guide/live/2026/12/22/first-live-packing-checklist.html)
+- [現場での人間関係とマナーの準備チェックリスト](/oshi-katsu-guide/live/2026/12/22/venue-etiquette-checklist.html)
+- [会場ルールの確認方法チェックリスト](/oshi-katsu-guide/live/2026/12/22/venue-rules-checklist.html)

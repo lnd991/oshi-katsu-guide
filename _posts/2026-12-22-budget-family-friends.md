@@ -38,3 +38,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 推し活は個人の楽しみですが、周囲の人との関係を大切にしながら続けることで、より長く楽しめます。無理のない範囲で、自分のペースで付き合っていってください。
 
 （2026-12-24 17:37:00）
+
+## あわせて読みたい
+
+- [社会人になってからの推し活と仕事の両立Q&A](/oshi-katsu-guide/budget/2026/12/22/working-adult-oshikatsu-balance-qa.html)
+- [平均21万円と中央値4万円の違いで読む推し活支出](/oshi-katsu-guide/budget/2026/12/22/oshi-activity-average-spending.html)
+- [推し活を「続けるか・一時休止するか」迷う時の考え方](/oshi-katsu-guide/budget/2026/12/22/budget-continue-pause.html)

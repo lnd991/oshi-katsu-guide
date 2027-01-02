@@ -3,9 +3,7 @@ title: "会場ルールの確認方法チェックリスト"
 description: "公演ごとの持ち物制限やマナーを、出発前に漏れなく確認するためのチェックリスト。"
 category: live
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%2590%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%2590%25E3%2583%2583%25E3%2583%2586%25E3%2583%25AA%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 同じ会場でも公演によってルールが変わることがあります。チケットが届いたら、出発前に確認を済ませておくと当日慌てません。
@@ -37,3 +35,9 @@ affiliate_advertiser: "楽天市場"
 
 - ルールは公演や会場ごとに変わる可能性があります。過去の経験や他の人の情報を鵜呑みにせず、必ず今回の公式案内を確認してください
 - ルールの内容について公式案内に記載がない項目は、推測で判断せず公式な窓口に問い合わせてください
+
+## あわせて読みたい
+
+- [帰り道の安全確保チェックリスト](/oshi-katsu-guide/live/2026/12/22/safe-return-checklist.html)
+- [初めての会場でのアクセス確認チェックリスト](/oshi-katsu-guide/live/2026/12/22/venue-access-checklist.html)
+- [夏の暑い日の現場対策チェックリスト](/oshi-katsu-guide/live/2026/12/22/summer-venue-checklist.html)

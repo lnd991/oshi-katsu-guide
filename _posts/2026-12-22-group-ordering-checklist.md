@@ -34,3 +34,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 受付方式や同行者の登録要項は公演ごとに異なります。必ず公式案内を確認してください
 - 転売目的の申込や、規約で認められていない名義変更は避けてください
 - お金のやり取りは、支払い分担をメモで残しておくと安心です
+
+## あわせて読みたい
+
+- [店頭・コンビニ発券の受け取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-counter-pickup-checklist.html)
+- [座席が見えるか事前確認するチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/seat-visibility-checklist.html)
+- [ファンクラブ入会の段取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/fanclub-joining-checklist.html)

@@ -3,9 +3,7 @@ title: "記録ノートのバックアップと保管チェックリスト"
 description: "推し活の記録ノートやデータを失わないために、保管とバックアップを整えるチェックリスト。"
 category: record
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/goldstone/cardsleeve.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 積み上げた記録は、一度失うと戻りません。バックアップの習慣をつけておくと安心です。
@@ -34,3 +32,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 有料素材や公式写真の扱いは、各サービスの規約・公式案内を確認する
 - クラウドに置く場合は、公開設定が「非公開」になっているか確認する
 - 完璧な運用を目指さず、まずは1か所への退避から始めてよい
+
+## あわせて読みたい
+
+- [チケット申込の記録、残してる？締切と入金忘れを防ぐ記録項目10と見直し3タイミング](/oshi-katsu-guide/record/2026/12/22/application-history-checklist.html)
+- [推し活の目標設定チェックリスト](/oshi-katsu-guide/record/2026/12/22/fan-goals-checklist.html)
+- [SNS発信の段取りとルール決めチェックリスト](/oshi-katsu-guide/record/2026/12/22/sns-posting-rules-checklist.html)

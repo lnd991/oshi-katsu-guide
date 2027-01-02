@@ -3,9 +3,7 @@ title: チケット申込後の「待機期間」の過ごし方
 description: 当落メールを待つ間の不安を和らげ、当日までにやっておくと安心な準備をまとめます。グッズ準備、遠征計画、同行者との調整など、待機期間を有効に使うヒントです。
 category: ticket
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2581%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 チケットを申し込んだ後、当落メールが届くまでの「待機期間」は、期待と不安が入り混じる時間です。何もせず待つのではなく、当日までにやっておくと安心な準備をいくつか挙げます。
@@ -28,3 +26,9 @@ affiliate_advertiser: "楽天市場"
 待機期間は「当たるかどうか」だけに目を向けず、「行けたらどうするか」を前向きに考える時間にすると、気持ちも軽くなります。
 
 （2026-12-24 17:37:00）
+
+## あわせて読みたい
+
+- [公式リセールが増える背景と定価取引の広がり](/oshi-katsu-guide/ticket/2026/12/22/official-resale-growth.html)
+- [ライブ会場の「開演前・開演中・終演後」の過ごし方](/oshi-katsu-guide/live/2026/12/22/live-day-flow.html)
+- [復活当選と制作開放席の仕組み](/oshi-katsu-guide/ticket/2026/12/22/revival-lottery-production-seats.html)

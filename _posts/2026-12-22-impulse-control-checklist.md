@@ -1,5 +1,5 @@
 ---
-title: "衝動買いを防ぐ仕組みづくりチェックリスト"
+title: 推し活の衝動買い、意志力ではなく4つの仕組みで防ぐ
 description: "推し活の衝動買いを意志力ではなく仕組みで防ぐための確認項目。"
 category: budget
 date: 2026-12-22 00:00:00 +0900
@@ -33,3 +33,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 - 一度も見返さない「限定商品」が手元にないか、定期的に棚を見直すと次の判断に役立ちます
 - 購入の可否や再販の予定は各公式案内を確認してください
+
+## あわせて読みたい
+
+- [2027年の推し活予算の立て方（年始の3段取り）](/oshi-katsu-guide/budget/2027/01/01/oshikatsu-budget-2027-guide.html)
+- [推し活と生活のバランス見直しチェックリスト](/oshi-katsu-guide/budget/2026/12/22/life-balance-checklist.html)
+- [推し活費の家計メモのつけ方チェックリスト](/oshi-katsu-guide/budget/2026/12/22/household-memo-checklist.html)

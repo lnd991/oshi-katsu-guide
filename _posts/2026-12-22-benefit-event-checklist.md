@@ -3,9 +3,7 @@ title: "特典会・お見送り会の段取りチェックリスト"
 description: "特典会・お見送り会の参加方法と流れを事前に整理し、当日あわてず参加するためのチェックリスト。"
 category: live
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/ankerdirect/a1257.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 特典会やお見送り会は、当日の流れを事前に理解しているだけでずっと落ち着いて参加できます。
@@ -40,3 +38,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 列に割り込まない。進み方が分からないときは係の人に声をかける
 
 出典: 各主催者の公式サイト（投稿時に確認日を記載します）。
+
+## あわせて読みたい
+
+- [配信視聴の準備チェックリスト](/oshi-katsu-guide/live/2026/12/22/streaming-viewing-checklist.html)
+- [現場での人間関係とマナーの準備チェックリスト](/oshi-katsu-guide/live/2026/12/22/venue-etiquette-checklist.html)
+- [遠征の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/22/trip-planning-checklist.html)

@@ -40,3 +40,9 @@ affiliate_advertiser: "楽天市場"
 ## 選ぶときの注意
 
 収納アイテムの素材・耐荷重・サイズは商品によって違います。購入前に仕様を確認し、直射日光や湿気の多い場所は避けましょう。グッズ側の注意書き（高温を避けるなど）にも目を通しておくと安心です。
+
+## あわせて読みたい
+
+- [チェキ帳・トレカファイル・フォトホルダーの使い分け](/oshi-katsu-guide/record/2026/12/22/photo-goods-storage-types.html)
+- [痛バはクリア？痛板？シート？タイプ別の選び分け](/oshi-katsu-guide/goods/2026/12/22/itabag-types-compared.html)
+- [公式グッズ？非公式？見分け方と購入時の注意12の項目](/oshi-katsu-guide/goods/2026/12/22/goods-official-vs-unofficial.html)

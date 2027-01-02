@@ -36,3 +36,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 公演日程・開演時間は変更されることがある。主催者の公式案内を確認する
 - カレンダーの共有設定は、誰に見せるか決めてから行う
 - 予定を入れすぎたら、行ける範囲で優先順位を決める
+
+## あわせて読みたい
+
+- [参戦履歴を一覧表にまとめるチェックリスト](/oshi-katsu-guide/record/2026/12/22/attendance-history-table-checklist.html)
+- [SNS発信の段取りとルール決めチェックリスト](/oshi-katsu-guide/record/2026/12/22/sns-posting-rules-checklist.html)
+- [月1回の推し活ふりかえりチェックリスト](/oshi-katsu-guide/record/2026/12/22/monthly-review-checklist.html)

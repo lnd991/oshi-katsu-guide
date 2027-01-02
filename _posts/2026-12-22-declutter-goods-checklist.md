@@ -42,3 +42,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 取引ではトラブルを避けるため、状態の説明や梱包を丁寧に行ってください
 - 公式グッズの模倣品を扱うことは避けてください
 - 「売り抜け」目的の短期売買はお勧めしません。手放すかどうかは、自分の気持ちを基準に決めてください
+
+## あわせて読みたい
+
+- [ポイントとキャンペーンの使い方チェックリスト](/oshi-katsu-guide/budget/2026/12/22/points-campaign-checklist.html)
+- [支払い方法の整理と管理チェックリスト](/oshi-katsu-guide/budget/2026/12/22/payment-methods-checklist.html)
+- [ファンクラブ会費と更新月の管理チェックリスト](/oshi-katsu-guide/budget/2026/12/22/fanclub-renewal-checklist.html)

@@ -32,7 +32,7 @@ layout: default
     {%- assign cta_text = '関連アイテムを確認する →' -%}
   {%- endif -%}
   {{ content }}
-  {% if page.affiliate_link %}
+  {% if page.affiliate and page.affiliate_link %}
   <aside class="cta">
     <p class="cta-label">広告 (PR) | {{ page.affiliate_advertiser }}</p>
     <a href="{{ page.affiliate_link }}" rel="sponsored nofollow noopener" target="_blank" data-affiliate="1" data-ad-name="{{ page.affiliate_advertiser }}" data-ad-position="bottom" data-ad-category="{{ page.category }}">{{ cta_text }}</a>

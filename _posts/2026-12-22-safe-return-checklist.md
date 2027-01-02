@@ -57,3 +57,9 @@ redirect_from:
 - 知らない人についていくな、安易に乗り合わない。安全第一で帰宅する
 
 出典: 各交通機関・主催者の公式サイト（投稿時に確認日を記載します）。
+
+## あわせて読みたい
+
+- [遠征ライブで体調を崩さないための5つのポイント](/oshi-katsu-guide/live/2026/12/22/health-preparation-checklist.html)
+- [会場ルールの確認方法チェックリスト](/oshi-katsu-guide/live/2026/12/22/venue-rules-checklist.html)
+- [特典会・お見送り会の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/22/benefit-event-checklist.html)

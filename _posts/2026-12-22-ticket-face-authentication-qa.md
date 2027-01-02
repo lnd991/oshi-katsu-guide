@@ -3,9 +3,7 @@ title: チケットの顔認証が広がる理由と当日の準備Q&A
 description: チケットの顔認証・本人確認が広がっている背景と、登録から当日入場までの準備をQ&A形式で解説します。転売対策の仕組みと現場での注意点です。
 category: ticket
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2581%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%2520%25E9%25A1%2594%25E8%25AA%258D%25E8%25A8%25BC&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 近年、電子チケットに顔写真の登録や本人確認を求める公演が増えています。転売対策が背景にありますが、初めての人は「何を準備すればいいのか」が分かりにくいものです。よくある疑問をQ&A形式でまとめます。
@@ -28,3 +26,8 @@ A. ゲートでスタッフが本人確認を行う場合があります。身�
 
 顔認証は、ファンクラブ会員や正規購入者を守るための仕組みです。事前登録と当日の準備をしておけば、不安なく現場に入れます。
 
+## あわせて読みたい
+
+- [Xでのチケット詐欺の手口と見分け方Q&A](/oshi-katsu-guide/ticket/2026/12/22/ticket-scam-on-x-qa.html)
+- [チケットを「余らせず使いきる」ための同行者・スケジュール調整](/oshi-katsu-guide/ticket/2026/12/22/ticket-companion-schedule.html)
+- [当選後の支払いと入場準備チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/payment-and-entry-checklist.html)

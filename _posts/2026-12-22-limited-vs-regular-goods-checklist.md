@@ -3,9 +3,7 @@ title: "現場限定グッズと常設グッズの見分け方チェックリス
 description: "会場限定・期間限定・常設販売のグッズを見分けて、買い逃しと誤解を防ぐチェックリスト。"
 category: goods
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25BC%25B6%25E3%2583%2590%25E3%2583%2583%25E3%2582%25B8%2520%25E5%258F%258E%25E7%25B4%258D%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 グッズには「この現場だけ」「期間限定」「いつでも買える」など複数の販売形態があります。違いを知っておくと買い逃しが減ります。
@@ -35,3 +33,9 @@ affiliate_advertiser: "楽天市場"
 - 販売形態・再販予定は主催者や運営の公式案内を必ず確認する
 - 「限定」をうたう転売品は真偽の確認が難しく、避けるのが無難です
 - 限定品だからと無理な金額を出さない。予算内で楽しむのが基本です
+
+## あわせて読みたい
+
+- [グッズの在庫と重複を防ぐ記録チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-inventory-checklist.html)
+- [グッズの梱包と発送の準備チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-shipping-checklist.html)
+- [コレクションの写真台帳づくりチェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-catalog-checklist.html)
