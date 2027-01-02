@@ -76,4 +76,4 @@ redirect_from:
 
 （2026-12-24 17:37:00）
 
-グッズとの付き合い方そのものについては、[グッズを長く楽しむための考え方](/oshi-katsu-guide/goods/2026/12/22/enjoy-goods-long-term.html)もあわせてどうぞ。
+グッズとの付き合い方そのものについては、[グッズを長く楽しむための考え方](/oshi-katsu-guide/goods/2026/12/23/enjoy-goods-long-term.html)もあわせてどうぞ。

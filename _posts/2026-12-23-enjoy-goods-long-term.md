@@ -30,4 +30,4 @@ affiliate_advertiser: "楽天市場"
 
 グッズは所有より付き合い方で長持ちします。選ぶ、保つ、手入れする、手放す。この循環を回せれば、部屋も気持ちもすっきりして、推しとの時間はもっと豊かになります。
 
-保管環境の具体的な整え方は、[グッズを「長持ちさせる」ための環境管理](/oshi-katsu-guide/goods/2026/12/21/goods-storage-environment.html)にまとめています。
+保管環境の具体的な整え方は、[グッズを「長持ちさせる」ための環境管理](/oshi-katsu-guide/goods/2026/12/22/goods-storage-environment.html)にまとめています。

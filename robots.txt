@@ -1,4 +1,31 @@
 User-agent: *
 Allow: /
 
+# AI検索・回答取得用クローラー（検索インデックス作成と質問時のページ取得）は歓迎します。
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot
+User-agent: Meta-ExternalFetcher
+User-agent: DuckAssistBot
+User-agent: Amazonbot
+Allow: /
+
+# モデル学習（トレーニング）用途のクローラーは拒否します。
+# Google-Extended の拒否はGoogle検索（AI Overviews含む）への掲載には影響しません（Google公式ドキュメント準拠）。
+User-agent: GPTBot
+User-agent: Google-Extended
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: cohere-ai
+User-agent: Applebot-Extended
+User-agent: Meta-ExternalAgent
+User-agent: Bytespider
+Disallow: /
+
 Sitemap: https://lnd991.github.io/oshi-katsu-guide/sitemap.xml
