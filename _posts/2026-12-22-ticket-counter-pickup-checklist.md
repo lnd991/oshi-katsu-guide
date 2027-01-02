@@ -43,6 +43,6 @@ affiliate_advertiser: "楽天市場"
 
 ## あわせて読みたい
 
-- [チケットのキャンセル・変更と公演中止・延期時の対応チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-cancellation-checklist.html)
-- [当選後の支払いと入場準備チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/payment-and-entry-checklist.html)
-- [チケット申込の前に確認することチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-ordering-checklist.html)
+- [チケットのキャンセル・変更と公演中止・延期時の対応チェックリスト](/oshi-katsu-guide/ticket/2026/12/21/ticket-cancellation-checklist.html)
+- [当選後の支払いと入場準備チェックリスト](/oshi-katsu-guide/ticket/2026/12/21/payment-and-entry-checklist.html)
+- [チケット申込の前に確認することチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/ticket-ordering-checklist.html)

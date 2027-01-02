@@ -35,6 +35,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [参戦記録ノートのテンプレート作りチェックリスト](/oshi-katsu-guide/record/2026/12/22/record-note-template-checklist.html)
-- [チケット申込の記録、残してる？締切と入金忘れを防ぐ記録項目10と見直し3タイミング](/oshi-katsu-guide/record/2026/12/22/application-history-checklist.html)
-- [参戦記録を「振り返る」ことのメリットと次のチケット申込への活用法](/oshi-katsu-guide/record/2026/12/22/record-reuse.html)
+- [参戦記録ノートのテンプレート作りチェックリスト](/oshi-katsu-guide/record/2026/12/21/record-note-template-checklist.html)
+- [チケット申込の記録、残してる？締切と入金忘れを防ぐ記録項目10と見直し3タイミング](/oshi-katsu-guide/record/2026/12/21/application-history-checklist.html)
+- [参戦記録を「振り返る」ことのメリットと次のチケット申込への活用法](/oshi-katsu-guide/record/2026/12/21/record-reuse.html)

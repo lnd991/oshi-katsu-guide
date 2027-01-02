@@ -43,6 +43,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [当選メールとフィッシングの見分けチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/winner-email-safety-checklist.html)
-- [チケット申込の前に確認することチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-ordering-checklist.html)
-- [店頭・コンビニ発券の受け取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-counter-pickup-checklist.html)
+- [当選メールとフィッシングの見分けチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/winner-email-safety-checklist.html)
+- [チケット申込の前に確認することチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/ticket-ordering-checklist.html)
+- [店頭・コンビニ発券の受け取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/ticket-counter-pickup-checklist.html)

@@ -38,6 +38,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [通販でグッズを買うときの確認チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-online-ordering-checklist.html)
-- [現場からグッズを安全に持ち帰るチェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-transport-checklist.html)
-- [グッズの持ち歩き用ポーチの準備チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-pouch-checklist.html)
+- [通販でグッズを買うときの確認チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-online-ordering-checklist.html)
+- [現場からグッズを安全に持ち帰るチェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-transport-checklist.html)
+- [グッズの持ち歩き用ポーチの準備チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-pouch-checklist.html)

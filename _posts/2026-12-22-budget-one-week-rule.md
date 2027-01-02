@@ -71,6 +71,6 @@ redirect_from:
 
 ## あわせて読みたい
 
-- [社会人になってからの推し活と仕事の両立Q&A](/oshi-katsu-guide/budget/2026/12/22/working-adult-oshikatsu-balance-qa.html)
-- [ファンクラブ会費の相場と継続を判断する考え方](/oshi-katsu-guide/budget/2026/12/22/fanclub-fee-guide.html)
-- [遠征費の内訳を読み解く](/oshi-katsu-guide/budget/2026/12/23/trip-cost-breakdown-explained.html)
+- [社会人になってからの推し活と仕事の両立Q&A](/oshi-katsu-guide/budget/2026/12/21/working-adult-oshikatsu-balance-qa.html)
+- [ファンクラブ会費の相場と継続を判断する考え方](/oshi-katsu-guide/budget/2026/12/21/fanclub-fee-guide.html)
+- [遠征費の内訳を読み解く](/oshi-katsu-guide/budget/2026/12/22/trip-cost-breakdown-explained.html)

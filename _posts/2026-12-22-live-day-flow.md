@@ -47,6 +47,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [ぼっち参戦は珍しくない｜一人ライブを快適にする段取り7つと当日の時間配分](/oshi-katsu-guide/live/2027/01/01/solo-live-guide.html)
-- [はじめての現場、当日はこんな流れで進む](/oshi-katsu-guide/live/2026/12/23/first-venue-day-flow.html)
-- [ライブ現場での「声出し・ペンライト・撮影」ルールとマナー](/oshi-katsu-guide/live/2026/12/22/live-manner-rules.html)
+- [ぼっち参戦は珍しくない｜一人ライブを快適にする段取り7つと当日の時間配分](/oshi-katsu-guide/live/2026/12/31/solo-live-guide.html)
+- [はじめての現場、当日はこんな流れで進む](/oshi-katsu-guide/live/2026/12/22/first-venue-day-flow.html)
+- [ライブ現場での「声出し・ペンライト・撮影」ルールとマナー](/oshi-katsu-guide/live/2026/12/21/live-manner-rules.html)

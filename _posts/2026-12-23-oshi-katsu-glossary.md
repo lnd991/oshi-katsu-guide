@@ -40,6 +40,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [推し活の「記録」をポートフォリオのようにまとめる方法](/oshi-katsu-guide/record/2026/12/22/record-portfolio.html)
-- [推し活の予定カレンダーづくりチェックリスト](/oshi-katsu-guide/record/2026/12/22/fan-calendar-checklist.html)
-- [推し活アプリ・専用カレンダーの選び方](/oshi-katsu-guide/record/2027/01/01/oshi-app-calendar-guide.html)
+- [推し活の「記録」をポートフォリオのようにまとめる方法](/oshi-katsu-guide/record/2026/12/21/record-portfolio.html)
+- [推し活の予定カレンダーづくりチェックリスト](/oshi-katsu-guide/record/2026/12/21/fan-calendar-checklist.html)
+- [推し活アプリ・専用カレンダーの選び方](/oshi-katsu-guide/record/2026/12/31/oshi-app-calendar-guide.html)

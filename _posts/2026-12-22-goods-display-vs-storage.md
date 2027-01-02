@@ -52,6 +52,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [グッズを「長持ちさせる」ための環境管理](/oshi-katsu-guide/goods/2026/12/22/goods-storage-environment.html)
-- [公式グッズ？非公式？見分け方と購入時の注意12の項目](/oshi-katsu-guide/goods/2026/12/22/goods-official-vs-unofficial.html)
-- [グッズの「整理・断捨離」の基準とタイミング](/oshi-katsu-guide/goods/2026/12/22/goods-declutter.html)
+- [グッズを「長持ちさせる」ための環境管理](/oshi-katsu-guide/goods/2026/12/21/goods-storage-environment.html)
+- [公式グッズ？非公式？見分け方と購入時の注意12の項目](/oshi-katsu-guide/goods/2026/12/21/goods-official-vs-unofficial.html)
+- [グッズの「整理・断捨離」の基準とタイミング](/oshi-katsu-guide/goods/2026/12/21/goods-declutter.html)

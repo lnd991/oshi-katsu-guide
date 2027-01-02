@@ -37,6 +37,6 @@ L判写真や生写真を入れるホルダーです。持ち歩きを前提と�
 
 ## あわせて読みたい
 
-- [推し活アプリ・専用カレンダーの選び方](/oshi-katsu-guide/record/2027/01/01/oshi-app-calendar-guide.html)
-- [グッズ収納アイテムのタイプ別の使い分け](/oshi-katsu-guide/goods/2026/12/23/goods-storage-types-compared.html)
-- [電子チケットと紙チケットの違い](/oshi-katsu-guide/ticket/2026/12/22/ticket-electronic-vs-paper.html)
+- [推し活アプリ・専用カレンダーの選び方](/oshi-katsu-guide/record/2026/12/31/oshi-app-calendar-guide.html)
+- [グッズ収納アイテムのタイプ別の使い分け](/oshi-katsu-guide/goods/2026/12/22/goods-storage-types-compared.html)
+- [電子チケットと紙チケットの違い](/oshi-katsu-guide/ticket/2026/12/21/ticket-electronic-vs-paper.html)

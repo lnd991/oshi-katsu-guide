@@ -41,6 +41,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [遠征費の節約アイデアを評価するチェックリスト](/oshi-katsu-guide/budget/2026/12/22/trip-saving-checklist.html)
-- [推し活費の家計メモのつけ方チェックリスト](/oshi-katsu-guide/budget/2026/12/22/household-memo-checklist.html)
-- [チケットの転売・詐欺に遭わないためのチェックリスト](/oshi-katsu-guide/budget/2026/12/22/ticket-resale-scam-checklist.html)
+- [遠征費の節約アイデアを評価するチェックリスト](/oshi-katsu-guide/budget/2026/12/21/trip-saving-checklist.html)
+- [推し活費の家計メモのつけ方チェックリスト](/oshi-katsu-guide/budget/2026/12/21/household-memo-checklist.html)
+- [チケットの転売・詐欺に遭わないためのチェックリスト](/oshi-katsu-guide/budget/2026/12/21/ticket-resale-scam-checklist.html)

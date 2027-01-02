@@ -31,6 +31,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [ランダムグッズは買わなくていい？9割が嫌いな理由と付き合い方](/oshi-katsu-guide/goods/2027/01/01/blind-goods-buy-or-not-guide.html)
-- [ぬい活入門：推しぬいとの外出と着せ替えの楽しみ方](/oshi-katsu-guide/goods/2026/12/22/nuikatsu-introduction.html)
-- [ガチャガチャの推し活グッズと無理のない予算の考え方](/oshi-katsu-guide/goods/2026/12/22/gacha-goods-budget-guide.html)
+- [ランダムグッズは買わなくていい？9割が嫌いな理由と付き合い方](/oshi-katsu-guide/goods/2026/12/31/blind-goods-buy-or-not-guide.html)
+- [ぬい活入門：推しぬいとの外出と着せ替えの楽しみ方](/oshi-katsu-guide/goods/2026/12/21/nuikatsu-introduction.html)
+- [ガチャガチャの推し活グッズと無理のない予算の考え方](/oshi-katsu-guide/goods/2026/12/21/gacha-goods-budget-guide.html)

@@ -40,6 +40,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [缶バッジ整理は3分類から｜傷つけずに探しやすくする収納4タイプと並べ替え手順](/oshi-katsu-guide/goods/2026/12/22/badge-acrylic-organize-checklist.html)
-- [ぬいぐるみ系グッズのお手入れチェックリスト](/oshi-katsu-guide/goods/2026/12/22/plush-care-checklist.html)
-- [先行予約でグッズを買う段取りチェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-preorder-checklist.html)
+- [缶バッジ整理は3分類から｜傷つけずに探しやすくする収納4タイプと並べ替え手順](/oshi-katsu-guide/goods/2026/12/21/badge-acrylic-organize-checklist.html)
+- [ぬいぐるみ系グッズのお手入れチェックリスト](/oshi-katsu-guide/goods/2026/12/21/plush-care-checklist.html)
+- [先行予約でグッズを買う段取りチェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-preorder-checklist.html)

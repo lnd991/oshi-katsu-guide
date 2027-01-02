@@ -43,6 +43,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [痛バはクリア？痛板？シート？タイプ別の選び分け](/oshi-katsu-guide/goods/2026/12/22/itabag-types-compared.html)
-- [グッズは飾る？しまう？部屋に馴染ませる使い分け](/oshi-katsu-guide/goods/2026/12/22/goods-display-vs-storage.html)
-- [グッズを「長持ちさせる」ための環境管理](/oshi-katsu-guide/goods/2026/12/22/goods-storage-environment.html)
+- [痛バはクリア？痛板？シート？タイプ別の選び分け](/oshi-katsu-guide/goods/2026/12/21/itabag-types-compared.html)
+- [グッズは飾る？しまう？部屋に馴染ませる使い分け](/oshi-katsu-guide/goods/2026/12/21/goods-display-vs-storage.html)
+- [グッズを「長持ちさせる」ための環境管理](/oshi-katsu-guide/goods/2026/12/21/goods-storage-environment.html)

@@ -28,10 +28,10 @@ affiliate: false
 
 グッズは所有より付き合い方で長持ちします。選ぶ、保つ、手入れする、手放す。この循環を回せれば、部屋も気持ちもすっきりして、推しとの時間はもっと豊かになります。
 
-保管環境の具体的な整え方は、[グッズを「長持ちさせる」ための環境管理](/oshi-katsu-guide/goods/2026/12/22/goods-storage-environment.html)にまとめています。
+保管環境の具体的な整え方は、[グッズを「長持ちさせる」ための環境管理](/oshi-katsu-guide/goods/2026/12/21/goods-storage-environment.html)にまとめています。
 
 ## あわせて読みたい
 
-- [ぬいぐるみ系グッズのお手入れチェックリスト](/oshi-katsu-guide/goods/2026/12/22/plush-care-checklist.html)
-- [グッズを「長持ちさせる」ための環境管理](/oshi-katsu-guide/goods/2026/12/22/goods-storage-environment.html)
-- [ガチャガチャの推し活グッズと無理のない予算の考え方](/oshi-katsu-guide/goods/2026/12/22/gacha-goods-budget-guide.html)
+- [ぬいぐるみ系グッズのお手入れチェックリスト](/oshi-katsu-guide/goods/2026/12/21/plush-care-checklist.html)
+- [グッズを「長持ちさせる」ための環境管理](/oshi-katsu-guide/goods/2026/12/21/goods-storage-environment.html)
+- [ガチャガチャの推し活グッズと無理のない予算の考え方](/oshi-katsu-guide/goods/2026/12/21/gacha-goods-budget-guide.html)

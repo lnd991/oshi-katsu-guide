@@ -40,6 +40,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [ランダムグッズは買わなくていい？9割が嫌いな理由と付き合い方](/oshi-katsu-guide/goods/2027/01/01/blind-goods-buy-or-not-guide.html)
-- [グッズ販売列の「整理番号」と在庫状況についてのQ&A](/oshi-katsu-guide/live/2026/12/22/live-goods-line-qna.html)
-- [グッズを「長持ちさせる」ための環境管理](/oshi-katsu-guide/goods/2026/12/22/goods-storage-environment.html)
+- [ランダムグッズは買わなくていい？9割が嫌いな理由と付き合い方](/oshi-katsu-guide/goods/2026/12/31/blind-goods-buy-or-not-guide.html)
+- [グッズ販売列の「整理番号」と在庫状況についてのQ&A](/oshi-katsu-guide/live/2026/12/21/live-goods-line-qna.html)
+- [グッズを「長持ちさせる」ための環境管理](/oshi-katsu-guide/goods/2026/12/21/goods-storage-environment.html)

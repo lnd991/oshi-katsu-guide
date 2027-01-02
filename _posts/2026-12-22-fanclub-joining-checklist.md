@@ -41,6 +41,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [店頭・コンビニ発券の受け取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-counter-pickup-checklist.html)
-- [チケットのキャンセル・変更と公演中止・延期時の対応チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-cancellation-checklist.html)
-- [チケット申込の前に確認することチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-ordering-checklist.html)
+- [店頭・コンビニ発券の受け取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/ticket-counter-pickup-checklist.html)
+- [チケットのキャンセル・変更と公演中止・延期時の対応チェックリスト](/oshi-katsu-guide/ticket/2026/12/21/ticket-cancellation-checklist.html)
+- [チケット申込の前に確認することチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/ticket-ordering-checklist.html)

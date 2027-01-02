@@ -35,6 +35,6 @@ affiliate_advertiser: "楽天市場"
 
 ## あわせて読みたい
 
-- [推し活アカウントは分けるべき？判断基準7項目と、分けるときの事故防止5ルール](/oshi-katsu-guide/record/2026/12/22/record-sns-separation.html)
-- [2027年の推し活予算の立て方（年始の3段取り）](/oshi-katsu-guide/budget/2027/01/01/oshikatsu-budget-2027-guide.html)
-- [推し活アプリ・専用カレンダーの選び方](/oshi-katsu-guide/record/2027/01/01/oshi-app-calendar-guide.html)
+- [推し活アカウントは分けるべき？判断基準7項目と、分けるときの事故防止5ルール](/oshi-katsu-guide/record/2026/12/21/record-sns-separation.html)
+- [2027年の推し活予算の立て方（年始の3段取り）](/oshi-katsu-guide/budget/2026/12/31/oshikatsu-budget-2027-guide.html)
+- [推し活アプリ・専用カレンダーの選び方](/oshi-katsu-guide/record/2026/12/31/oshi-app-calendar-guide.html)

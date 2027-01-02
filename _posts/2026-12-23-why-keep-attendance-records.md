@@ -30,6 +30,6 @@ affiliate_advertiser: "楽天市場"
 
 ## あわせて読みたい
 
-- [参戦記録は当日の5分、月1回振り返るつけ方](/oshi-katsu-guide/record/2026/12/22/attendance-record-checklist.html)
-- [参戦記録を「振り返る」ことのメリットと次のチケット申込への活用法](/oshi-katsu-guide/record/2026/12/22/record-reuse.html)
-- [推し納め・推し始めの過ごし方（年末年始のおうち推し活）](/oshi-katsu-guide/record/2027/01/01/oshi-osame-oshi-hajime-guide.html)
+- [参戦記録は当日の5分、月1回振り返るつけ方](/oshi-katsu-guide/record/2026/12/21/attendance-record-checklist.html)
+- [参戦記録を「振り返る」ことのメリットと次のチケット申込への活用法](/oshi-katsu-guide/record/2026/12/21/record-reuse.html)
+- [推し納め・推し始めの過ごし方（年末年始のおうち推し活）](/oshi-katsu-guide/record/2026/12/31/oshi-osame-oshi-hajime-guide.html)

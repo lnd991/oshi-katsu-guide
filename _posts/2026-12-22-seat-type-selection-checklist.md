@@ -38,6 +38,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [友人と一緒に申し込むときの段取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/group-ordering-checklist.html)
-- [座席が見えるか事前確認するチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/seat-visibility-checklist.html)
-- [公式アカウントと会員登録の準備チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/official-account-registration-checklist.html)
+- [友人と一緒に申し込むときの段取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/group-ordering-checklist.html)
+- [座席が見えるか事前確認するチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/seat-visibility-checklist.html)
+- [公式アカウントと会員登録の準備チェックリスト](/oshi-katsu-guide/ticket/2026/12/21/official-account-registration-checklist.html)

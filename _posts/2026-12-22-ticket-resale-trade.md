@@ -56,6 +56,6 @@ SNSや掲示板で、直接相手を探してチケットを譲り合う形式�
 
 ## あわせて読みたい
 
-- [公式リセールが増える背景と定価取引の広がり](/oshi-katsu-guide/ticket/2026/12/22/official-resale-growth.html)
-- [電子チケットと紙チケットの違い](/oshi-katsu-guide/ticket/2026/12/22/ticket-electronic-vs-paper.html)
-- [チケットを「余らせず使いきる」ための同行者・スケジュール調整](/oshi-katsu-guide/ticket/2026/12/22/ticket-companion-schedule.html)
+- [公式リセールが増える背景と定価取引の広がり](/oshi-katsu-guide/ticket/2026/12/21/official-resale-growth.html)
+- [電子チケットと紙チケットの違い](/oshi-katsu-guide/ticket/2026/12/21/ticket-electronic-vs-paper.html)
+- [チケットを「余らせず使いきる」ための同行者・スケジュール調整](/oshi-katsu-guide/ticket/2026/12/21/ticket-companion-schedule.html)

@@ -38,6 +38,6 @@ SNS発信は推し活の楽しみの1つですが、決めておいたルール�
 
 ## あわせて読みたい
 
-- [1年の推し活を振り返る年末記録チェックリスト](/oshi-katsu-guide/record/2026/12/22/year-end-review-checklist.html)
-- [推し活の目標設定チェックリスト](/oshi-katsu-guide/record/2026/12/22/fan-goals-checklist.html)
-- [記録ノートのバックアップと保管チェックリスト](/oshi-katsu-guide/record/2026/12/22/record-backup-checklist.html)
+- [1年の推し活を振り返る年末記録チェックリスト](/oshi-katsu-guide/record/2026/12/21/year-end-review-checklist.html)
+- [推し活の目標設定チェックリスト](/oshi-katsu-guide/record/2026/12/21/fan-goals-checklist.html)
+- [記録ノートのバックアップと保管チェックリスト](/oshi-katsu-guide/record/2026/12/21/record-backup-checklist.html)

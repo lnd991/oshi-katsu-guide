@@ -37,6 +37,6 @@ affiliate_advertiser: "楽天市場"
 
 ## あわせて読みたい
 
-- [ぬい活入門：推しぬいとの外出と着せ替えの楽しみ方](/oshi-katsu-guide/goods/2026/12/22/nuikatsu-introduction.html)
-- [ファン仲間への推し活ギフトの選び方](/oshi-katsu-guide/goods/2026/12/22/fan-gift-guide.html)
-- [グッズ収納アイテムのタイプ別の使い分け](/oshi-katsu-guide/goods/2026/12/23/goods-storage-types-compared.html)
+- [ぬい活入門：推しぬいとの外出と着せ替えの楽しみ方](/oshi-katsu-guide/goods/2026/12/21/nuikatsu-introduction.html)
+- [ファン仲間への推し活ギフトの選び方](/oshi-katsu-guide/goods/2026/12/21/fan-gift-guide.html)
+- [グッズ収納アイテムのタイプ別の使い分け](/oshi-katsu-guide/goods/2026/12/22/goods-storage-types-compared.html)

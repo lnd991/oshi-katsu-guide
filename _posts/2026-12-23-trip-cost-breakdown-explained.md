@@ -36,6 +36,6 @@ affiliate_advertiser: "楽天市場"
 
 ## あわせて読みたい
 
-- [遠征費の平均5.9万円、新幹線とホテルはパック？個別？](/oshi-katsu-guide/budget/2026/12/22/expedition-cost-average-pack-guide.html)
-- [高額グッズ・チケット購入前の「1週間ルール」と冷静判断の考え方](/oshi-katsu-guide/budget/2026/12/22/budget-one-week-rule.html)
-- [ファンクラブ会費の相場と継続を判断する考え方](/oshi-katsu-guide/budget/2026/12/22/fanclub-fee-guide.html)
+- [遠征費の平均5.9万円、新幹線とホテルはパック？個別？](/oshi-katsu-guide/budget/2026/12/21/expedition-cost-average-pack-guide.html)
+- [高額グッズ・チケット購入前の「1週間ルール」と冷静判断の考え方](/oshi-katsu-guide/budget/2026/12/21/budget-one-week-rule.html)
+- [ファンクラブ会費の相場と継続を判断する考え方](/oshi-katsu-guide/budget/2026/12/21/fanclub-fee-guide.html)

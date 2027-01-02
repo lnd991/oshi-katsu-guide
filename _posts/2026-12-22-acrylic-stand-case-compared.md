@@ -49,6 +49,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [グッズの持ち歩き用ポーチの準備チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-pouch-checklist.html)
-- [缶バッジ整理は3分類から｜傷つけずに探しやすくする収納4タイプと並べ替え手順](/oshi-katsu-guide/goods/2026/12/22/badge-acrylic-organize-checklist.html)
-- [現場からグッズを安全に持ち帰るチェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-transport-checklist.html)
+- [グッズの持ち歩き用ポーチの準備チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-pouch-checklist.html)
+- [缶バッジ整理は3分類から｜傷つけずに探しやすくする収納4タイプと並べ替え手順](/oshi-katsu-guide/goods/2026/12/21/badge-acrylic-organize-checklist.html)
+- [現場からグッズを安全に持ち帰るチェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-transport-checklist.html)
