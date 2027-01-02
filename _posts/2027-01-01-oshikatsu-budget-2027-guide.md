@@ -33,4 +33,4 @@ affiliate_advertiser: "楽天市場"
 
 - [平均21万円と中央値4万円の違いで読む推し活支出](/oshi-katsu-guide/budget/2026/12/21/oshi-activity-average-spending.html)
 - [推し活と「家族・友人」との付き合い方・説明の仕方](/oshi-katsu-guide/budget/2026/12/21/budget-family-friends.html)
-- [推し活の衝動買い、意志力ではなく4つの仕組みで防ぐ](/oshi-katsu-guide/budget/2026/12/21/impulse-control-checklist.html)
+- [衝動買い、我慢する？仕組みで防ぐ？4つのブレーキ](/oshi-katsu-guide/budget/2026/12/21/impulse-control-checklist.html)

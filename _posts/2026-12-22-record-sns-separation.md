@@ -50,6 +50,6 @@ SNSで推し活の発信を始めるとき、「推し活専用アカウント�
 
 ## あわせて読みたい
 
-- [SNS発信の段取りとルール決めチェックリスト](/oshi-katsu-guide/record/2026/12/21/sns-posting-rules-checklist.html)
+- [推し活SNS、投稿する？しない？自分ルールの決め方](/oshi-katsu-guide/record/2026/12/21/sns-posting-rules-checklist.html)
 - [推し活を始める前に考えておきたいこと](/oshi-katsu-guide/record/2026/12/22/before-starting-oshikatsu.html)
 - [参戦記録を「振り返る」ことのメリットと次のチケット申込への活用法](/oshi-katsu-guide/record/2026/12/21/record-reuse.html)

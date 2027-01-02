@@ -83,6 +83,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [交通手段と宿の比較手順チェックリスト](/oshi-katsu-guide/budget/2026/12/21/transport-hotel-compare-checklist.html)
+- [遠征の交通と宿、安さ？近さ？比較の優先順位](/oshi-katsu-guide/budget/2026/12/21/transport-hotel-compare-checklist.html)
 - [推し活費の家計メモのつけ方チェックリスト](/oshi-katsu-guide/budget/2026/12/21/household-memo-checklist.html)
 - [転売チケット、安全？怪しい取引を見分ける17項目](/oshi-katsu-guide/budget/2026/12/21/ticket-resale-scam-checklist.html)

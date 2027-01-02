@@ -80,4 +80,4 @@ affiliate: false
 
 - [友人と一緒にチケット申込、揉めない段取りの決め方](/oshi-katsu-guide/ticket/2026/12/21/group-ordering-checklist.html)
 - [座席が見えるか事前確認するチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/seat-visibility-checklist.html)
-- [公式アカウントと会員登録の準備チェックリスト](/oshi-katsu-guide/ticket/2026/12/21/official-account-registration-checklist.html)
+- [公式アカウント登録、申込直前に慌てない準備](/oshi-katsu-guide/ticket/2026/12/21/official-account-registration-checklist.html)

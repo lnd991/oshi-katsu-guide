@@ -44,4 +44,4 @@ affiliate: false
 
 - [チケット申込前に確認！13項目で申し込みを失敗しない](/oshi-katsu-guide/ticket/2026/12/21/ticket-ordering-checklist.html)
 - [抽選に外れたら次は何する？次の一手の選び方](/oshi-katsu-guide/ticket/2026/12/21/lottery-fallback-checklist.html)
-- [受付メール、また見逃し？通知管理の整え方](/oshi-katsu-guide/ticket/2026/12/21/entry-notification-checklist.html)
+- [受付メール見逃し、通知はどう分ける？管理の整え方](/oshi-katsu-guide/ticket/2026/12/21/entry-notification-checklist.html)

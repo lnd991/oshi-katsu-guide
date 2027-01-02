@@ -46,4 +46,4 @@ affiliate_advertiser: "楽天市場"
 
 - [使わなくなったグッズを手放すときのチェックリスト](/oshi-katsu-guide/budget/2026/12/21/declutter-goods-checklist.html)
 - [ファンクラブ会費と更新月の管理チェックリスト](/oshi-katsu-guide/budget/2026/12/21/fanclub-renewal-checklist.html)
-- [特典会・お見送り会の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/21/benefit-event-checklist.html)
+- [特典会・お見送り会、当日慌てない段取りと心構え](/oshi-katsu-guide/live/2026/12/21/benefit-event-checklist.html)

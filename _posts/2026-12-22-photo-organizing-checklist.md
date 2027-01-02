@@ -82,6 +82,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [参戦履歴の振り返り、1年分を一覧表にまとめる](/oshi-katsu-guide/record/2026/12/21/attendance-history-table-checklist.html)
-- [推し活の目標設定チェックリスト](/oshi-katsu-guide/record/2026/12/21/fan-goals-checklist.html)
-- [推し活の予定カレンダーづくりチェックリスト](/oshi-katsu-guide/record/2026/12/21/fan-calendar-checklist.html)
+- [参戦履歴、1年分を1枚に。あとで効く一覧表の作り方](/oshi-katsu-guide/record/2026/12/21/attendance-history-table-checklist.html)
+- [推し活の目標、立てる？立てない？無理のない決め方](/oshi-katsu-guide/record/2026/12/21/fan-goals-checklist.html)
+- [推し活カレンダー、申込締切を逃さない入れ方](/oshi-katsu-guide/record/2026/12/21/fan-calendar-checklist.html)

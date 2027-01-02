@@ -62,4 +62,4 @@ redirect_from:
 
 - [遠征ライブで体調を崩さないための準備と当日の対策](/oshi-katsu-guide/live/2026/12/21/health-preparation-checklist.html)
 - [会場ルール、確認した？撮影・持ち込みの事前チェック](/oshi-katsu-guide/live/2026/12/21/venue-rules-checklist.html)
-- [特典会・お見送り会の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/21/benefit-event-checklist.html)
+- [特典会・お見送り会、当日慌てない段取りと心構え](/oshi-katsu-guide/live/2026/12/21/benefit-event-checklist.html)

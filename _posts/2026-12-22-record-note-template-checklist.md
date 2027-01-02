@@ -47,6 +47,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [参戦記録は当日の5分、月1回振り返るつけ方](/oshi-katsu-guide/record/2026/12/21/attendance-record-checklist.html)
-- [参戦履歴の振り返り、1年分を一覧表にまとめる](/oshi-katsu-guide/record/2026/12/21/attendance-history-table-checklist.html)
+- [参戦記録、書く？書かない？当日5分で残す最低限](/oshi-katsu-guide/record/2026/12/21/attendance-record-checklist.html)
+- [参戦履歴、1年分を1枚に。あとで効く一覧表の作り方](/oshi-katsu-guide/record/2026/12/21/attendance-history-table-checklist.html)
 - [チケット申込の記録、残してる？締切と入金忘れを防ぐ記録項目10と見直し3タイミング](/oshi-katsu-guide/record/2026/12/21/application-history-checklist.html)

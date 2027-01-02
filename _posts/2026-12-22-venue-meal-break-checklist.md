@@ -47,4 +47,4 @@ affiliate: false
 
 - [遠征の段取り、何から？公演前からの19の確認](/oshi-katsu-guide/live/2026/12/21/trip-planning-checklist.html)
 - [現場での人間関係とマナーの準備チェックリスト](/oshi-katsu-guide/live/2026/12/21/venue-etiquette-checklist.html)
-- [特典会・お見送り会の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/21/benefit-event-checklist.html)
+- [特典会・お見送り会、当日慌てない段取りと心構え](/oshi-katsu-guide/live/2026/12/21/benefit-event-checklist.html)

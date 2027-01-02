@@ -45,6 +45,6 @@ affiliate_advertiser: "楽天市場"
 
 ## あわせて読みたい
 
-- [遠征記録と費用の記録チェックリスト](/oshi-katsu-guide/record/2026/12/21/trip-log-checklist.html)
-- [月1回の推し活ふりかえりチェックリスト](/oshi-katsu-guide/record/2026/12/21/monthly-review-checklist.html)
+- [遠征記録、費用まで残す？次回の予算が楽になる残し方](/oshi-katsu-guide/record/2026/12/21/trip-log-checklist.html)
+- [月末30分、使いすぎ？疲れすぎ？推し活ふりかえりの型](/oshi-katsu-guide/record/2026/12/21/monthly-review-checklist.html)
 - [推し納め・推し始めの過ごし方（年末年始のおうち推し活）](/oshi-katsu-guide/record/2026/12/31/oshi-osame-oshi-hajime-guide.html)
