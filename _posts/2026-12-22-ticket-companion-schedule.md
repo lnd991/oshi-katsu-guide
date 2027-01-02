@@ -3,9 +3,7 @@ title: チケットを「余らせず使いきる」ための同行者・スケ�
 description: 当選後の友人調整、行けなくなった時の対応、チケットの譲り方のマナーなど、チケットを無駄にしないためのQ&A形式で解説します。
 category: ticket
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/zebrand-shop/2bjni3vyu1.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 チケットに当選した後、「友人との予定が合わない」「急に行けなくなった」といった場面に直面することがあります。チケットを無駄にせず、スムーズに調整するためのポイントをQ&A形式でまとめます。

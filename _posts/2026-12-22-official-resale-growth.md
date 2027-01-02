@@ -3,9 +3,7 @@ title: 公式リセールが増える背景と定価取引の広がり
 description: 公式リセール・チケットトレードの対象公演が増えている背景を解説します。主催者側の事情と、ファンが公式制度を使うメリットをまとめます。
 category: ticket
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/hatuki/hbk0094329.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 最近では、公式のリセール（チケットトレード）に対応する公演が増えています。行けなくなったチケットを定価で手放せる仕組みとして注目されていますが、なぜ増えているのでしょうか。背景を整理します。

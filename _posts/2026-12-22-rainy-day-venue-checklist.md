@@ -42,4 +42,4 @@ affiliate: false
 
 - [夏の暑い日の現場対策チェックリスト](/oshi-katsu-guide/live/2026/12/21/summer-venue-checklist.html)
 - [ライブ当日の時間配分チェックリスト](/oshi-katsu-guide/live/2026/12/21/show-day-timing-checklist.html)
-- [初ライブの持ち物チェックリスト](/oshi-katsu-guide/live/2026/12/21/first-live-packing-checklist.html)
+- [初ライブの持ち物、当日朝と会場で確認する17の項目](/oshi-katsu-guide/live/2026/12/21/first-live-packing-checklist.html)

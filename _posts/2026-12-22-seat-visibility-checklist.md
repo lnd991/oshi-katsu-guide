@@ -3,9 +3,7 @@ title: "座席が見えるか事前確認するチェックリスト"
 description: "申し込み前に座席の見え方を調べ、後悔しない席選びをするためのチェックリスト。"
 category: ticket
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/hatuki/hbk0094329.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 同じ会場でも、席の場所で見え方は大きく変わります。申し込みの前に会場の情報を調べておくと、席種選びの後悔を減らせます。
@@ -43,6 +41,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [チケット申込の前に確認することチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/ticket-ordering-checklist.html)
+- [チケット申込前に確認！13項目で申し込みを失敗しない](/oshi-katsu-guide/ticket/2026/12/21/ticket-ordering-checklist.html)
 - [友人と一緒に申し込むときの段取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/group-ordering-checklist.html)
 - [当選メールとフィッシングの見分けチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/winner-email-safety-checklist.html)

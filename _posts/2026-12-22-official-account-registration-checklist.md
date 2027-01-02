@@ -3,9 +3,7 @@ title: "公式アカウントと会員登録の準備チェックリスト"
 description: "チケット受付に備えて公式会員登録とアカウント準備を整えるためのチェックリスト。"
 category: ticket
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/zebrand-shop/2bjni3vyu1.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 先行受付は会員登録が済んでいないとそもそも応募できません。ツアー発表の前に、準備を整えておくと安心です。
@@ -38,6 +36,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [受付メールと通知の管理チェックリスト](/oshi-katsu-guide/ticket/2026/12/21/entry-notification-checklist.html)
+- [受付メール、また見逃し？通知管理の整え方](/oshi-katsu-guide/ticket/2026/12/21/entry-notification-checklist.html)
 - [抽選に外れたら次は何する？次の一手を13のチェック項目で整理](/oshi-katsu-guide/ticket/2026/12/21/lottery-fallback-checklist.html)
 - [席種と料金の選び方チェックリスト](/oshi-katsu-guide/ticket/2026/12/21/seat-type-selection-checklist.html)

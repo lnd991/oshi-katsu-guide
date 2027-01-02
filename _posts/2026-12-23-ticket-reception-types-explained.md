@@ -68,5 +68,5 @@ A. 公式のリセール以外の個人売買は規約違反やトラブルの�
 ## あわせて読みたい
 
 - [チケット申込後の「待機期間」の過ごし方](/oshi-katsu-guide/ticket/2026/12/21/ticket-waiting-period.html)
-- [チケット申込の前に確認することチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/ticket-ordering-checklist.html)
+- [チケット申込前に確認！13項目で申し込みを失敗しない](/oshi-katsu-guide/ticket/2026/12/21/ticket-ordering-checklist.html)
 - [チケットトレード・リセールのトラブル事例と安全なやり取り](/oshi-katsu-guide/ticket/2026/12/21/ticket-resale-trade.html)

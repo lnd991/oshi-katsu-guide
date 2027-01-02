@@ -26,6 +26,6 @@ affiliate_advertiser: "楽天市場"
 
 ## あわせて読みたい
 
-- [ファン仲間への推し活ギフトの選び方](/oshi-katsu-guide/goods/2026/12/21/fan-gift-guide.html)
+- [ファン仲間へのギフト、現場渡し？郵送？選び方と渡し方](/oshi-katsu-guide/goods/2026/12/21/fan-gift-guide.html)
 - [ランダムグッズは買わなくていい？9割が嫌いな理由と付き合い方](/oshi-katsu-guide/goods/2026/12/31/blind-goods-buy-or-not-guide.html)
 - [推し活グッズの流通変化：イベントだけじゃない買い方](/oshi-katsu-guide/goods/2026/12/21/goods-distribution-changes.html)

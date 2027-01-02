@@ -37,4 +37,4 @@ affiliate: false
 
 - [グッズを飾る棚と展示の準備チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-display-checklist.html)
 - [グッズを長く楽しむための考え方](/oshi-katsu-guide/goods/2026/12/22/enjoy-goods-long-term.html)
-- [グッズを買う前に確認することチェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-buying-checklist.html)
+- [グッズ、今すぐ買う？あとで買う？後悔しない17の項目](/oshi-katsu-guide/goods/2026/12/21/goods-buying-checklist.html)

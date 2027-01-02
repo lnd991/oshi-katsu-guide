@@ -30,4 +30,4 @@ A. ゲートでスタッフが本人確認を行う場合があります。身�
 
 - [Xでのチケット詐欺の手口と見分け方Q&A](/oshi-katsu-guide/ticket/2026/12/21/ticket-scam-on-x-qa.html)
 - [チケットを「余らせず使いきる」ための同行者・スケジュール調整](/oshi-katsu-guide/ticket/2026/12/21/ticket-companion-schedule.html)
-- [当選後の支払いと入場準備チェックリスト](/oshi-katsu-guide/ticket/2026/12/21/payment-and-entry-checklist.html)
+- [当選、支払いと入場は何から？進める16のチェック項目](/oshi-katsu-guide/ticket/2026/12/21/payment-and-entry-checklist.html)

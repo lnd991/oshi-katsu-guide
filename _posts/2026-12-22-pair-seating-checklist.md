@@ -3,9 +3,7 @@ title: 連番？ペア席？隣で観るための16のチェック項目
 description: "友人や家族と並んで観るための、申込時と当日の確認項目を整理します。"
 category: ticket
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/zebrand-shop/2bjni3vyu1.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 友人や家族と並んで観たいときは、申込方法と同行者情報の登録がポイントになります。連番になるかどうかは公演や席種のルール次第なので、事前の確認が大切です。
@@ -44,5 +42,5 @@ affiliate_advertiser: "Yahoo!ショッピング"
 ## あわせて読みたい
 
 - [当選メールとフィッシングの見分けチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/winner-email-safety-checklist.html)
-- [チケット申込の前に確認することチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/ticket-ordering-checklist.html)
+- [チケット申込前に確認！13項目で申し込みを失敗しない](/oshi-katsu-guide/ticket/2026/12/21/ticket-ordering-checklist.html)
 - [店頭・コンビニ発券の受け取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/21/ticket-counter-pickup-checklist.html)

@@ -3,9 +3,7 @@ title: "席種と料金の選び方チェックリスト"
 description: "チケット申込時に席種と料金を後悔なく選ぶためのチェックリスト。"
 category: ticket
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/zebrand-shop/2bjni3vyu1.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 申込画面での席種選びは、時間がない中で決めることが多いもの。あらかじめ基準を決めておくと迷いません。
