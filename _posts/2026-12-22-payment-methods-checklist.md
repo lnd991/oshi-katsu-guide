@@ -45,4 +45,4 @@ affiliate_advertiser: "楽天市場"
 
 - [転売チケット、安全？怪しい取引を見分ける17項目](/oshi-katsu-guide/budget/2026/12/21/ticket-resale-scam-checklist.html)
 - [推し活と生活のバランス見直しチェックリスト](/oshi-katsu-guide/budget/2026/12/21/life-balance-checklist.html)
-- [遠征費の節約アイデアを評価するチェックリスト](/oshi-katsu-guide/budget/2026/12/21/trip-saving-checklist.html)
+- [遠征費、どこを削る？交通・宿泊・現地の節約ポイント](/oshi-katsu-guide/budget/2026/12/21/trip-saving-checklist.html)

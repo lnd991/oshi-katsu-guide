@@ -37,6 +37,6 @@ affiliate_advertiser: "楽天市場"
 
 ## あわせて読みたい
 
-- [先行予約でグッズを買う段取りチェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-preorder-checklist.html)
+- [グッズ先行予約、逃さない段取りと買いすぎ防止](/oshi-katsu-guide/goods/2026/12/21/goods-preorder-checklist.html)
 - [コレクションの写真台帳づくりチェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-catalog-checklist.html)
-- [通販グッズの届き具合と初期不良の確認チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-delivery-inspection-checklist.html)
+- [通販グッズ、届いたらまず何を確認？初期不良の点検手順](/oshi-katsu-guide/goods/2026/12/21/goods-delivery-inspection-checklist.html)

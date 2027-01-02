@@ -44,5 +44,5 @@ affiliate_advertiser: "Yahoo!ショッピング"
 ## あわせて読みたい
 
 - [現場からグッズを安全に持ち帰るチェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-transport-checklist.html)
-- [グッズの在庫と重複を防ぐ記録チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-inventory-checklist.html)
+- [同じグッズ、また買ってしまった？重複を防ぐ記録のつけ方](/oshi-katsu-guide/goods/2026/12/21/goods-inventory-checklist.html)
 - [現場限定グッズと常設グッズの見分け方チェックリスト](/oshi-katsu-guide/goods/2026/12/21/limited-vs-regular-goods-checklist.html)

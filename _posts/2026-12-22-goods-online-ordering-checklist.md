@@ -43,6 +43,6 @@ affiliate_cta: "グッズ制作【オリジナルファクトリー】を見る 
 
 ## あわせて読みたい
 
-- [通販グッズの届き具合と初期不良の確認チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-delivery-inspection-checklist.html)
+- [通販グッズ、届いたらまず何を確認？初期不良の点検手順](/oshi-katsu-guide/goods/2026/12/21/goods-delivery-inspection-checklist.html)
 - [グッズ、今すぐ買う？あとで買う？後悔しない17の項目](/oshi-katsu-guide/goods/2026/12/21/goods-buying-checklist.html)
 - [グッズを飾る棚と展示の準備チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-display-checklist.html)

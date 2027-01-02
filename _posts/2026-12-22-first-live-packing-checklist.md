@@ -71,5 +71,5 @@ affiliate_advertiser: "Yahoo!ショッピング"
 ## あわせて読みたい
 
 - [雨の日のライブ、びしょ濡れになる？チェック項目16個](/oshi-katsu-guide/live/2026/12/21/rainy-day-venue-checklist.html)
-- [初めての会場でのアクセス確認チェックリスト](/oshi-katsu-guide/live/2026/12/21/venue-access-checklist.html)
-- [会場ルールの確認方法チェックリスト](/oshi-katsu-guide/live/2026/12/21/venue-rules-checklist.html)
+- [初めての会場、アクセス確認は済んだ？当日の移動計画](/oshi-katsu-guide/live/2026/12/21/venue-access-checklist.html)
+- [会場ルール、確認した？撮影・持ち込みの事前チェック](/oshi-katsu-guide/live/2026/12/21/venue-rules-checklist.html)

@@ -71,4 +71,4 @@ affiliate_cta: "推しグッズ定期便【サプライズボックス】を見�
 
 - [通販でグッズを買うときの確認チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-online-ordering-checklist.html)
 - [グッズを飾る棚と展示の準備チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-display-checklist.html)
-- [通販グッズの届き具合と初期不良の確認チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-delivery-inspection-checklist.html)
+- [通販グッズ、届いたらまず何を確認？初期不良の点検手順](/oshi-katsu-guide/goods/2026/12/21/goods-delivery-inspection-checklist.html)

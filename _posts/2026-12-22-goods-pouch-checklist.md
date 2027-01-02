@@ -44,5 +44,5 @@ affiliate_advertiser: "Yahoo!ショッピング"
 ## あわせて読みたい
 
 - [グッズを飾る棚と展示の準備チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-display-checklist.html)
-- [グッズの梱包と発送の準備チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-shipping-checklist.html)
+- [グッズを郵送する前に、折れ・水濡れを防ぐ梱包の基本](/oshi-katsu-guide/goods/2026/12/21/goods-shipping-checklist.html)
 - [現場からグッズを安全に持ち帰るチェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-transport-checklist.html)

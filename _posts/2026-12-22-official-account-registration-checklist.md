@@ -37,5 +37,5 @@ affiliate: false
 ## あわせて読みたい
 
 - [受付メール、また見逃し？通知管理の整え方](/oshi-katsu-guide/ticket/2026/12/21/entry-notification-checklist.html)
-- [抽選に外れたら次は何する？次の一手を13のチェック項目で整理](/oshi-katsu-guide/ticket/2026/12/21/lottery-fallback-checklist.html)
-- [席種と料金の選び方チェックリスト](/oshi-katsu-guide/ticket/2026/12/21/seat-type-selection-checklist.html)
+- [抽選に外れたら次は何する？次の一手の選び方](/oshi-katsu-guide/ticket/2026/12/21/lottery-fallback-checklist.html)
+- [席種と料金、迷う？後悔しない選び方の判断材料](/oshi-katsu-guide/ticket/2026/12/21/seat-type-selection-checklist.html)

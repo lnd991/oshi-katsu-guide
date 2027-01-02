@@ -36,6 +36,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [グッズの在庫と重複を防ぐ記録チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-inventory-checklist.html)
-- [グッズの梱包と発送の準備チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-shipping-checklist.html)
+- [同じグッズ、また買ってしまった？重複を防ぐ記録のつけ方](/oshi-katsu-guide/goods/2026/12/21/goods-inventory-checklist.html)
+- [グッズを郵送する前に、折れ・水濡れを防ぐ梱包の基本](/oshi-katsu-guide/goods/2026/12/21/goods-shipping-checklist.html)
 - [コレクションの写真台帳づくりチェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-catalog-checklist.html)
