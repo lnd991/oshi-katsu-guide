@@ -71,6 +71,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [月ごとの費用まとめと翌月調整チェックリスト](/oshi-katsu-guide/budget/2026/12/21/monthly-expense-adjust-checklist.html)
+- [月末の推し活費、超えた？余った？翌月への回し方](/oshi-katsu-guide/budget/2026/12/21/monthly-expense-adjust-checklist.html)
 - [転売チケット、安全？怪しい取引を見分ける17項目](/oshi-katsu-guide/budget/2026/12/21/ticket-resale-scam-checklist.html)
 - [推し活費の家計メモのつけ方チェックリスト](/oshi-katsu-guide/budget/2026/12/21/household-memo-checklist.html)

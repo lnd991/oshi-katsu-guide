@@ -53,4 +53,4 @@ affiliate: false
 
 - [遠征ライブの「荷物の最小化」と持ち物選びの考え方](/oshi-katsu-guide/live/2026/12/21/live-expedition-packing.html)
 - [グッズ販売列の「整理番号」と在庫状況についてのQ&A](/oshi-katsu-guide/live/2026/12/21/live-goods-line-qna.html)
-- [聖地巡礼の歩き方とマナー](/oshi-katsu-guide/live/2026/12/31/seichi-junrei-guide.html)
+- [聖地巡礼、1日で何か所？無理のない回り方とマナー](/oshi-katsu-guide/live/2026/12/31/seichi-junrei-guide.html)

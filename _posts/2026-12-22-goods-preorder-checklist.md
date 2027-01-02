@@ -79,5 +79,5 @@ affiliate: false
 ## あわせて読みたい
 
 - [通販でグッズを買うときの確認チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-online-ordering-checklist.html)
-- [現場からグッズを安全に持ち帰るチェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-transport-checklist.html)
-- [グッズの持ち歩き用ポーチの準備チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-pouch-checklist.html)
+- [現場グッズ、折らずに持ち帰る？帰り道の段取り](/oshi-katsu-guide/goods/2026/12/21/goods-transport-checklist.html)
+- [グッズ持ち歩きポーチ、傷つけない入れ方の基本](/oshi-katsu-guide/goods/2026/12/21/goods-pouch-checklist.html)

@@ -79,6 +79,6 @@ affiliate: false
 
 ## あわせて読みたい
 
-- [受付メール、また見逃し？通知管理の整え方](/oshi-katsu-guide/ticket/2026/12/21/entry-notification-checklist.html)
-- [公式アカウントと会員登録の準備チェックリスト](/oshi-katsu-guide/ticket/2026/12/21/official-account-registration-checklist.html)
+- [受付メール見逃し、通知はどう分ける？管理の整え方](/oshi-katsu-guide/ticket/2026/12/21/entry-notification-checklist.html)
+- [公式アカウント登録、申込直前に慌てない準備](/oshi-katsu-guide/ticket/2026/12/21/official-account-registration-checklist.html)
 - [連番？ペア席？隣で観るための16のチェック項目](/oshi-katsu-guide/ticket/2026/12/21/pair-seating-checklist.html)

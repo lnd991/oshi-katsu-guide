@@ -84,6 +84,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [コレクションの写真台帳づくりチェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-catalog-checklist.html)
+- [グッズ台帳、作る？作らない？重複買いを防ぐ記録](/oshi-katsu-guide/goods/2026/12/21/goods-catalog-checklist.html)
 - [グッズを郵送する前に、折れ・水濡れを防ぐ梱包の基本](/oshi-katsu-guide/goods/2026/12/21/goods-shipping-checklist.html)
-- [現場限定グッズと常設グッズの見分け方チェックリスト](/oshi-katsu-guide/goods/2026/12/21/limited-vs-regular-goods-checklist.html)
+- [現場限定グッズ、買う？待つ？見分けと判断の基準](/oshi-katsu-guide/goods/2026/12/21/limited-vs-regular-goods-checklist.html)

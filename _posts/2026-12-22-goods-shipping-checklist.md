@@ -79,6 +79,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [グッズの持ち歩き用ポーチの準備チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-pouch-checklist.html)
+- [グッズ持ち歩きポーチ、傷つけない入れ方の基本](/oshi-katsu-guide/goods/2026/12/21/goods-pouch-checklist.html)
 - [同じグッズ、また買ってしまった？重複を防ぐ記録のつけ方](/oshi-katsu-guide/goods/2026/12/21/goods-inventory-checklist.html)
-- [グッズを飾る棚と展示の準備チェックリスト](/oshi-katsu-guide/goods/2026/12/21/goods-display-checklist.html)
+- [グッズを飾る棚、日焼けと落下を防ぐ置き方](/oshi-katsu-guide/goods/2026/12/21/goods-display-checklist.html)

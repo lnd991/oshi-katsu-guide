@@ -43,6 +43,6 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 ## あわせて読みたい
 
-- [交通手段と宿の比較手順チェックリスト](/oshi-katsu-guide/budget/2026/12/21/transport-hotel-compare-checklist.html)
+- [遠征の交通と宿、安さ？近さ？比較の優先順位](/oshi-katsu-guide/budget/2026/12/21/transport-hotel-compare-checklist.html)
 - [推し活と生活のバランス見直しチェックリスト](/oshi-katsu-guide/budget/2026/12/21/life-balance-checklist.html)
-- [月ごとの費用まとめと翌月調整チェックリスト](/oshi-katsu-guide/budget/2026/12/21/monthly-expense-adjust-checklist.html)
+- [月末の推し活費、超えた？余った？翌月への回し方](/oshi-katsu-guide/budget/2026/12/21/monthly-expense-adjust-checklist.html)
