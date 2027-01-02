@@ -3,9 +3,7 @@ title: "月1回の推し活ふりかえりチェックリスト"
 description: "月末に予算・参戦・体調を振り返って、翌月の計画に活かすチェックリスト。"
 category: record
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/goldstone/cardsleeve.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 推し活も、月1回のふりかえりがあると「気づいたら使いすぎ・疲れすぎ」を防げます。月末に30分だけ確認しましょう。
@@ -33,3 +31,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - ふりかえりは批判の場ではない。事実と感想を淡々と書けば十分
 - 費用はレシートがなくても、記憶とカード明細で概算してよい
 - 30分以上かけず、続けることを優先する
+
+## あわせて読みたい
+
+- [遠征記録と費用の記録チェックリスト](/oshi-katsu-guide/record/2026/12/22/trip-log-checklist.html)
+- [1年の推し活を振り返る年末記録チェックリスト](/oshi-katsu-guide/record/2026/12/22/year-end-review-checklist.html)
+- [推し活の「記録」をポートフォリオのようにまとめる方法](/oshi-katsu-guide/record/2026/12/22/record-portfolio.html)

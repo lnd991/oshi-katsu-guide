@@ -3,9 +3,7 @@ title: Xでのチケット詐欺の手口と見分け方Q&A
 description: X（旧Twitter）でチケットをやり取りする際の詐欺の手口と見分け方をQ&A形式で解説します。前金詐欺や画像転用などの典型手口と、回避の考え方です。
 category: ticket
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2581%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%2520%25E8%25A9%2590%25E6%25AC%25BA%2520X&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 XなどのSNSでチケットを譲り合う募集は身近ですが、詐欺被害も後を絶ちません。国民生活センターも注意喚起を発信しています。典型的な手口と見分け方をQ&A形式でまとめます。
@@ -34,3 +32,8 @@ A. 振込先やDMのスクリーンショットを保存し、決済会社や警
 
 チケットは、公式の販売ルートで購入するのが基本です。SNSでのやり取りは、リスクを理解した上で慎重に行ってください。
 
+## あわせて読みたい
+
+- [チケット料金も上がる時代の席種選びの考え方](/oshi-katsu-guide/ticket/2026/12/22/ticket-price-rise-seat-choice.html)
+- [チケットの顔認証が広がる理由と当日の準備Q&A](/oshi-katsu-guide/ticket/2026/12/22/ticket-face-authentication-qa.html)
+- [チケットを「余らせず使いきる」ための同行者・スケジュール調整](/oshi-katsu-guide/ticket/2026/12/22/ticket-companion-schedule.html)

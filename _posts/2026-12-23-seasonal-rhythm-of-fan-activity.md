@@ -3,9 +3,7 @@ title: "1年を通して推し活が盛り上がる時期の傾向"
 description: "年末年始から春・夏・年末までの、推し活が盛り上がりやすい時期の一般的な傾向を紹介します。"
 category: record
 date: 2026-12-23 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2589%258B%25E5%25B8%25B3%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 推し活には、一年を通して「盛り上がりの波」があります。推しやジャンルによって大きく異なりますが、一般的な傾向を知っておくと予定を立てやすくなります。予定を詰め込みすぎないためにも、波を意識しておきましょう。
@@ -33,3 +31,9 @@ affiliate_advertiser: "楽天市場"
 ## 波を自分なりに使う
 
 イベントの多い時期と静かな時期は交互に訪れることが多いです。静かな時期に記録を整理したりお金を貯めたりしておくと、盛り上がる時期を気持ちよく迎えられます。公式のスケジュールをこまめに確認し、自分のペースで波に乗りましょう。
+
+## あわせて読みたい
+
+- [推し納め・推し始めの過ごし方（年末年始のおうち推し活）](/oshi-katsu-guide/record/2027/01/01/oshi-osame-oshi-hajime-guide.html)
+- [卒業・活動休止の発表があった時の気持ちの整理の仕方](/oshi-katsu-guide/record/2026/12/22/graduation-announcement-coping.html)
+- [推し活アカウントは分けるべき？判断基準7項目と、分けるときの事故防止5ルール](/oshi-katsu-guide/record/2026/12/22/record-sns-separation.html)

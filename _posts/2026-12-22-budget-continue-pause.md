@@ -45,3 +45,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 推し活は「楽しむため」のものです。自分自身の生活とバランスを取りながら、無理のない範囲で続けていってください。
 
 （2026-12-24 17:37:00）
+
+## あわせて読みたい
+
+- [卒業・活動休止の発表があった時の気持ちの整理の仕方](/oshi-katsu-guide/record/2026/12/22/graduation-announcement-coping.html)
+- [推し活と「家族・友人」との付き合い方・説明の仕方](/oshi-katsu-guide/budget/2026/12/22/budget-family-friends.html)
+- [なぜ推し活に予算管理が必要と言われるのか](/oshi-katsu-guide/budget/2026/12/23/why-fan-budget-matters.html)

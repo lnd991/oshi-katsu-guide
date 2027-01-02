@@ -35,3 +35,9 @@ affiliate_cta: "推しグッズ定期便【サプライズボックス】を見�
 - 販売方法・制限は主催者の公式案内を必ず確認する
 - 転売目的の大量購入は規約違反になる可能性がある
 - 予算オーバーしそうなときは、次の現場用に残すくらいの余裕を持つ
+
+## あわせて読みたい
+
+- [通販でグッズを買うときの確認チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-online-ordering-checklist.html)
+- [グッズを飾る棚と展示の準備チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-display-checklist.html)
+- [通販グッズの届き具合と初期不良の確認チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-delivery-inspection-checklist.html)

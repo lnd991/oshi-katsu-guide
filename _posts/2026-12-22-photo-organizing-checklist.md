@@ -33,3 +33,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 - 撮影可否は会場・公演ごとに変わる。当日の公式案内が最優先
 - 有料の素材（公式写真など）の転載は規約を確認する
+
+## あわせて読みたい
+
+- [参戦履歴を一覧表にまとめるチェックリスト](/oshi-katsu-guide/record/2026/12/22/attendance-history-table-checklist.html)
+- [推し活の目標設定チェックリスト](/oshi-katsu-guide/record/2026/12/22/fan-goals-checklist.html)
+- [推し活の予定カレンダーづくりチェックリスト](/oshi-katsu-guide/record/2026/12/22/fan-calendar-checklist.html)

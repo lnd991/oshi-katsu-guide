@@ -39,3 +39,9 @@ affiliate_advertiser: "楽天市場"
 推し活の記録をポートフォリオのようにまとめることで、自分の推し活の歩みを振り返り、次のステップにつなげられます。無理のない範囲で、自分なりの記録方法を見つけてください。
 
 （2026-12-24 17:37:00）
+
+## あわせて読みたい
+
+- [参戦記録を「振り返る」ことのメリットと次のチケット申込への活用法](/oshi-katsu-guide/record/2026/12/22/record-reuse.html)
+- [月1回の推し活ふりかえりチェックリスト](/oshi-katsu-guide/record/2026/12/22/monthly-review-checklist.html)
+- [参戦履歴を一覧表にまとめるチェックリスト](/oshi-katsu-guide/record/2026/12/22/attendance-history-table-checklist.html)

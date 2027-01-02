@@ -1,11 +1,9 @@
 ---
-title: "雨の日の現場対策チェックリスト"
+title: 雨の日のライブ、びしょ濡れになる？チェック項目16個
 description: "雨の日のライブ・イベントで、荷物と自分を守りながら快適に過ごすためのチェックリスト。"
 category: live
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/ankerdirect/a1257.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 雨の日は移動も整列も時間がかかり、いつもより余裕が必要です。前日と当日朝に分けて準備しておくと安心です。
@@ -39,3 +37,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 熱中症は雨の日でも起こる。湿度が高い日は水分補給を忘れない
 
 出典: 各主催者・会場の公式サイト（投稿時に確認日を記載します）。
+
+## あわせて読みたい
+
+- [夏の暑い日の現場対策チェックリスト](/oshi-katsu-guide/live/2026/12/22/summer-venue-checklist.html)
+- [ライブ当日の時間配分チェックリスト](/oshi-katsu-guide/live/2026/12/22/show-day-timing-checklist.html)
+- [初ライブの持ち物チェックリスト](/oshi-katsu-guide/live/2026/12/22/first-live-packing-checklist.html)

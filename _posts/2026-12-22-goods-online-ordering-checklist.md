@@ -40,3 +40,9 @@ affiliate_cta: "グッズ制作【オリジナルファクトリー】を見る 
 
 - サイトや商品ごとに規約・返品条件は異なります。必ず各公式の案内を確認してください
 - 個人情報の入力は、公式・正規の販売サイトかどうかを確認してからにしましょう
+
+## あわせて読みたい
+
+- [通販グッズの届き具合と初期不良の確認チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-delivery-inspection-checklist.html)
+- [グッズを買う前に確認することチェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-buying-checklist.html)
+- [グッズを飾る棚と展示の準備チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-display-checklist.html)

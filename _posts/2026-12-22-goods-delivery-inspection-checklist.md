@@ -35,3 +35,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 受付期限や対応方法は店舗・販売元の公式案内を必ず確認する
 - 開封しすぎた状態や、長期間経過した商品は交換に応じてもらえないことがある
 - 連絡は落ち着いて、事実を簡潔に伝えるのが早道です
+
+## あわせて読みたい
+
+- [通販でグッズを買うときの確認チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-online-ordering-checklist.html)
+- [グッズを買う前に確認することチェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-buying-checklist.html)
+- [ぬいぐるみ系グッズのお手入れチェックリスト](/oshi-katsu-guide/goods/2026/12/22/plush-care-checklist.html)

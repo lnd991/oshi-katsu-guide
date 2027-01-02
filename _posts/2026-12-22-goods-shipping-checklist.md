@@ -35,3 +35,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 配送方法・梱包規定は運送業者の公式案内を確認する
 - 割れやすいものは「ワレモノ」扱いで相談するのが安心です
 - 発送後は追跡番号を受け取り側にも伝えておく
+
+## あわせて読みたい
+
+- [グッズの持ち歩き用ポーチの準備チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-pouch-checklist.html)
+- [グッズの在庫と重複を防ぐ記録チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-inventory-checklist.html)
+- [グッズを飾る棚と展示の準備チェックリスト](/oshi-katsu-guide/goods/2026/12/22/goods-display-checklist.html)

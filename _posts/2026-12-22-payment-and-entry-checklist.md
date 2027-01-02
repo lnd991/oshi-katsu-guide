@@ -34,3 +34,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 支払い期限を過ぎると自動失効するのが一般的
 - 譲渡・変更の可否は公式案内のみを信頼する
 - 電子チケットの不具合に備えて、公式の問い合わせ先を控えておく
+
+## あわせて読みたい
+
+- [チケットの顔認証が広がる理由と当日の準備Q&A](/oshi-katsu-guide/ticket/2026/12/22/ticket-face-authentication-qa.html)
+- [店頭・コンビニ発券の受け取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-counter-pickup-checklist.html)
+- [チケットのキャンセル・変更と公演中止・延期時の対応チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-cancellation-checklist.html)

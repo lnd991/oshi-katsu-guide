@@ -3,9 +3,7 @@ title: "当選メールとフィッシングの見分けチェックリスト"
 description: "当選通知を装った詐欺メールに騙されないための、確認ポイントと対処を整理します。"
 category: ticket
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2581%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 抽選結果の発表時期には、当選や当たり前席を装った不審なメール・DMが紛れ込むことがあります。落ち着いて確認すれば、見分けはつけられます。
@@ -42,3 +40,9 @@ affiliate_advertiser: "楽天市場"
 - 当落の最終確認は、必ず公式サイトや公式アプリ <span class="badge-official">公式確認</span> で行う
 - 先に金銭を求めてくる取引はすべて警戒する
 - 被害に心当たりが出たときは、早めに金融機関と警察の窓口に相談する
+
+## あわせて読みたい
+
+- [連番？ペア席？隣で観るための16のチェック項目](/oshi-katsu-guide/ticket/2026/12/22/pair-seating-checklist.html)
+- [ファンクラブ入会の段取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/fanclub-joining-checklist.html)
+- [チケットのキャンセル・変更と公演中止・延期時の対応チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-cancellation-checklist.html)

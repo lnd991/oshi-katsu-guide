@@ -41,3 +41,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 更新月や会費、特典の内容は変更されることがあります。必ず各ファンクラブの公式案内を確認してください
 - 転売目的の加入や、利用規約に反する使い方は避けてください
 - 無理にすべてのファンクラブに継続する必要はありません。楽しみに合った範囲で選ぶことが大切です
+
+## あわせて読みたい
+
+- [使わなくなったグッズを手放すときのチェックリスト](/oshi-katsu-guide/budget/2026/12/22/declutter-goods-checklist.html)
+- [推し活の予算を組むチェックリスト](/oshi-katsu-guide/budget/2026/12/22/budget-planning-checklist.html)
+- [支払い方法の整理と管理チェックリスト](/oshi-katsu-guide/budget/2026/12/22/payment-methods-checklist.html)

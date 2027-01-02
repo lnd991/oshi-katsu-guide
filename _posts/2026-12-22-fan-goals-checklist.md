@@ -36,3 +36,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 目標は人と比べるためのものではない。自分の生活と体調が優先
 - 目標達成のための無理な出費や強行日程はしない
 - 「楽しむこと」自体が最大の目的。目標はあくまで補助
+
+## あわせて読みたい
+
+- [SNS発信の段取りとルール決めチェックリスト](/oshi-katsu-guide/record/2026/12/22/sns-posting-rules-checklist.html)
+- [1年の推し活を振り返る年末記録チェックリスト](/oshi-katsu-guide/record/2026/12/22/year-end-review-checklist.html)
+- [記録ノートのバックアップと保管チェックリスト](/oshi-katsu-guide/record/2026/12/22/record-backup-checklist.html)

@@ -38,3 +38,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 「なんとなく持っていく」を減らし、「本当に必要なもの」だけを持つことで、移動も軽快になり、ライブに集中しやすくなります。
 
 （2026-12-24 17:37:00）
+
+## あわせて読みたい
+
+- [うちわ文字の作り方とライブ現場のルール](/oshi-katsu-guide/live/2026/12/22/uchiwa-letter-guide.html)
+- [増える男性ファンの推し活：現場での居場所の作り方](/oshi-katsu-guide/live/2026/12/22/male-fans-oshikatsu.html)
+- [ライブ現場での「声出し・ペンライト・撮影」ルールとマナー](/oshi-katsu-guide/live/2026/12/22/live-manner-rules.html)

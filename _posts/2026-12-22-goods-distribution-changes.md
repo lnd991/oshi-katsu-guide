@@ -40,3 +40,8 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 出典メモ: 流通の変化については、2026年のグッズトレンドに関する業界レポートやコラム（oshi-gt.com、trans.co.jp等）を参考に、自分の言葉で整理しました。
 
+## あわせて読みたい
+
+- [ガチャガチャの推し活グッズと無理のない予算の考え方](/oshi-katsu-guide/goods/2026/12/22/gacha-goods-budget-guide.html)
+- [グッズは飾る？しまう？部屋に馴染ませる使い分け](/oshi-katsu-guide/goods/2026/12/22/goods-display-vs-storage.html)
+- [ファン仲間への推し活ギフトの選び方](/oshi-katsu-guide/goods/2026/12/22/fan-gift-guide.html)

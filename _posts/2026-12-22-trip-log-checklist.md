@@ -35,3 +35,9 @@ affiliate_advertiser: "楽天市場"
 - 宿泊・交通の予約条件（変更・キャンセル規定）は各サービスの公式案内を確認する
 - 長時間移動は体調管理を優先。無理な日程は組まない
 - 個人情報（宿名と一緒に予約番号など）は公開しない範囲で管理する
+
+## あわせて読みたい
+
+- [月1回の推し活ふりかえりチェックリスト](/oshi-katsu-guide/record/2026/12/22/monthly-review-checklist.html)
+- [1年の推し活を振り返る年末記録チェックリスト](/oshi-katsu-guide/record/2026/12/22/year-end-review-checklist.html)
+- [参戦写真とデータの整理チェックリスト](/oshi-katsu-guide/record/2026/12/22/photo-organizing-checklist.html)

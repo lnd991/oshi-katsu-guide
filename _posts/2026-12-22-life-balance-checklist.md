@@ -41,3 +41,9 @@ affiliate_advertiser: "楽天市場"
 
 - 楽しみが義務に変わってきたと感じたら、思い切って休む期間を作るのも選択肢です
 - 経済的・心身的な悩みが重いときは、信頼できる人や公的な相談先に話を聞いてもらってください
+
+## あわせて読みたい
+
+- [支払い方法の整理と管理チェックリスト](/oshi-katsu-guide/budget/2026/12/22/payment-methods-checklist.html)
+- [交通手段と宿の比較手順チェックリスト](/oshi-katsu-guide/budget/2026/12/22/transport-hotel-compare-checklist.html)
+- [月ごとの費用まとめと翌月調整チェックリスト](/oshi-katsu-guide/budget/2026/12/22/monthly-expense-adjust-checklist.html)

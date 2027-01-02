@@ -40,3 +40,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 席種・見え方の正確な情報は会場・主催者の公式案内 <span class="badge-official">公式確認</span> を参照する
 - 「必ず見える」「見えない」といった断定はできない。情報は参考程度に使う
 - 見え方への不満は公演当日に主催者へ丁寧に相談する
+
+## あわせて読みたい
+
+- [チケット申込の前に確認することチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-ordering-checklist.html)
+- [友人と一緒に申し込むときの段取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/group-ordering-checklist.html)
+- [当選メールとフィッシングの見分けチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/winner-email-safety-checklist.html)

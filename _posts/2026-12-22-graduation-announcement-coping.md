@@ -3,9 +3,7 @@ title: 卒業・活動休止の発表があった時の気持ちの整理の仕�
 description: 推しの卒業や活動休止の発表があった時の気持ちの整理の仕方を解説します。ファンクラブの継続判断や、記録の残し方についてまとめます。
 category: record
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%2592%25E6%25A5%25AD%2520%25E6%25B4%25BB%25E5%258B%2595%25E4%25BC%2591%25E6%25AD%25A2&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 推しの卒業やグループの活動休止が発表されると、驚きや喪失感が先に来ることがあります。気持ちの整理の仕方と、今後の行動の考え方をまとめます。
@@ -32,3 +30,8 @@ affiliate_advertiser: "楽天市場"
 
 卒業や活動休止は「終わり」であると同時に、推し活の歩みを振り返る区切りでもあります。自分の気持ちに正直に、無理のない形で区切りをつけてください。
 
+## あわせて読みたい
+
+- [推し活を「続けるか・一時休止するか」迷う時の考え方](/oshi-katsu-guide/budget/2026/12/22/budget-continue-pause.html)
+- [推し活アカウントは分けるべき？判断基準7項目と、分けるときの事故防止5ルール](/oshi-katsu-guide/record/2026/12/22/record-sns-separation.html)
+- [チェキ帳・トレカファイル・フォトホルダーの使い分け](/oshi-katsu-guide/record/2026/12/22/photo-goods-storage-types.html)

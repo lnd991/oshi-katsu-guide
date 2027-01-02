@@ -22,11 +22,11 @@ RSS: https://lnd991.github.io/oshi-katsu-guide/feed.xml
 - [はじめての現場、当日はこんな流れで進む](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/23/first-venue-day-flow.html): 初めてライブ会場に行く人に向けて、開場前から終演後までの一日の流れを紹介します。
 - [チケット申込の前に確認することチェックリスト](https://lnd991.github.io/oshi-katsu-guide/ticket/2026/12/22/ticket-ordering-checklist.html): 先行受付・一般受付の仕組みと、申し込み前の確認項目を整理します。
 - [推し活の予算を組むチェックリスト](https://lnd991.github.io/oshi-katsu-guide/budget/2026/12/22/budget-planning-checklist.html): チケット・遠征・グッズの費用を月ごとに組み、無理のない範囲で続けるためのチェックリスト。
-- [アクスタを持ち歩くケースの選び方比較](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/22/acrylic-stand-case-compared.html): アクリルスタンドを持ち歩くためのケースを、ハードケース・ソフトカバー・クリアケースで比較します。傷や黄ばみを防ぐための選び方です。
-- [SNSでの「推し活アカウント」と「プライベートアカウント」の使い分け](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/22/record-sns-separation.html): SNSで推し活用のアカウントとプライベート用のアカウントを分けるメリット・デメリットを解説します。アカウント分離の判断基準と運用のヒントをまとめます。
-- [ぼっち参戦の楽しみ方（一人推し活入門）](https://lnd991.github.io/oshi-katsu-guide/live/2027/01/01/solo-live-guide.html): 一人でのライブ参戦を楽しむためのガイド。席の選び方、グッズ購入・飲食・記録など、一人前提の過ごし方をまとめます。
-- [申込履歴の記録チェックリスト](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/22/application-history-checklist.html): チケットやイベントの申し込みを、締切や当落の見逃しがないように記録するチェックリスト。
-- [缶バッジ・アクリルの並べ替えと整理チェックリスト](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/badge-acrylic-organize-checklist.html): 増えがちな缶バッジとアクリルを、探しやすく傷つけにくい形へ整理するチェックリスト。
+- [アクスタケースは3タイプで選ぶ｜傷・折れを防ぐサイズの測り方と持ち歩き5つの注意](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/22/acrylic-stand-case-compared.html): アクリルスタンドを持ち歩くためのケースを、ハードケース・ソフトカバー・クリアケースで比較します。傷や黄ばみを防ぐための選び方です。
+- [推し活アカウントは分けるべき？判断基準7項目と、分けるときの事故防止5ルール](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/22/record-sns-separation.html): SNSで推し活用のアカウントとプライベート用のアカウントを分けるメリット・デメリットを解説します。アカウント分離の判断基準と運用のヒントをまとめます。
+- [ぼっち参戦は珍しくない｜一人ライブを快適にする段取り7つと当日の時間配分](https://lnd991.github.io/oshi-katsu-guide/live/2027/01/01/solo-live-guide.html): 一人でのライブ参戦を楽しむためのガイド。席の選び方、グッズ購入・飲食・記録など、一人前提の過ごし方をまとめます。
+- [チケット申込の記録、残してる？締切と入金忘れを防ぐ記録項目10と見直し3タイミング](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/22/application-history-checklist.html): チケットやイベントの申し込みを、締切や当落の見逃しがないように記録するチェックリスト。
+- [缶バッジ整理は3分類から｜傷つけずに探しやすくする収納4タイプと並べ替え手順](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/badge-acrylic-organize-checklist.html): 増えがちな缶バッジとアクリルを、探しやすく傷つけにくい形へ整理するチェックリスト。
 
 ## チケット・申込
 
@@ -36,10 +36,10 @@ RSS: https://lnd991.github.io/oshi-katsu-guide/feed.xml
 - [受付メールと通知の管理チェックリスト](https://lnd991.github.io/oshi-katsu-guide/ticket/2026/12/22/entry-notification-checklist.html)
 - [ファンクラブ入会の段取りチェックリスト](https://lnd991.github.io/oshi-katsu-guide/ticket/2026/12/22/fanclub-joining-checklist.html)
 - [友人と一緒に申し込むときの段取りチェックリスト](https://lnd991.github.io/oshi-katsu-guide/ticket/2026/12/22/group-ordering-checklist.html)
-- [抽選に外れたときの次の一手チェックリスト](https://lnd991.github.io/oshi-katsu-guide/ticket/2026/12/22/lottery-fallback-checklist.html)
+- [抽選に外れたら次は何する？次の一手を13のチェック項目で整理](https://lnd991.github.io/oshi-katsu-guide/ticket/2026/12/22/lottery-fallback-checklist.html)
 - [公式アカウントと会員登録の準備チェックリスト](https://lnd991.github.io/oshi-katsu-guide/ticket/2026/12/22/official-account-registration-checklist.html)
 - [公式リセールが増える背景と定価取引の広がり](https://lnd991.github.io/oshi-katsu-guide/ticket/2026/12/22/official-resale-growth.html)
-- [連番・ペア席の段取りチェックリスト](https://lnd991.github.io/oshi-katsu-guide/ticket/2026/12/22/pair-seating-checklist.html)
+- [連番？ペア席？隣で観るための16のチェック項目](https://lnd991.github.io/oshi-katsu-guide/ticket/2026/12/22/pair-seating-checklist.html)
 - [当選後の支払いと入場準備チェックリスト](https://lnd991.github.io/oshi-katsu-guide/ticket/2026/12/22/payment-and-entry-checklist.html)
 - [復活当選と制作開放席の仕組み](https://lnd991.github.io/oshi-katsu-guide/ticket/2026/12/22/revival-lottery-production-seats.html)
 - [席種と料金の選び方チェックリスト](https://lnd991.github.io/oshi-katsu-guide/ticket/2026/12/22/seat-type-selection-checklist.html)
@@ -63,19 +63,19 @@ RSS: https://lnd991.github.io/oshi-katsu-guide/feed.xml
 
 - [ペンライトの選び方（現場数と推し色で選ぶ）](https://lnd991.github.io/oshi-katsu-guide/live/2027/01/01/penlight-choice-guide.html)
 - [聖地巡礼の歩き方とマナー](https://lnd991.github.io/oshi-katsu-guide/live/2027/01/01/seichi-junrei-guide.html)
-- [ぼっち参戦の楽しみ方（一人推し活入門）](https://lnd991.github.io/oshi-katsu-guide/live/2027/01/01/solo-live-guide.html)
+- [ぼっち参戦は珍しくない｜一人ライブを快適にする段取り7つと当日の時間配分](https://lnd991.github.io/oshi-katsu-guide/live/2027/01/01/solo-live-guide.html)
 - [はじめての現場、当日はこんな流れで進む](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/23/first-venue-day-flow.html)
 - [会場の種類と見え方の違いを知る](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/23/venue-types-and-seating-explained.html)
-- [アクスタを持ち歩くケースの選び方比較](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/22/acrylic-stand-case-compared.html)
+- [アクスタケースは3タイプで選ぶ｜傷・折れを防ぐサイズの測り方と持ち歩き5つの注意](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/22/acrylic-stand-case-compared.html)
 - [特典会・お見送り会の段取りチェックリスト](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/22/benefit-event-checklist.html)
 - [初ライブの持ち物チェックリスト](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/22/first-live-packing-checklist.html)
-- [体調を崩さないための準備チェックリスト](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/22/health-preparation-checklist.html)
+- [遠征ライブで体調を崩さないための5つのポイント](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/22/health-preparation-checklist.html)
 - [ライブ会場の「開演前・開演中・終演後」の過ごし方](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/22/live-day-flow.html)
 - [遠征ライブの「荷物の最小化」と持ち物選びの考え方](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/22/live-expedition-packing.html)
 - [グッズ販売列の「整理番号」と在庫状況についてのQ&A](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/22/live-goods-line-qna.html)
 - [ライブ現場での「声出し・ペンライト・撮影」ルールとマナー](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/22/live-manner-rules.html)
 - [増える男性ファンの推し活：現場での居場所の作り方](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/22/male-fans-oshikatsu.html)
-- [雨の日の現場対策チェックリスト](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/22/rainy-day-venue-checklist.html)
+- [雨の日のライブ、びしょ濡れになる？チェック項目16個](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/22/rainy-day-venue-checklist.html)
 - [帰り道の安全確保チェックリスト](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/22/safe-return-checklist.html)
 - [ライブ当日の時間配分チェックリスト](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/22/show-day-timing-checklist.html)
 - [配信視聴の準備チェックリスト](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/22/streaming-viewing-checklist.html)
@@ -96,7 +96,7 @@ RSS: https://lnd991.github.io/oshi-katsu-guide/feed.xml
 - [バレンタインの推し活ギフト2027（予算別・自分へのご褒美にも）](https://lnd991.github.io/oshi-katsu-guide/goods/2027/01/01/valentine-oshikatsu-gift-2027.html)
 - [グッズを長く楽しむための考え方](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/23/enjoy-goods-long-term.html)
 - [グッズ収納アイテムのタイプ別の使い分け](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/23/goods-storage-types-compared.html)
-- [缶バッジ・アクリルの並べ替えと整理チェックリスト](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/badge-acrylic-organize-checklist.html)
+- [缶バッジ整理は3分類から｜傷つけずに探しやすくする収納4タイプと並べ替え手順](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/badge-acrylic-organize-checklist.html)
 - [ブラインドグッズの交換を安全に行うための考え方](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/blind-goods-trading-safety.html)
 - [ファン仲間への推し活ギフトの選び方](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/fan-gift-guide.html)
 - [ガチャガチャの推し活グッズと無理のない予算の考え方](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/gacha-goods-budget-guide.html)
@@ -105,17 +105,17 @@ RSS: https://lnd991.github.io/oshi-katsu-guide/feed.xml
 - [グッズの「整理・断捨離」の基準とタイミング](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/goods-declutter.html)
 - [通販グッズの届き具合と初期不良の確認チェックリスト](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/goods-delivery-inspection-checklist.html)
 - [グッズを飾る棚と展示の準備チェックリスト](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/goods-display-checklist.html)
-- [グッズを「飾る」vs「しまう」の使い分けとインテリアへの馴染ませ方](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/goods-display-vs-storage.html)
+- [グッズは飾る？しまう？部屋に馴染ませる使い分け](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/goods-display-vs-storage.html)
 - [推し活グッズの流通変化：イベントだけじゃない買い方](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/goods-distribution-changes.html)
 - [グッズの在庫と重複を防ぐ記録チェックリスト](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/goods-inventory-checklist.html)
-- [公式グッズと非公式グッズの違いと購入時の注意](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/goods-official-vs-unofficial.html)
+- [公式グッズ？非公式？見分け方と購入時の注意12の項目](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/goods-official-vs-unofficial.html)
 - [通販でグッズを買うときの確認チェックリスト](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/goods-online-ordering-checklist.html)
 - [グッズの持ち歩き用ポーチの準備チェックリスト](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/goods-pouch-checklist.html)
 - [先行予約でグッズを買う段取りチェックリスト](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/goods-preorder-checklist.html)
 - [グッズの梱包と発送の準備チェックリスト](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/goods-shipping-checklist.html)
 - [グッズを「長持ちさせる」ための環境管理](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/goods-storage-environment.html)
 - [現場からグッズを安全に持ち帰るチェックリスト](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/goods-transport-checklist.html)
-- [痛バッグのタイプ別比較と作り方の考え方](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/itabag-types-compared.html)
+- [痛バはクリア？痛板？シート？タイプ別の選び分け](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/itabag-types-compared.html)
 - [現場限定グッズと常設グッズの見分け方チェックリスト](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/limited-vs-regular-goods-checklist.html)
 - [ぬい活入門：推しぬいとの外出と着せ替えの楽しみ方](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/nuikatsu-introduction.html)
 - [ぬいぐるみ系グッズのお手入れチェックリスト](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/22/plush-care-checklist.html)
@@ -131,9 +131,9 @@ RSS: https://lnd991.github.io/oshi-katsu-guide/feed.xml
 - [推し活用語ミニ辞典](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/23/oshi-katsu-glossary.html)
 - [1年を通して推し活が盛り上がる時期の傾向](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/23/seasonal-rhythm-of-fan-activity.html)
 - [参戦記録を書く意味と続けるコツ](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/23/why-keep-attendance-records.html)
-- [申込履歴の記録チェックリスト](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/22/application-history-checklist.html)
+- [チケット申込の記録、残してる？締切と入金忘れを防ぐ記録項目10と見直し3タイミング](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/22/application-history-checklist.html)
 - [参戦履歴を一覧表にまとめるチェックリスト](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/22/attendance-history-table-checklist.html)
-- [参戦記録のつけ方チェックリスト](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/22/attendance-record-checklist.html)
+- [参戦記録は当日の5分、月1回振り返るつけ方](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/22/attendance-record-checklist.html)
 - [推し活の予定カレンダーづくりチェックリスト](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/22/fan-calendar-checklist.html)
 - [推し活の目標設定チェックリスト](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/22/fan-goals-checklist.html)
 - [卒業・活動休止の発表があった時の気持ちの整理の仕方](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/22/graduation-announcement-coping.html)
@@ -144,7 +144,7 @@ RSS: https://lnd991.github.io/oshi-katsu-guide/feed.xml
 - [参戦記録ノートのテンプレート作りチェックリスト](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/22/record-note-template-checklist.html)
 - [推し活の「記録」をポートフォリオのようにまとめる方法](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/22/record-portfolio.html)
 - [参戦記録を「振り返る」ことのメリットと次のチケット申込への活用法](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/22/record-reuse.html)
-- [SNSでの「推し活アカウント」と「プライベートアカウント」の使い分け](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/22/record-sns-separation.html)
+- [推し活アカウントは分けるべき？判断基準7項目と、分けるときの事故防止5ルール](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/22/record-sns-separation.html)
 - [SNS発信の段取りとルール決めチェックリスト](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/22/sns-posting-rules-checklist.html)
 - [遠征記録と費用の記録チェックリスト](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/22/trip-log-checklist.html)
 - [1年の推し活を振り返る年末記録チェックリスト](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/22/year-end-review-checklist.html)
@@ -162,11 +162,11 @@ RSS: https://lnd991.github.io/oshi-katsu-guide/feed.xml
 - [高額グッズ・チケット購入前の「1週間ルール」と冷静判断の考え方](https://lnd991.github.io/oshi-katsu-guide/budget/2026/12/22/budget-one-week-rule.html)
 - [推し活の予算を組むチェックリスト](https://lnd991.github.io/oshi-katsu-guide/budget/2026/12/22/budget-planning-checklist.html)
 - [使わなくなったグッズを手放すときのチェックリスト](https://lnd991.github.io/oshi-katsu-guide/budget/2026/12/22/declutter-goods-checklist.html)
-- [遠征費の平均5.9万円と新幹線・ホテルパックの使い分け](https://lnd991.github.io/oshi-katsu-guide/budget/2026/12/22/expedition-cost-average-pack-guide.html)
+- [遠征費の平均5.9万円、新幹線とホテルはパック？個別？](https://lnd991.github.io/oshi-katsu-guide/budget/2026/12/22/expedition-cost-average-pack-guide.html)
 - [ファンクラブ会費の相場と継続を判断する考え方](https://lnd991.github.io/oshi-katsu-guide/budget/2026/12/22/fanclub-fee-guide.html)
 - [ファンクラブ会費と更新月の管理チェックリスト](https://lnd991.github.io/oshi-katsu-guide/budget/2026/12/22/fanclub-renewal-checklist.html)
 - [推し活費の家計メモのつけ方チェックリスト](https://lnd991.github.io/oshi-katsu-guide/budget/2026/12/22/household-memo-checklist.html)
-- [衝動買いを防ぐ仕組みづくりチェックリスト](https://lnd991.github.io/oshi-katsu-guide/budget/2026/12/22/impulse-control-checklist.html)
+- [推し活の衝動買い、意志力ではなく4つの仕組みで防ぐ](https://lnd991.github.io/oshi-katsu-guide/budget/2026/12/22/impulse-control-checklist.html)
 - [推し活と生活のバランス見直しチェックリスト](https://lnd991.github.io/oshi-katsu-guide/budget/2026/12/22/life-balance-checklist.html)
 - [月ごとの費用まとめと翌月調整チェックリスト](https://lnd991.github.io/oshi-katsu-guide/budget/2026/12/22/monthly-expense-adjust-checklist.html)
 - [平均21万円と中央値4万円の違いで読む推し活支出](https://lnd991.github.io/oshi-katsu-guide/budget/2026/12/22/oshi-activity-average-spending.html)

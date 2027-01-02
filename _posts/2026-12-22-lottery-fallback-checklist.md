@@ -1,5 +1,5 @@
 ---
-title: "抽選に外れたときの次の一手チェックリスト"
+title: 抽選に外れたら次は何する？次の一手を13のチェック項目で整理
 description: "チケット抽選に外れた後に取れる選択肢を整理するためのチェックリスト。"
 category: ticket
 date: 2026-12-22 00:00:00 +0900
@@ -34,3 +34,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 転売サイトや掲示板での個人的な売買・高額転売は避けてください。規約違反やトラブルの原因になります
 - 追加受付の有無や日程は公演ごとに異なります。必ず公式案内を確認してください
 - 期限が近い受付ほど申込を忘れやすいので、スケジュールに書いておきましょう
+
+## あわせて読みたい
+
+- [受付メールと通知の管理チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/entry-notification-checklist.html)
+- [公式アカウントと会員登録の準備チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/official-account-registration-checklist.html)
+- [連番？ペア席？隣で観るための16のチェック項目](/oshi-katsu-guide/ticket/2026/12/22/pair-seating-checklist.html)

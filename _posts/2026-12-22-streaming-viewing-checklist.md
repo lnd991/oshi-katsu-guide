@@ -3,9 +3,7 @@ title: "配信視聴の準備チェックリスト"
 description: "ライブ配信を見逃さず快適に視聴するため、視聴環境と当日の流れを事前に整えるチェックリスト。"
 category: live
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://store.shopping.yahoo.co.jp/nextfreedom/raincoat.html?sc_e=af_ys_aflink"
-affiliate_advertiser: "Yahoo!ショッピング"
+affiliate: false
 ---
 
 配信は視聴環境さえ整えておけば、自宅にいながら現場に近い体験ができます。配信開始前の準備を確認しましょう。
@@ -39,3 +37,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - アーカイブ期限を過ぎると視聴できなくなる。見逃したくない公演は期限をカレンダーに書く
 
 出典: 各配信プラットフォーム・主催者の公式サイト（投稿時に確認日を記載します）。
+
+## あわせて読みたい
+
+- [現場での人間関係とマナーの準備チェックリスト](/oshi-katsu-guide/live/2026/12/22/venue-etiquette-checklist.html)
+- [特典会・お見送り会の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/22/benefit-event-checklist.html)
+- [遠征の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/22/trip-planning-checklist.html)

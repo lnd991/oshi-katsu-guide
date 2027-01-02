@@ -40,3 +40,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 - 家計アプリや決済サービスの仕様は変更されることがあります。利用時は各社の公式案内を確認してください
 - 収支の記録は生活全体と併せて見ると意味が出ます。推し活費だけ切り離さないように注意してください
+
+## あわせて読みたい
+
+- [交通手段と宿の比較手順チェックリスト](/oshi-katsu-guide/budget/2026/12/22/transport-hotel-compare-checklist.html)
+- [推し活と生活のバランス見直しチェックリスト](/oshi-katsu-guide/budget/2026/12/22/life-balance-checklist.html)
+- [月ごとの費用まとめと翌月調整チェックリスト](/oshi-katsu-guide/budget/2026/12/22/monthly-expense-adjust-checklist.html)

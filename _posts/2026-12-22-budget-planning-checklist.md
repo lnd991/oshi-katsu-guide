@@ -42,3 +42,9 @@ affiliate_advertiser: "Yahoo!ショッピング"
 - 推し活は競争ではない。人と比べて無理をしなくてよい
 - 貯蓄ゼロの状態での高額な遠征は避ける
 - 予算の記録は簡単なメモでよい。続けることが目的
+
+## あわせて読みたい
+
+- [月ごとの費用まとめと翌月調整チェックリスト](/oshi-katsu-guide/budget/2026/12/22/monthly-expense-adjust-checklist.html)
+- [チケットの転売・詐欺に遭わないためのチェックリスト](/oshi-katsu-guide/budget/2026/12/22/ticket-resale-scam-checklist.html)
+- [推し活費の家計メモのつけ方チェックリスト](/oshi-katsu-guide/budget/2026/12/22/household-memo-checklist.html)

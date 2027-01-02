@@ -39,3 +39,8 @@ affiliate_advertiser: "楽天市場"
 
 作ったうちわは、後ろの席の方の視界を遮らない高さで掲げるのが基本です。推しへのアピールも大切ですが、周囲と一緒に楽しむ姿勢が、長く使われる定番アイテムの作り方だと言えます。
 
+## あわせて読みたい
+
+- [遠征ライブの「荷物の最小化」と持ち物選びの考え方](/oshi-katsu-guide/live/2026/12/22/live-expedition-packing.html)
+- [増える男性ファンの推し活：現場での居場所の作り方](/oshi-katsu-guide/live/2026/12/22/male-fans-oshikatsu.html)
+- [社会人になってからの推し活と仕事の両立Q&A](/oshi-katsu-guide/budget/2026/12/22/working-adult-oshikatsu-balance-qa.html)

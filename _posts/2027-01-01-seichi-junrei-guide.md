@@ -3,9 +3,7 @@ title: 聖地巡礼の歩き方とマナー
 description: アニメ聖地巡礼の楽しみ方と現地マナーを解説。遠征の段取りではなく「巡礼そのもの」に焦点を当て、舞台を巡る順序や現地での配慮をまとめます。
 category: live
 date: 2027-01-01 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%258E%25A8%25E3%2581%2597%25E6%25B4%25BB%2520%25E6%2597%2585%25E8%25A1%258C%2520%25E3%2583%2590%25E3%2583%2583%25E3%2582%25B0%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 聖地巡礼は、推しの作品に登場する場所を実際に訪れ、街そのものを楽しむ推し活の一つです。遠征の段取りではなく、巡礼そのものの楽しみ方とマナーをまとめます。
@@ -28,3 +26,9 @@ affiliate_advertiser: "楽天市場"
 巡礼の醍醐味は、作品の舞台を実際に歩くことで「推しのいる街」を自分自身の好きな場所にすることです。カフェで休憩したり、ご当地グルメを楽しんだりしながら、自分なりの巡礼スタイルを見つけてください。
 
 専用カレンダーで巡礼の予定を一元化しておくと、遠征の計画も立てやすくなります。
+
+## あわせて読みたい
+
+- [ライブ現場での「声出し・ペンライト・撮影」ルールとマナー](/oshi-katsu-guide/live/2026/12/22/live-manner-rules.html)
+- [ぼっち参戦は珍しくない｜一人ライブを快適にする段取り7つと当日の時間配分](/oshi-katsu-guide/live/2027/01/01/solo-live-guide.html)
+- [ライブ会場の「開演前・開演中・終演後」の過ごし方](/oshi-katsu-guide/live/2026/12/22/live-day-flow.html)

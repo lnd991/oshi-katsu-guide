@@ -3,9 +3,7 @@ title: "はじめての現場、当日はこんな流れで進む"
 description: "初めてライブ会場に行く人に向けて、開場前から終演後までの一日の流れを紹介します。"
 category: live
 date: 2026-12-23 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%2590%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%2590%25E3%2583%2583%25E3%2583%2586%25E3%2583%25AA%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 初めての現場は、何時に着けばいいのか、どこで並べばいいのか、分からないことばかりです。分からないまま着くと、開演前から疲れてしまいがち。ここでは一日の流れを時間順にたどります。会場や公演によって差があるので、公式の案内と合わせて読んでください。
@@ -27,3 +25,9 @@ affiliate_advertiser: "楽天市場"
 終演後は会場によって規制退場があります。席から順に案内されるので慌てずに従いましょう。グッズ販売が終演後も行われることがありますが、列は長くなりがち。駅までの道も混むので、帰りは余裕を持って。友人と感想を話したいときは、駅から少し離れた場所で待ち合わせると混雑を避けられます。
 
 最初は分からなくて当然です。係員に聞けば大丈夫。自分のペースで楽しみましょう。一度経験すれば、次はもっと気楽に行けます。
+
+## あわせて読みたい
+
+- [ライブ会場の「開演前・開演中・終演後」の過ごし方](/oshi-katsu-guide/live/2026/12/22/live-day-flow.html)
+- [遠征の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/22/trip-planning-checklist.html)
+- [初ライブの持ち物チェックリスト](/oshi-katsu-guide/live/2026/12/22/first-live-packing-checklist.html)

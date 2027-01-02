@@ -3,9 +3,7 @@ title: "会場周辺の食事・休憩の段取りチェックリスト"
 description: "現場の前後で食事と休憩をうまく取る時間の使い方を整理するチェックリスト。"
 category: live
 date: 2026-12-22 00:00:00 +0900
-affiliate: true
-affiliate_link: "https://hb.afl.rakuten.co.jp/hgc/1bcc2248.95c1ec71.1bcc2249.aa9cdb5b/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%2590%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%2590%25E3%2583%2583%25E3%2583%2586%25E3%2583%25AA%25E3%2583%25BC%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9"
-affiliate_advertiser: "楽天市場"
+affiliate: false
 ---
 
 食事と休憩の段取りを決めておくと、本番前後の時間がぐっと楽になります。
@@ -44,3 +42,9 @@ affiliate_advertiser: "楽天市場"
 - 飲酒後の現場参加は避ける。周囲の迷惑にならず、自分の体調も守る
 
 出典: 各主催者・会場の公式サイト（投稿時に確認日を記載します）。
+
+## あわせて読みたい
+
+- [遠征の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/22/trip-planning-checklist.html)
+- [現場での人間関係とマナーの準備チェックリスト](/oshi-katsu-guide/live/2026/12/22/venue-etiquette-checklist.html)
+- [特典会・お見送り会の段取りチェックリスト](/oshi-katsu-guide/live/2026/12/22/benefit-event-checklist.html)

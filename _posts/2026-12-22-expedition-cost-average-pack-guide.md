@@ -1,5 +1,5 @@
 ---
-title: 遠征費の平均5.9万円と新幹線・ホテルパックの使い分け
+title: 遠征費の平均5.9万円、新幹線とホテルはパック？個別？
 description: 推し活遠征費の平均額の目安と、新幹線とホテルの手配を個別予約とパックで比較します。遠征費が高くなりがちな理由と、使い分けの考え方を解説します。
 category: budget
 date: 2026-12-22 00:00:00 +0900
@@ -45,3 +45,8 @@ affiliate_advertiser: "Yahoo!ショッピング"
 
 遠征費は「安くする」ことだけが目的ではありません。無理のない範囲で、安心して現場に行ける組み立てが大切です。
 
+## あわせて読みたい
+
+- [チケット料金も上がる時代の席種選びの考え方](/oshi-katsu-guide/ticket/2026/12/22/ticket-price-rise-seat-choice.html)
+- [遠征費の内訳を読み解く](/oshi-katsu-guide/budget/2026/12/23/trip-cost-breakdown-explained.html)
+- [ファンクラブ会費の相場と継続を判断する考え方](/oshi-katsu-guide/budget/2026/12/22/fanclub-fee-guide.html)

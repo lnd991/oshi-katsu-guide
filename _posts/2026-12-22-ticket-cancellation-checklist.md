@@ -81,3 +81,9 @@ redirect_from:
 - 中止・延期の判断と払い戻し方法は、主催者の公式発表 <span class="badge-official">公式確認</span> に従う
 - SNSの個人情報や振込指示には絶対に応じない
 - 払い戻しは記録を残し、入金を確認するまで管理を続ける
+
+## あわせて読みたい
+
+- [店頭・コンビニ発券の受け取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/ticket-counter-pickup-checklist.html)
+- [当選後の支払いと入場準備チェックリスト](/oshi-katsu-guide/ticket/2026/12/22/payment-and-entry-checklist.html)
+- [ファンクラブ入会の段取りチェックリスト](/oshi-katsu-guide/ticket/2026/12/22/fanclub-joining-checklist.html)

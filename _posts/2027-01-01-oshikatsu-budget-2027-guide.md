@@ -28,3 +28,9 @@ affiliate_advertiser: "楽天市場"
 支出が集中する月（年末年始、推しの誕生日月、ライブ集中月など）を考慮し、専用口座に毎月一定額を自動積立する形にすると、突発的な出費に慌てずに済みます。予算は「平均を目標にする」のではなく、「無理なく続けられる額を上限にする」ことが大切です。
 
 年末年始の出費をカレンダーで可視化するなどの取り組みも有効です（出典: [note 家計系 推し活](https://note.com/oshikatsu__kakei/n/na89d50ed51be)）。年始に一度だけ予算を決めておけば、2027年を通じて推し活と家計のバランスを取りやすくなります。
+
+## あわせて読みたい
+
+- [平均21万円と中央値4万円の違いで読む推し活支出](/oshi-katsu-guide/budget/2026/12/22/oshi-activity-average-spending.html)
+- [推し活と「家族・友人」との付き合い方・説明の仕方](/oshi-katsu-guide/budget/2026/12/22/budget-family-friends.html)
+- [推し活の衝動買い、意志力ではなく4つの仕組みで防ぐ](/oshi-katsu-guide/budget/2026/12/22/impulse-control-checklist.html)
