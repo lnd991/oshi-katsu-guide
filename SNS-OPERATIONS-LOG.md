@@ -121,3 +121,8 @@ OpenCodeとループ（Muse）の間で共有するための運用記録。新�
 - 計測記録: ループ側 workspace/site-maintenance-20270102/affiliate-revenue/oshi-link-changes.csv（slug・位置bottom・リンク種別・キーワード・CTA）。GA4 affiliate_click（ad_name/ad_position/ad_category/page_path）で計測。
 - scripts/check-posts.cjs を現行方針に合わせて更新（affiliate:false はリンクなしを許容、末尾CTAのみのレイアウト検証）。検証 bad: 0。
 - 残課題: goods-delivery-inspection（通販初期不良確認）等、物販が弱い記事のYahoo同一商品リンクは未変更。Amazon検索リンクは今回未使用（楽天/Yahoo/A8で完結）。
+
+## 2027-01-02 ジャンル別入口記事5本（ループ本体 / Muse Spark）
+- アイドル・音楽／二次元・声優／VTuber・配信者／舞台・俳優／スポーツ・その他の5ジャンル入口記事を新規作成（genre-*-oshikatsu-guide）。各記事: 始め方、必要なもの、お金のかかり方（推し活総研・Oshicoco調査を出典明記）、既存記事への内部リンク5〜6本。人物名・肖像・ゴシップ・主観ランキングなし。
+- 物販導線: 楽天具体検索リンク（うちわケース／トレカファイル・スリーブ／低遅延ワイヤレスイヤホン／オペラグラス／折りたたみクッション）を末尾CTAに設定、ADS.mdへ逐語記録。価格・ランキング・体験の捏造なし。
+- llms.txtにジャンル別入口セクション追加・最終更新日更新。削除・非公開化なし。実URL日付=2027/01/02（date 12:00 +0900）。

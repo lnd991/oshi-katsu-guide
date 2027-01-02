@@ -3,7 +3,7 @@
 > 推し活を無理なく続けるための段取りガイド。チケット申込・持ち物・遠征・記録・予算管理のノウハウを、チェックリスト・解説・Q&Aなどでまとめます。対象読者は、これから推し活を始める人と、無理なく続けたい人です。
 
 Base URL: https://lnd991.github.io/oshi-katsu-guide/
-最終更新記事: 2027-01-01
+最終更新記事: 2027-01-02
 サイトマップ: https://lnd991.github.io/oshi-katsu-guide/sitemap.xml
 RSS: https://lnd991.github.io/oshi-katsu-guide/feed.xml
 カテゴリ一覧: [チケット・申込](https://lnd991.github.io/oshi-katsu-guide/ticket/) / [現場・持ち物](https://lnd991.github.io/oshi-katsu-guide/live/) / [グッズ](https://lnd991.github.io/oshi-katsu-guide/goods/) / [記録](https://lnd991.github.io/oshi-katsu-guide/record/) / [予算・安全](https://lnd991.github.io/oshi-katsu-guide/budget/)
@@ -27,6 +27,16 @@ RSS: https://lnd991.github.io/oshi-katsu-guide/feed.xml
 - [ぼっち参戦は珍しくない｜一人ライブを快適にする段取り7つと当日の時間配分](https://lnd991.github.io/oshi-katsu-guide/live/2026/12/31/solo-live-guide.html): 一人でのライブ参戦を楽しむためのガイド。席の選び方、グッズ購入・飲食・記録など、一人前提の過ごし方をまとめます。
 - [チケット申込の記録、残してる？締切と入金忘れを防ぐ記録項目10と見直し3タイミング](https://lnd991.github.io/oshi-katsu-guide/record/2026/12/21/application-history-checklist.html): チケットやイベントの申し込みを、締切や当落の見逃しがないように記録するチェックリスト。
 - [缶バッジ整理は3分類から｜傷つけずに探しやすくする収納4タイプと並べ替え手順](https://lnd991.github.io/oshi-katsu-guide/goods/2026/12/21/badge-acrylic-organize-checklist.html): 増えがちな缶バッジとアクリルを、探しやすく傷つけにくい形へ整理するチェックリスト。
+
+## ジャンル別入口
+
+推し活ジャンルごとの始め方と、必要なもの・お金のかかり方への入口記事です。
+
+- [アイドル推し活の始め方｜現場デビュー前にそろえる7つとお金のかかり方](https://lnd991.github.io/oshi-katsu-guide/live/2027/01/02/genre-idol-music-oshikatsu-guide.html): アイドル・音楽系の推し活を始める人向けの入口ガイド。現場デビュー前にそろえる7つ、ファンクラブとチケット申込の段取り、お金のかかり方をまとめます。
+- [二次元・声優推し活の始め方｜グッズ収納とイベント申込、最初に決める6つ](https://lnd991.github.io/oshi-katsu-guide/goods/2027/01/02/genre-anime-voice-oshikatsu-guide.html): 二次元・声優系の推し活を始める人向けの入口ガイド。グッズ収納の置き場所、ランダムグッズとの付き合い方、イベント申込の段取りをまとめます。
+- [VTuber推し活の始め方｜配信を追う環境と応援予算、最初に決める5つ](https://lnd991.github.io/oshi-katsu-guide/live/2027/01/02/genre-vtuber-streamer-oshikatsu-guide.html): VTuber・配信者系の推し活を始める人向けの入口ガイド。配信を追う環境づくり、メンバーシップや投げ銭の予算の決め方、記録の残し方をまとめます。
+- [舞台・俳優推し活の始め方｜チケット申込から遠征まで、最初に押さえる6つ](https://lnd991.github.io/oshi-katsu-guide/ticket/2027/01/02/genre-stage-actor-oshikatsu-guide.html): 舞台・俳優系の推し活を始める人向けの入口ガイド。チケット申込の流れ、席種の選び方、遠征の段取りとお金のかかり方をまとめます。
+- [スポーツ推し活の始め方｜観戦デビュー前にそろえる6つと遠征費の考え方](https://lnd991.github.io/oshi-katsu-guide/live/2027/01/02/genre-sports-oshikatsu-guide.html): スポーツ系の推し活を始める人向けの入口ガイド。観戦デビュー前にそろえる6つ、チケットの取り方、遠征費と予算の考え方をまとめます。
 
 ## チケット・申込
 
